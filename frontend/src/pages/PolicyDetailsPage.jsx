@@ -1,6 +1,7 @@
 
 import { useState } from 'react'
-import { Link, NavLink, useParams } from 'react-router-dom'
+import { Link, useParams } from 'react-router-dom'
+import WorkspaceShell from '../components/WorkspaceShell'
 import PolicyDocumentViewer from '../components/PolicyDocumentViewer'
 import { originalGuidelines } from '../data/guidelines'
 import { getGuidelinesForPolicy } from '../data/guidelineMappings'
@@ -59,14 +60,6 @@ const originalPolicies = [
   },
 ]
 
-const navigation = [
-  { label: 'Dashboard', path: '/dashboard' },
-  { label: 'Review Sessions', path: '/reviews' },
-  { label: 'Policy Database', path: '/policies' },
-  { label: 'Guideline Database', path: '/guidelines' },
-  { label: 'Document Mappings', path: '/mappings' },
-  { label: 'Audit Log', path: '/audit-log' },
-]
 
 function formatDate(value) {
   if (!value) return 'Date unavailable'
@@ -105,53 +98,15 @@ function WorkspaceLayout({ children }) {
   const [helpOpen, setHelpOpen] = useState(false)
 
   return (
-    <div className="app-page ccf-dashboard ccf-policy-details-page">
-      <header className="top-bar">
-        <div className="brand-area">
-          <span className="brand-name">CCF</span>
-          <span className="brand-divider" />
-          <span className="workspace-name">
-            Insurance Policy Review Workspace
-          </span>
-        </div>
-
-        <div className="top-right">
-          <button
-            type="button"
-            className="ccf-help-button"
-            aria-label="Help with policy details"
-            title="Help with policy details"
-            onClick={() => setHelpOpen(true)}
-          >
-            ?
-          </button>
-
-          <div className="user-area">
-            <div className="user-avatar">SC</div>
-            <span>Sarah Chen</span>
-          </div>
-        </div>
-      </header>
-
-      <div className="app-body">
-        <aside className="sidebar" aria-label="Main navigation">
-          {navigation.map((item) => (
-            <NavLink
-              key={item.path}
-              to={item.path}
-              className={({ isActive }) =>
-                `nav-item${isActive ? ' active' : ''}`
-              }
-            >
-              {item.label}
-            </NavLink>
-          ))}
-        </aside>
+    <WorkspaceShell
+      pageClassName="ccf-policy-details-page"
+      helpLabel="Help with policy details"
+      onHelp={() => setHelpOpen(true)}
+    >
 
         <main className="ccf-policy-details-content">
           {children}
         </main>
-      </div>
 
       {helpOpen && (
         <div
@@ -228,7 +183,7 @@ function WorkspaceLayout({ children }) {
           </div>
         </div>
       )}
-    </div>
+    </WorkspaceShell>
   )
 }
 

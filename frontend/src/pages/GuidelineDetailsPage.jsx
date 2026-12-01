@@ -1,18 +1,11 @@
 import { useEffect, useState } from 'react'
-import { Link, NavLink, useParams } from 'react-router-dom'
+import { Link, useParams } from 'react-router-dom'
+import WorkspaceShell from '../components/WorkspaceShell'
 import PolicyDocumentViewer from '../components/PolicyDocumentViewer'
 import { getGuidelines } from '../data/guidelines'
 import './DashboardPage.css'
 import './PolicyDetailsPage.css'
 
-const navigation = [
-  { label: 'Dashboard', path: '/dashboard' },
-  { label: 'Review Sessions', path: '/reviews' },
-  { label: 'Policy Database', path: '/policies' },
-  { label: 'Guideline Database', path: '/guidelines' },
-  { label: 'Document Mappings', path: '/mappings' },
-  { label: 'Audit Log', path: '/audit-log' },
-]
 
 export default function GuidelineDetailsPage() {
   const { guidelineId } = useParams()
@@ -31,48 +24,11 @@ export default function GuidelineDetailsPage() {
   }, [helpOpen])
 
   return (
-    <div className="app-page ccf-dashboard ccf-policy-details-page">
-      <header className="top-bar">
-        <div className="brand-area">
-          <span className="brand-name">CCF</span>
-          <span className="brand-divider" />
-          <span className="workspace-name">
-            Insurance Policy Review Workspace
-          </span>
-        </div>
-
-        <div className="top-right">
-          <button
-            type="button"
-            className="ccf-help-button"
-            aria-label="Help with guideline details"
-            title="Help with guideline details"
-            onClick={() => setHelpOpen(true)}
-          >
-            ?
-          </button>
-
-          <div className="user-area">
-            <div className="user-avatar">SC</div>
-            <span>Sarah Chen</span>
-          </div>
-        </div>
-      </header>
-
-      <div className="app-body">
-        <aside className="sidebar" aria-label="Main navigation">
-          {navigation.map((item) => (
-            <NavLink
-              key={item.path}
-              to={item.path}
-              className={({ isActive }) =>
-                `nav-item${isActive ? ' active' : ''}`
-              }
-            >
-              {item.label}
-            </NavLink>
-          ))}
-        </aside>
+    <WorkspaceShell
+      pageClassName="ccf-policy-details-page"
+      helpLabel="Help with guideline details"
+      onHelp={() => setHelpOpen(true)}
+    >
 
         <main className="ccf-policy-details-content">
           <Link to="/guidelines" className="ccf-policy-details-back">
@@ -151,7 +107,6 @@ export default function GuidelineDetailsPage() {
             </>
           )}
         </main>
-      </div>
 
       {helpOpen && (
         <div
@@ -198,6 +153,6 @@ export default function GuidelineDetailsPage() {
           </div>
         </div>
       )}
-    </div>
+    </WorkspaceShell>
   )
 }

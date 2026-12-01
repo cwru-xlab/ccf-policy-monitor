@@ -8,23 +8,6 @@
   background: #f5f7f6;
 }
 
-/* GREEN HEADER */
-
-.ccf-policy-selection-page .top-bar {
-  background: #24764b !important;
-  background-color: #24764b !important;
-}
-
-.ccf-policy-selection-page .top-bar .brand-name,
-.ccf-policy-selection-page .top-bar .workspace-name,
-.ccf-policy-selection-page .top-bar .user-area {
-  color: #ffffff;
-}
-
-.ccf-policy-selection-page .top-bar .brand-divider {
-  background: rgba(255, 255, 255, 0.35);
-}
-
 /* LAYOUT */
 
 .ccf-policy-selection-page .app-body {

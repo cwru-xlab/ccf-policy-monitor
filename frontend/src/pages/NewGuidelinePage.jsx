@@ -1,5 +1,6 @@
 import { useRef, useState } from 'react'
-import { Link, NavLink, useNavigate } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
+import WorkspaceShell from '../components/WorkspaceShell'
 import { uploadGuidelineDocument } from '../api'
 import './DashboardPage.css'
 import './GuidelinesPage.css'
@@ -13,14 +14,6 @@ function getSavedArray(key) {
   }
 }
 
-const navigation = [
-  { label: 'Dashboard', path: '/dashboard' },
-  { label: 'Review Sessions', path: '/reviews' },
-  { label: 'Policy Database', path: '/policies' },
-  { label: 'Guideline Database', path: '/guidelines' },
-  { label: 'Document Mappings', path: '/mappings' },
-  { label: 'Audit Log', path: '/audit-log' },
-]
 
 function NewGuidelinePage() {
   const navigate = useNavigate()
@@ -144,47 +137,11 @@ function NewGuidelinePage() {
   }
 
   return (
-    <div className="app-page ccf-dashboard ccf-guidelines-page">
-      <header className="top-bar">
-        <div className="brand-area">
-          <span className="brand-name">CCF</span>
-          <span className="brand-divider" />
-          <span className="workspace-name">
-            Insurance Policy Review Workspace
-          </span>
-        </div>
-
-        <div className="top-right">
-          <button
-            type="button"
-            className="ccf-help-button"
-            aria-label="Help with guideline uploads"
-            onClick={() => setHelpOpen(true)}
-          >
-            ?
-          </button>
-
-          <div className="user-area">
-            <div className="user-avatar">SC</div>
-            <span>Sarah Chen</span>
-          </div>
-        </div>
-      </header>
-
-      <div className="app-body">
-        <aside className="sidebar" aria-label="Main navigation">
-          {navigation.map((item) => (
-            <NavLink
-              key={item.path}
-              to={item.path}
-              className={({ isActive }) =>
-                `nav-item${isActive ? ' active' : ''}`
-              }
-            >
-              {item.label}
-            </NavLink>
-          ))}
-        </aside>
+    <WorkspaceShell
+      pageClassName="ccf-guidelines-page"
+      helpLabel="Help with guideline uploads"
+      onHelp={() => setHelpOpen(true)}
+    >
 
         <main className="ccf-guidelines-content">
           <Link
@@ -306,7 +263,6 @@ function NewGuidelinePage() {
             </div>
           </form>
         </main>
-      </div>
 
       {helpOpen && (
         <div
@@ -356,7 +312,7 @@ function NewGuidelinePage() {
           </div>
         </div>
       )}
-    </div>
+    </WorkspaceShell>
   )
 }
 

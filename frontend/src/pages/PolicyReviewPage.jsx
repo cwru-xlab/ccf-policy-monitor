@@ -1,6 +1,7 @@
 
 import { useEffect, useState } from 'react'
-import { Link, NavLink, useNavigate } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
+import WorkspaceShell from '../components/WorkspaceShell'
 import './DashboardPage.css'
 import './PolicyReviewPage.css'
 
@@ -133,14 +134,6 @@ const originalReviews = [
   },
 ]
 
-const navigation = [
-  { label: 'Home', path: '/dashboard' },
-  { label: 'Policy Database', path: '/policies' },
-  { label: 'Document Mappings', path: '/mappings' },
-  { label: 'Guideline Database', path: '/guidelines' },
-  { label: 'Review Sessions', path: '/reviews' },
-  { label: 'Audit Log', path: '/audit-log' },
-]
 
 function getSavedReviews() {
   try {
@@ -278,49 +271,11 @@ function PolicyReviewPage() {
   }
 
   return (
-    <div className="app-page ccf-dashboard ccf-review-page">
-      {/* HEADER */}
-      <header className="top-bar">
-        <div className="brand-area">
-          <span className="brand-name">CCF</span>
-          <span className="brand-divider" />
-          <span className="workspace-name">
-            Insurance Policy Review Workspace
-          </span>
-        </div>
-
-        <div className="top-right">
-          <button
-            type="button"
-            className="ccf-help-button"
-            aria-label="Help with Review Sessions"
-            onClick={() => setHelpOpen(true)}
-          >
-            ?
-          </button>
-
-          <div className="user-area">
-            <div className="user-avatar">SC</div>
-            <span>Sarah Chen</span>
-          </div>
-        </div>
-      </header>
-
-      <div className="app-body">
-        {/* SIDEBAR */}
-        <aside className="sidebar" aria-label="Main navigation">
-          {navigation.map((item) => (
-            <NavLink
-              key={item.path}
-              to={item.path}
-              className={({ isActive }) =>
-                `nav-item${isActive ? ' active' : ''}`
-              }
-            >
-              {item.label}
-            </NavLink>
-          ))}
-        </aside>
+    <WorkspaceShell
+      pageClassName="ccf-review-page"
+      helpLabel="Help with Review Sessions"
+      onHelp={() => setHelpOpen(true)}
+    >
 
         {/* MAIN CONTENT */}
         <main className="ccf-review-content">
@@ -600,7 +555,6 @@ function PolicyReviewPage() {
             </section>
           )}
         </main>
-      </div>
 
       {/* HELP WINDOW */}
       {helpOpen && (
@@ -678,7 +632,7 @@ function PolicyReviewPage() {
           </div>
         </div>
       )}
-    </div>
+    </WorkspaceShell>
   )
 }
 

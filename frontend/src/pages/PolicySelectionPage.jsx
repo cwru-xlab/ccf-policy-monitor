@@ -1,6 +1,7 @@
 
 import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
+import WorkspaceShell from '../components/WorkspaceShell'
 
 import './DashboardPage.css'
 import './PolicySelectionPage.css'
@@ -168,52 +169,7 @@ function PolicySelectionPage() {
   }
 
   return (
-    <div className="app-page ccf-dashboard ccf-policy-selection-page">
-      {/* GREEN HEADER */}
-      <header className="top-bar">
-        <div className="brand-area">
-          <span className="brand-name">CCF</span>
-          <span className="brand-divider" />
-          <span className="workspace-name">
-            Insurance Policy Review Workspace
-          </span>
-        </div>
-
-        <div className="top-right">
-          <div className="user-area">
-            <div className="user-avatar">SC</div>
-            <span>Sarah Chen</span>
-          </div>
-        </div>
-      </header>
-
-      <div className="app-body">
-        {/* SIDEBAR */}
-        <aside className="sidebar">
-          <Link to="/dashboard" className="nav-item">
-            Dashboard
-          </Link>
-
-          <Link to="/reviews" className="nav-item active">
-            Review Sessions
-          </Link>
-
-          <Link to="/policies" className="nav-item">
-            Policy Database
-          </Link>
-
-          <Link to="/guidelines" className="nav-item">
-            Guideline Database
-          </Link>
-
-          <Link to="/mappings" className="nav-item">
-            Document Mappings
-          </Link>
-
-          <Link to="/audit-log" className="nav-item">
-            Audit Log
-          </Link>
-        </aside>
+    <WorkspaceShell pageClassName="ccf-policy-selection-page">
 
         {/* MAIN CONTENT */}
         <main className="ccf-policy-selection-content">
@@ -437,8 +393,7 @@ function PolicySelectionPage() {
             </div>
           </section>
         </main>
-      </div>
-    </div>
+    </WorkspaceShell>
   )
 }
 
