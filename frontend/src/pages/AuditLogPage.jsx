@@ -1,6 +1,7 @@
 
 import { useState } from 'react'
-import { NavLink, useNavigate } from 'react-router-dom'
+import { useNavigate } from 'react-router-dom'
+import WorkspaceShell from '../components/WorkspaceShell'
 import './DashboardPage.css'
 import './AuditLogPage.css'
 
@@ -31,14 +32,6 @@ function formatDate(value) {
   })
 }
 
-const navigation = [
-  { label: 'Home', path: '/dashboard' },
-  { label: 'Policy Database', path: '/policies' },
-  { label: 'Document Mappings', path: '/mappings' },
-  { label: 'Guideline Database', path: '/guidelines' },
-  { label: 'Review Sessions', path: '/reviews' },
-  { label: 'Audit Log', path: '/audit-log' },
-]
 
 function AuditLogPage() {
   const navigate = useNavigate()
@@ -277,49 +270,11 @@ function AuditLogPage() {
   ).length
 
   return (
-    <div className="app-page ccf-dashboard ccf-audit-page">
-      {/* HEADER */}
-      <header className="top-bar">
-        <div className="brand-area">
-          <span className="brand-name">CCF</span>
-          <span className="brand-divider" />
-          <span className="workspace-name">
-            Insurance Policy Review Workspace
-          </span>
-        </div>
-
-        <div className="top-right">
-          <button
-            type="button"
-            className="ccf-help-button"
-            aria-label="Help with Audit Log"
-            onClick={() => setHelpOpen(true)}
-          >
-            ?
-          </button>
-
-          <div className="user-area">
-            <div className="user-avatar">SC</div>
-            <span>Sarah Chen</span>
-          </div>
-        </div>
-      </header>
-
-      <div className="app-body">
-        {/* SIDEBAR */}
-        <aside className="sidebar" aria-label="Main navigation">
-          {navigation.map((item) => (
-            <NavLink
-              key={item.path}
-              to={item.path}
-              className={({ isActive }) =>
-                `nav-item${isActive ? ' active' : ''}`
-              }
-            >
-              {item.label}
-            </NavLink>
-          ))}
-        </aside>
+    <WorkspaceShell
+      pageClassName="ccf-audit-page"
+      helpLabel="Help with Audit Log"
+      onHelp={() => setHelpOpen(true)}
+    >
 
         {/* MAIN CONTENT */}
         <main className="ccf-audit-content">
@@ -593,7 +548,6 @@ function AuditLogPage() {
             </section>
           )}
         </main>
-      </div>
 
       {/* HELP DIALOG */}
       {helpOpen && (
@@ -655,7 +609,7 @@ function AuditLogPage() {
           </div>
         </div>
       )}
-    </div>
+    </WorkspaceShell>
   )
 }
 

@@ -420,20 +420,3 @@
     flex-direction: column;
   }
 }
-
-/* Keep the New Review header consistent with CCF green */
-
-.ccf-new-review-page .top-bar {
-  background: #24764b !important;
-  background-color: #24764b !important;
-}
-
-.ccf-new-review-page .top-bar .brand-name,
-.ccf-new-review-page .top-bar .workspace-name,
-.ccf-new-review-page .top-bar .user-area {
-  color: #ffffff;
-}
-
-.ccf-new-review-page .top-bar .brand-divider {
-  background-color: rgba(255, 255, 255, 0.35);
-}

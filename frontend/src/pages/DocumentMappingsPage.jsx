@@ -1,8 +1,12 @@
 
 import { useEffect, useState } from 'react'
-import { Link, NavLink, useNavigate } from 'react-router-dom'
+import { Link, useLocation, useNavigate } from 'react-router-dom'
+import WorkspaceShell from '../components/WorkspaceShell'
 import { listGuidelineChanges } from '../api'
 import AutomatedMapping from '../components/AutomatedMapping'
+import MappingAutomationPanel, {
+  MappingAutomationHelp,
+} from './MappingAutomationPage'
 import {
   getGuidelinesForPolicy,
   getGuidelinePolicyIds,
@@ -27,14 +31,6 @@ const originalGuidelines = [
   { id: 5, name: 'Mental Health Guideline' },
 ]
 
-const navigation = [
-  { label: 'Home', path: '/dashboard' },
-  { label: 'Policy Database', path: '/policies' },
-  { label: 'Document Mappings', path: '/mappings' },
-  { label: 'Guideline Database', path: '/guidelines' },
-  { label: 'Review Sessions', path: '/reviews' },
-  { label: 'Audit Log', path: '/audit-log' },
-]
 
 function getSavedArray(key) {
   try {
@@ -68,10 +64,27 @@ function recordMappingAudit(action, policy, guideline) {
 
 function DocumentMappingsPage() {
   const navigate = useNavigate()
+  const location = useLocation()
+  const isAutomationPath = location.pathname === '/mappings/automation'
 
   const [showNextStep, setShowNextStep] = useState(true)
-  const [mappingMode, setMappingMode] = useState('manual')
+  const [mappingMode, setMappingMode] = useState(
+    isAutomationPath ? 'automation' : 'manual'
+  )
   const [helpOpen, setHelpOpen] = useState(false)
+
+  useEffect(() => {
+    if (isAutomationPath) setMappingMode('automation')
+  }, [isAutomationPath])
+
+  function selectMode(mode) {
+    setMappingMode(mode)
+    if (mode === 'automation') {
+      if (!isAutomationPath) navigate('/mappings/automation')
+      return
+    }
+    if (isAutomationPath) navigate('/mappings')
+  }
 
   // Manual Mapping
   const [policySearch, setPolicySearch] = useState('')
@@ -323,49 +336,15 @@ function DocumentMappingsPage() {
   }
 
   return (
-    <div className="app-page ccf-dashboard ccf-mappings-page">
-      {/* HEADER */}
-      <header className="top-bar">
-        <div className="brand-area">
-          <span className="brand-name">CCF</span>
-          <span className="brand-divider" />
-          <span className="workspace-name">
-            Insurance Policy Review Workspace
-          </span>
-        </div>
-
-        <div className="top-right">
-          <button
-            type="button"
-            className="ccf-help-button"
-            aria-label="Help with document mappings"
-            onClick={() => setHelpOpen(true)}
-          >
-            ?
-          </button>
-
-          <div className="user-area">
-            <div className="user-avatar">SC</div>
-            <span>Sarah Chen</span>
-          </div>
-        </div>
-      </header>
-
-      <div className="app-body">
-        {/* SIDEBAR */}
-        <aside className="sidebar" aria-label="Main navigation">
-          {navigation.map((item) => (
-            <NavLink
-              key={item.path}
-              to={item.path}
-              className={({ isActive }) =>
-                `nav-item${isActive ? ' active' : ''}`
-              }
-            >
-              {item.label}
-            </NavLink>
-          ))}
-        </aside>
+    <WorkspaceShell
+      pageClassName="ccf-mappings-page"
+      helpLabel={
+        mappingMode === 'automation'
+          ? 'Help with mapping automation'
+          : 'Help with document mappings'
+      }
+      onHelp={() => setHelpOpen(true)}
+    >
 
         {/* MAIN CONTENT */}
         <main className="ccf-mappings-content">
@@ -383,7 +362,7 @@ function DocumentMappingsPage() {
               className={
                 mappingMode === 'manual' ? 'selected' : ''
               }
-              onClick={() => setMappingMode('manual')}
+              onClick={() => selectMode('manual')}
             >
               Manual Mapping
             </button>
@@ -393,14 +372,17 @@ function DocumentMappingsPage() {
               className={
                 mappingMode === 'dynamic' ? 'selected' : ''
               }
-              onClick={() => setMappingMode('dynamic')}
+              onClick={() => selectMode('dynamic')}
             >
               Dynamic Mapping
             </button>
 
-            <Link
-              to="/mappings/automation"
-              className="ccf-mappings-automation-link"
+            <button
+              type="button"
+              className={
+                mappingMode === 'automation' ? 'selected' : ''
+              }
+              onClick={() => selectMode('automation')}
             >
               Mapping Automation
               {unreadChanges > 0 && (
@@ -408,7 +390,7 @@ function DocumentMappingsPage() {
                   {unreadChanges} update{unreadChanges === 1 ? '' : 's'}
                 </span>
               )}
-            </Link>
+            </button>
           </div>
 
           {/* MANUAL MAPPING */}
@@ -708,6 +690,8 @@ function DocumentMappingsPage() {
             />
           )}
 
+          {mappingMode === 'automation' && <MappingAutomationPanel />}
+
           {/* NEXT WORKFLOW STEP */}
           {showNextStep && (
             <section
@@ -768,10 +752,13 @@ function DocumentMappingsPage() {
             </section>
           )}
         </main>
-      </div>
 
       {/* HELP DIALOG */}
-      {helpOpen && (
+      {helpOpen && mappingMode === 'automation' && (
+        <MappingAutomationHelp onClose={() => setHelpOpen(false)} />
+      )}
+
+      {helpOpen && mappingMode !== 'automation' && (
         <div
           className="ccf-mappings-help-overlay"
           onMouseDown={(event) => {
@@ -833,7 +820,7 @@ function DocumentMappingsPage() {
           </div>
         </div>
       )}
-    </div>
+    </WorkspaceShell>
   )
 }
 

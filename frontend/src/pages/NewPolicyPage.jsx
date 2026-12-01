@@ -1,20 +1,13 @@
 
 import { useState } from 'react'
-import { Link, NavLink, useNavigate } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
+import WorkspaceShell from '../components/WorkspaceShell'
 import { uploadPolicy } from '../api'
 import JobProgress from '../components/JobProgress'
 import PolicyDocumentViewer from '../components/PolicyDocumentViewer'
 import './DashboardPage.css'
 import './NewPolicyPage.css'
 
-const navigation = [
-  { label: 'Dashboard', path: '/dashboard' },
-  { label: 'Review Sessions', path: '/reviews' },
-  { label: 'Policy Database', path: '/policies' },
-  { label: 'Guideline Database', path: '/guidelines' },
-  { label: 'Document Mappings', path: '/mappings' },
-  { label: 'Audit Log', path: '/audit-log' },
-]
 
 function getSavedArray(key) {
   try {
@@ -163,53 +156,11 @@ function NewPolicyPage() {
   }
 
   return (
-    <div className="app-page ccf-dashboard ccf-new-policy-page">
-      {/* HEADER */}
-      <header className="top-bar">
-        <div className="brand-area">
-          <span className="brand-name">CCF</span>
-          <span className="brand-divider" />
-          <span className="workspace-name">
-            Insurance Policy Review Workspace
-          </span>
-        </div>
-
-        <div className="top-right">
-          <button
-            type="button"
-            className="ccf-new-policy-help-button"
-            aria-label="Help with uploading policies"
-            onClick={() => setHelpOpen(true)}
-          >
-            ?
-          </button>
-
-          <div className="user-area">
-            <div className="user-avatar">SC</div>
-            <span>Sarah Chen</span>
-          </div>
-        </div>
-      </header>
-
-      <div className="app-body">
-        {/* SIDEBAR */}
-        <aside className="sidebar">
-          {navigation.map((item) => (
-            <NavLink
-              key={item.path}
-              to={item.path}
-              className={() =>
-                `nav-item${
-                  item.path === '/policies'
-                    ? ' active'
-                    : ''
-                }`
-              }
-            >
-              {item.label}
-            </NavLink>
-          ))}
-        </aside>
+    <WorkspaceShell
+      pageClassName="ccf-new-policy-page"
+      helpLabel="Help with uploading policies"
+      onHelp={() => setHelpOpen(true)}
+    >
 
         {/* MAIN CONTENT */}
         <main className="ccf-new-policy-content">
@@ -430,7 +381,6 @@ function NewPolicyPage() {
             />
           )}
         </main>
-      </div>
 
       {/* HELP DIALOG */}
       {helpOpen && (
@@ -486,7 +436,7 @@ function NewPolicyPage() {
           </div>
         </div>
       )}
-    </div>
+    </WorkspaceShell>
   )
 }
 

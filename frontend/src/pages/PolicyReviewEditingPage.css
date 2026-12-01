@@ -8,21 +8,6 @@
   background: #f5f7f6;
 }
 
-.ccf-policy-editor-page .top-bar {
-  background: #24764b !important;
-  background-color: #24764b !important;
-}
-
-.ccf-policy-editor-page .top-bar .brand-name,
-.ccf-policy-editor-page .top-bar .workspace-name,
-.ccf-policy-editor-page .top-bar .user-area {
-  color: #ffffff;
-}
-
-.ccf-policy-editor-page .top-bar .brand-divider {
-  background: rgba(255, 255, 255, 0.35);
-}
-
 .ccf-policy-editor-page .app-body {
   display: flex;
   min-height: calc(100vh - 64px);

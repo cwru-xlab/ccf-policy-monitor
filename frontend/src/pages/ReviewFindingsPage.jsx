@@ -1,6 +1,7 @@
 
 import { useState } from 'react'
-import { Link, NavLink, useNavigate } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
+import WorkspaceShell from '../components/WorkspaceShell'
 import {
   getGuidelinesForPolicies,
   getGuidelinesForPolicy,
@@ -42,14 +43,6 @@ function getSavedObject(key) {
   }
 }
 
-const navigation = [
-  { label: 'Dashboard', path: '/dashboard' },
-  { label: 'Review Sessions', path: '/reviews' },
-  { label: 'Policy Database', path: '/policies' },
-  { label: 'Guideline Database', path: '/guidelines' },
-  { label: 'Document Mappings', path: '/mappings' },
-  { label: 'Audit Log', path: '/audit-log' },
-]
 
 function ReviewFindingsPage() {
   const navigate = useNavigate()
@@ -341,51 +334,11 @@ function ReviewFindingsPage() {
   // ==========================================
 
   return (
-    <div className="app-page ccf-dashboard ccf-review-findings-page">
-      {/* GREEN CCF HEADER */}
-      <header className="top-bar">
-        <div className="brand-area">
-          <span className="brand-name">CCF</span>
-          <span className="brand-divider" />
-          <span className="workspace-name">
-            Insurance Policy Review Workspace
-          </span>
-        </div>
-
-        <div className="top-right">
-          <button
-            type="button"
-            className="ccf-findings-help-button"
-            aria-label="Help with review findings"
-            onClick={() => setHelpOpen(true)}
-          >
-            ?
-          </button>
-
-          <div className="user-area">
-            <div className="user-avatar">SC</div>
-            <span>Sarah Chen</span>
-          </div>
-        </div>
-      </header>
-
-      <div className="app-body">
-        {/* SIDEBAR */}
-        <aside className="sidebar">
-          {navigation.map((item) => (
-            <NavLink
-              key={item.path}
-              to={item.path}
-              className={() =>
-                `nav-item${
-                  item.path === '/reviews' ? ' active' : ''
-                }`
-              }
-            >
-              {item.label}
-            </NavLink>
-          ))}
-        </aside>
+    <WorkspaceShell
+      pageClassName="ccf-review-findings-page"
+      helpLabel="Help with review findings"
+      onHelp={() => setHelpOpen(true)}
+    >
 
         {/* MAIN CONTENT */}
         <main className="review-findings-content">
@@ -805,7 +758,6 @@ function ReviewFindingsPage() {
             )}
           </section>
         </main>
-      </div>
 
       {/* HELP DIALOG */}
       {helpOpen && (
@@ -865,7 +817,7 @@ function ReviewFindingsPage() {
           </div>
         </div>
       )}
-    </div>
+    </WorkspaceShell>
   )
 }
 

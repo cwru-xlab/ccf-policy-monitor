@@ -3939,15 +3939,15 @@ body,
 }
 
 .nav-item:hover {
-  background: var(--cc-light-blue);
-  color: var(--cc-blue);
+  background: #f0f7f4;
+  color: #4b5563;
 }
 
 .nav-item.active {
-  background: var(--cc-light-blue);
-  color: var(--cc-blue);
-  border-left-color: var(--cc-blue);
-  font-weight: 600;
+  background: #e6f4ee;
+  color: #006447;
+  border-left-color: #007a59;
+  font-weight: 700;
 }
 
 
@@ -4321,7 +4321,7 @@ input[type="radio"],
 
 /* Main top navigation */
 .top-bar {
-  background: var(--brand-blue);
+  background: #007a59;
 }
 
 /* Main text */
@@ -4334,13 +4334,14 @@ input[type="radio"],
 
 /* Active sidebar */
 .nav-item.active {
-  background: #e8f4fa;
-  color: var(--brand-blue);
-  border-left-color: var(--brand-blue);
+  background: #e6f4ee;
+  color: #006447;
+  border-left-color: #007a59;
+  font-weight: 700;
 }
 
 .nav-item:hover {
-  background: #f0f7fa;
+  background: #f0f7f4;
 }
 
 /* Main links */
