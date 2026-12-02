@@ -2,6 +2,7 @@
 import { useEffect, useState } from 'react'
 import { Link, useLocation, useNavigate } from 'react-router-dom'
 import WorkspaceShell from '../components/WorkspaceShell'
+import ContinueButton from '../components/ContinueButton'
 import { listGuidelineChanges } from '../api'
 import AutomatedMapping from '../components/AutomatedMapping'
 import MappingAutomationPanel, {
@@ -67,7 +68,6 @@ function DocumentMappingsPage() {
   const location = useLocation()
   const isAutomationPath = location.pathname === '/mappings/automation'
 
-  const [showNextStep, setShowNextStep] = useState(true)
   const [mappingMode, setMappingMode] = useState(
     isAutomationPath ? 'automation' : 'manual'
   )
@@ -692,65 +692,11 @@ function DocumentMappingsPage() {
 
           {mappingMode === 'automation' && <MappingAutomationPanel />}
 
-          {/* NEXT WORKFLOW STEP */}
-          {showNextStep && (
-            <section
-              style={{
-                marginTop: '26px',
-                padding: '22px',
-                background: '#ffffff',
-                border: '1px solid #dfe5eb',
-                borderRadius: '10px',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'space-between',
-                flexWrap: 'wrap',
-                gap: '18px',
-              }}
-            >
-              <div>
-                <h2
-                  style={{
-                    margin: '0 0 8px',
-                    fontSize: '16px',
-                    color: '#172033',
-                  }}
-                >
-                  Continue to the Next Step?
-                </h2>
-
-                <p
-                  style={{
-                    margin: 0,
-                    fontSize: '13px',
-                    color: '#667085',
-                    lineHeight: '1.5',
-                  }}
-                >
-                  Would you like to go to Guideline Database
-                  to view or manage clinical guidelines?
-                </p>
-              </div>
-
-              <div style={{ display: 'flex', gap: '10px' }}>
-                <button
-                  type="button"
-                  className="ccf-mappings-primary-button"
-                  onClick={() => navigate('/guidelines')}
-                >
-                  Yes
-                </button>
-
-                <button
-                  type="button"
-                  className="ccf-mappings-secondary-button"
-                  onClick={() => setShowNextStep(false)}
-                >
-                  No
-                </button>
-              </div>
-            </section>
-          )}
+          <ContinueButton
+            watchKey="manualGuidelineMappings"
+            to="/reviews"
+            label="Review Sessions"
+          />
         </main>
 
       {/* HELP DIALOG */}

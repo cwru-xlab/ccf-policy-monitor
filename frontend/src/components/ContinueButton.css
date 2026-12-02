@@ -1,0 +1,52 @@
+.ccf-continue-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 26px;
+  padding: 16px 20px;
+  background: #e6f4ee;
+  border: 1px solid #c9e4d6;
+  border-left: 4px solid #24764b;
+  border-radius: 10px;
+}
+
+.ccf-continue-strip-text {
+  margin: 0;
+  color: #172033;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.ccf-continue-strip-text strong {
+  color: #24764b;
+}
+
+.ccf-continue-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 12px 26px;
+  background: #24764b;
+  border: 1px solid #24764b;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(36, 118, 75, 0.25);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+
+.ccf-continue-button:hover {
+  background: #195c39;
+  box-shadow: 0 4px 10px rgba(36, 118, 75, 0.3);
+}
+
+.ccf-continue-button:focus-visible {
+  outline: 3px solid #9fd2b6;
+  outline-offset: 2px;
+}

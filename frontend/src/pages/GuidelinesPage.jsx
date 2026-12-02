@@ -31,7 +31,6 @@ function GuidelinesPage() {
   const [search, setSearch] = useState('')
   const [sort, setSort] = useState('Most recent')
   const [helpOpen, setHelpOpen] = useState(false)
-  const [showNextStep, setShowNextStep] = useState(true)
 
   const [deletedGuidelineIds, setDeletedGuidelineIds] = useState(() =>
     getSavedArray('deletedGuidelineIds')
@@ -319,76 +318,6 @@ function GuidelinesPage() {
               </Link>
             </div>
           </section>
-
-          {/* NEXT WORKFLOW STEP */}
-          {showNextStep && (
-            <section
-              style={{
-                marginTop: '26px',
-                padding: '22px',
-                background: '#ffffff',
-                border: '1px solid #dfe5eb',
-                borderRadius: '10px',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'space-between',
-                flexWrap: 'wrap',
-                gap: '18px',
-              }}
-            >
-              <div>
-                <h2
-                  style={{
-                    margin: '0 0 8px',
-                    fontSize: '16px',
-                    color: '#172033',
-                  }}
-                >
-                  Continue to the Next Step?
-                </h2>
-
-                <p
-                  style={{
-                    margin: 0,
-                    fontSize: '13px',
-                    color: '#667085',
-                    lineHeight: '1.5',
-                  }}
-                >
-                  Would you like to go to Review Sessions
-                  to create or continue an insurance policy review?
-                </p>
-              </div>
-
-              <div style={{ display: 'flex', gap: '10px' }}>
-                <button
-                  type="button"
-                  className="ccf-guidelines-primary-button"
-                  onClick={() => navigate('/reviews')}
-                >
-                  Yes
-                </button>
-
-                <button
-                  type="button"
-                  onClick={() => setShowNextStep(false)}
-                  style={{
-                    minHeight: '40px',
-                    padding: '10px 18px',
-                    background: '#ffffff',
-                    border: '1px solid #cbd5e1',
-                    borderRadius: '8px',
-                    color: '#344054',
-                    fontSize: '13px',
-                    fontWeight: '700',
-                    cursor: 'pointer',
-                  }}
-                >
-                  No
-                </button>
-              </div>
-            </section>
-          )}
         </main>
 
       {/* HELP WINDOW */}
