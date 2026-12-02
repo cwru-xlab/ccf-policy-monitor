@@ -4,7 +4,8 @@ const navigation = [
   { label: 'Home', path: '/dashboard', end: true },
   { label: 'Policy Database', path: '/policies' },
   { label: 'Document Mappings', path: '/mappings' },
-  { label: 'Guideline Database', path: '/guidelines' },
+  // Hidden from the sidebar
+  // { label: 'Guideline Database', path: '/guidelines' },
   { label: 'Review Sessions', path: '/reviews' },
   { label: 'Audit Log', path: '/audit-log' },
 ]
