@@ -69,7 +69,7 @@ function DocumentMappingsPage() {
   const isAutomationPath = location.pathname === '/mappings/automation'
 
   const [mappingMode, setMappingMode] = useState(
-    isAutomationPath ? 'automation' : 'manual'
+    isAutomationPath ? 'automation' : 'dynamic'
   )
   const [helpOpen, setHelpOpen] = useState(false)
 
@@ -360,21 +360,21 @@ function DocumentMappingsPage() {
             <button
               type="button"
               className={
-                mappingMode === 'manual' ? 'selected' : ''
-              }
-              onClick={() => selectMode('manual')}
-            >
-              Manual Mapping
-            </button>
-
-            <button
-              type="button"
-              className={
                 mappingMode === 'dynamic' ? 'selected' : ''
               }
               onClick={() => selectMode('dynamic')}
             >
               Dynamic Mapping
+            </button>
+
+            <button
+              type="button"
+              className={
+                mappingMode === 'manual' ? 'selected' : ''
+              }
+              onClick={() => selectMode('manual')}
+            >
+              Manual Mapping
             </button>
 
             <button

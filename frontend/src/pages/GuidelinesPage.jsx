@@ -204,7 +204,6 @@ function GuidelinesPage() {
                     <th>Guideline Name</th>
                     <th>Date Created</th>
                     <th>Last Updated</th>
-                    <th>Status</th>
                     <th>Associated Policies</th>
                   </tr>
                 </thead>
@@ -256,18 +255,6 @@ function GuidelinesPage() {
                         </td>
 
                         <td>
-                          <span
-                            className={`ccf-guideline-status ${
-                              guideline.status === 'Completed'
-                                ? 'completed'
-                                : 'in-review'
-                            }`}
-                          >
-                            {guideline.status || 'Not assigned'}
-                          </span>
-                        </td>
-
-                        <td>
                           {associatedPolicies.length > 0 ? (
                             <div className="ccf-guideline-policy-links">
                               {associatedPolicies.map((policy) => (
@@ -292,7 +279,7 @@ function GuidelinesPage() {
                   {visibleGuidelines.length === 0 && (
                     <tr>
                       <td
-                        colSpan={5}
+                        colSpan={4}
                         className="ccf-guidelines-empty"
                       >
                         No guidelines match your search.

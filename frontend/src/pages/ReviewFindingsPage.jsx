@@ -1,5 +1,5 @@
 
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import WorkspaceShell from '../components/WorkspaceShell'
 import {
@@ -165,6 +165,20 @@ function ReviewFindingsPage() {
     setCheckError(failures.join('\n'))
     setChecking(false)
   }
+
+  const autoCheckStarted = useRef(false)
+
+  useEffect(() => {
+    if (autoCheckStarted.current) return
+    autoCheckStarted.current = true
+    if (
+      pairCount > 0 &&
+      !lastChecked &&
+      currentReview?.status !== 'Completed'
+    ) {
+      runConflictCheck()
+    }
+  }, [])
 
   // ==========================================
   // SUMMARY COUNTS
@@ -359,9 +373,9 @@ function ReviewFindingsPage() {
               <h1>{reviewName}</h1>
 
               <p className="ccf-findings-subtitle">
-                Run the conflict check on the mapped policies
-                and guidelines, then act on each conflict it
-                reports.
+                The conflict check runs on the mapped policies
+                and guidelines when the review opens. Act on
+                each conflict it reports.
               </p>
 
               {reviewDescription && (
@@ -738,7 +752,17 @@ function ReviewFindingsPage() {
 
             {visibleResults.length === 0 && (
               <div className="ccf-findings-empty">
-                {results.length === 0 ? (
+                {results.length === 0 && checking ? (
+                  <>
+                    <strong>Running the conflict check…</strong>
+
+                    <p>
+                      Results will appear here as each mapped
+                      guideline is checked. This can take a
+                      minute.
+                    </p>
+                  </>
+                ) : results.length === 0 ? (
                   <>
                     <strong>
                       No conflict-check results yet.
@@ -746,8 +770,8 @@ function ReviewFindingsPage() {
 
                     <p>
                       Your selected policies and their mapped
-                      guidelines are listed above. Run the
-                      conflict check to compare each mapped
+                      guidelines are listed above. The
+                      conflict check compares each mapped
                       pair that has uploaded documents.
                     </p>
                   </>
@@ -790,9 +814,11 @@ function ReviewFindingsPage() {
             </div>
 
             <p>
-              Run the conflict check to compare each mapped
+              The conflict check starts automatically when
+              a review opens and compares each mapped
               guideline with its policies. Only pairs that
-              have uploaded documents are sent.
+              have uploaded documents are sent. Use Re-run
+              Conflict Check to check again.
             </p>
 
             <p>
