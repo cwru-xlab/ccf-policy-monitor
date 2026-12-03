@@ -225,3 +225,18 @@ async def test_unknown_policy_and_missing_key(client, monkeypatch):
 def test_snapshot_ids_match_stored_documents():
     snap = tracking.Snapshot(b"x", "text/plain", "ab" * 32, "t")
     assert f"{db.WEB_DISCOVERY_SOURCE_KEY}-{snap.sha256[:16]}" == "web_discovery-abababababababab"
+
+
+async def test_rejected_authority_is_no_longer_proposed(client, web, monkeypatch):
+    await _discover(client, monkeypatch, "https://www.uspstf.org/crc",
+                    "https://www.cancer.org/crc-guideline")
+    decided = await client.post("/mapping/authorities/uspstf.org/decide",
+                                json={"status": "rejected"})
+    assert decided.status_code == 200, decided.text
+
+    pending = (await client.get("/mapping/proposals", params={"status": "proposed"})).json()
+    assert {p["url"] for p in pending} == {"https://www.cancer.org/crc-guideline"}
+
+    web.pages["https://www.uspstf.org/crc-2027"] = "# CRC 2027\nScreen adults aged 40 to 75.\n"
+    again = await _discover(client, monkeypatch, "https://www.uspstf.org/crc-2027")
+    assert again["guidelines_proposed"] == 0

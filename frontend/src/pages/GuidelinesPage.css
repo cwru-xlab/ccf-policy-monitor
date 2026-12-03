@@ -167,20 +167,16 @@
 }
 
 .ccf-guidelines-table th:nth-child(1) {
-  width: 30%;
+  width: 36%;
 }
 
 .ccf-guidelines-table th:nth-child(2),
 .ccf-guidelines-table th:nth-child(3) {
-  width: 15%;
+  width: 17%;
 }
 
 .ccf-guidelines-table th:nth-child(4) {
-  width: 14%;
-}
-
-.ccf-guidelines-table th:nth-child(5) {
-  width: 26%;
+  width: 30%;
 }
 
 .ccf-guidelines-table thead {
@@ -251,25 +247,6 @@ a.ccf-guideline-name:hover {
   margin: 7px 0 0;
   color: var(--guideline-muted);
   font-size: 12px;
-}
-
-.ccf-guideline-status {
-  display: inline-block;
-  padding: 6px 10px;
-  border-radius: 6px;
-  font-size: 11px;
-  font-weight: 700;
-  white-space: nowrap;
-}
-
-.ccf-guideline-status.completed {
-  background: #e1f5e9;
-  color: #087653;
-}
-
-.ccf-guideline-status.in-review {
-  background: #fff2cf;
-  color: #946000;
 }
 
 .ccf-guideline-policy-links {

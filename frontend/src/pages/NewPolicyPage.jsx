@@ -27,7 +27,6 @@ function NewPolicyPage() {
   const [uploading, setUploading] = useState(false)
   const [progress, setProgress] = useState(null)
   const [uploadError, setUploadError] = useState('')
-  const [parsedPolicy, setParsedPolicy] = useState(null)
   const [helpOpen, setHelpOpen] = useState(false)
   const [uploadSuccess, setUploadSuccess] = useState(false)
   const [documentId, setDocumentId] = useState(null)
@@ -54,7 +53,6 @@ function NewPolicyPage() {
 
     setUploadError('')
     setUploadSuccess(false)
-    setParsedPolicy(null)
     setDocumentId(null)
   }
 
@@ -63,7 +61,6 @@ function NewPolicyPage() {
     setSelectedFile(null)
     setUploadError('')
     setUploadSuccess(false)
-    setParsedPolicy(null)
     setDocumentId(null)
   }
 
@@ -81,7 +78,6 @@ function NewPolicyPage() {
 
     setUploading(true)
     setUploadError('')
-    setParsedPolicy(null)
     setUploadSuccess(false)
     setDocumentId(null)
     setProgress({
@@ -95,14 +91,12 @@ function NewPolicyPage() {
     // view and can be deleted or re-uploaded.
     let parseFailed = false
     let storedDocumentId = null
-    let policy = null
 
     try {
-      policy = await uploadPolicy(selectedFile.file, (id) => {
+      await uploadPolicy(selectedFile.file, (id) => {
         storedDocumentId = id
         setDocumentId(id)
       }, setProgress)
-      setParsedPolicy(policy)
     } catch (error) {
       setUploadError(
         error instanceof Error
@@ -333,44 +327,26 @@ function NewPolicyPage() {
           {uploading && progress && <JobProgress progress={progress} />}
 
           {/* ACTION BUTTONS */}
-          <div className="ccf-new-policy-actions">
-            <button
-              type="button"
-              className="ccf-new-policy-secondary-button"
-              onClick={() => navigate('/policies')}
-              disabled={uploading}
-            >
-              Cancel
-            </button>
+          {!uploadSuccess && (
+            <div className="ccf-new-policy-actions">
+              <button
+                type="button"
+                className="ccf-new-policy-secondary-button"
+                onClick={() => navigate('/policies')}
+                disabled={uploading}
+              >
+                Cancel
+              </button>
 
-            <button
-              type="button"
-              className="ccf-new-policy-primary-button"
-              onClick={uploadDocuments}
-              disabled={uploading || uploadSuccess}
-            >
-              {uploading
-                ? 'Uploading and Parsing...'
-                : uploadSuccess
-                  ? 'Upload Complete'
-                  : 'Upload Documents'}
-            </button>
-          </div>
-
-          {/* BACKEND PARSE RESULT */}
-          {parsedPolicy && (
-            <section className="ccf-new-policy-card">
-              <div className="ccf-new-policy-card-heading">
-                <h2>Parsed Policy Result</h2>
-                <p>
-                  Raw response returned by the backend.
-                </p>
-              </div>
-
-              <pre className="ccf-new-policy-result">
-                {JSON.stringify(parsedPolicy, null, 2)}
-              </pre>
-            </section>
+              <button
+                type="button"
+                className="ccf-new-policy-primary-button"
+                onClick={uploadDocuments}
+                disabled={uploading}
+              >
+                {uploading ? 'Uploading and Parsing...' : 'Upload Documents'}
+              </button>
+            </div>
           )}
 
           {documentId && (

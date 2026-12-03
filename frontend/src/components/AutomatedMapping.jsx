@@ -127,6 +127,7 @@ function AutomatedMapping({ policies, onMapped }) {
     try {
       await decideAuthority(authorityId, status)
       setAuthorities((prev) => prev.filter((a) => a.authority_id !== authorityId))
+      if (status === 'rejected') await loadResults(policy.documentId)
     } catch (e) {
       setError(e.message)
     }
@@ -261,7 +262,9 @@ function AutomatedMapping({ policies, onMapped }) {
             <>
               <h3>Proposed authorities</h3>
               <p className="auto-muted">
-                Approved authorities are watched for new guidance on scheduled runs.
+                Approve an authority to have scheduled runs watch it for new guidance.
+                Reject it and no more guidelines from that source will be shown: its
+                pending guidelines are removed from this list and future searches skip it.
               </p>
               <div className="auto-list">
                 {authorities.map((a) => (
@@ -275,6 +278,7 @@ function AutomatedMapping({ policies, onMapped }) {
                     </div>
                     <div className="auto-item-buttons">
                       <button type="button" className="auto-button-secondary"
+                        title="Stop showing guidelines from this source"
                         onClick={() => decideAuthorityStatus(a.authority_id, 'rejected')}>
                         Reject
                       </button>

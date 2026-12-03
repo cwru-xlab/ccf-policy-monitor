@@ -297,6 +297,11 @@ async def approved_authority_domains() -> list[str]:
     return [r["authority_id"] for r in rows]
 
 
+async def rejected_authority_domains() -> set[str]:
+    rows = await pool().fetch("select authority_id from authority where status = 'rejected'")
+    return {r["authority_id"] for r in rows}
+
+
 async def add_source(source_id: str, url: str, title: str, authority_id: str | None) -> None:
     """Create a tracked_source row for ``url`` unless one exists."""
     await pool().execute(
@@ -329,6 +334,7 @@ async def list_mappings(
         f"""{_MAPPING_SELECT}
             where ($1::text is null or m.status = $1)
               and ($2::text is null or m.policy_document_id = $2)
+              and not (m.status = 'proposed' and coalesce(a.status, '') = 'rejected')
             order by m.proposed_at desc""",
         status, policy_document_id,
     )
