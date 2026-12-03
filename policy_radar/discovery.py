@@ -218,7 +218,10 @@ async def run_agent(
     raise DiscoveryError(f"the agent did not submit proposals within {MAX_TURNS} turns")
 
 
-def brief(policy: Policy, known: set[str], domains: list[str] | None) -> str:
+def brief(
+    policy: Policy, known: set[str], domains: list[str] | None,
+    rejected: set[str] = frozenset(),
+) -> str:
     """The user message: the policy, and what not to propose again."""
     lines = [
         (f"Policy: {policy.title} (number {policy.policy_number}, {policy.doc_type}, "
@@ -229,6 +232,9 @@ def brief(policy: Policy, known: set[str], domains: list[str] | None) -> str:
     ]
     if known:
         lines += ["Already known (do not propose again):", *(f"- {u}" for u in sorted(known))]
+    if rejected:
+        lines += ["Rejected authorities (propose nothing from these sites):",
+                  *(f"- {d}" for d in sorted(rejected))]
     if domains:
         lines.append(
             "This is a scheduled check for NEW or UPDATED guidance from approved authorities. "
@@ -246,6 +252,7 @@ async def store_proposals(
         if aid := domain(a.get("homepage_url", "")):
             await db.add_authority(aid, a["name"], normalize_url(a["homepage_url"]), a["rationale"])
     known = await db.known_urls(policy_document_id)
+    rejected = await db.rejected_authority_domains()
     stored, unverified = 0, []
     for g in proposals.get("guidelines", []):
         url = normalize_url(g["url"])
@@ -254,8 +261,11 @@ async def store_proposals(
             continue
         if url in known:
             continue
+        authority = domain(g.get("authority_homepage_url") or url)
+        if authority in rejected or domain(url) in rejected:
+            continue
         sid = source_id(url)
-        await db.add_source(sid, url, g["title"], domain(g.get("authority_homepage_url") or url))
+        await db.add_source(sid, url, g["title"], authority)
         stored += await db.propose_mapping(sid, policy_document_id, g["rationale"], origin)
         known.add(url)
     return {
@@ -284,8 +294,9 @@ async def discover(policy_document_id: str, scheduled: bool = False) -> dict:
         if not domains:
             return {"policy_document_id": policy_document_id, "skipped": "no approved authorities"}
     known = await db.known_urls(policy_document_id)
+    rejected = await db.rejected_authority_domains()
     proposals, seen = await run_agent(
-        brief(policy, known, domains), domains, progress_from=progress_from
+        brief(policy, known, domains, rejected), domains, progress_from=progress_from
     )
     log.info("discovery for %s: %s", policy_document_id, json.dumps(proposals)[:2000])
     origin = MappingOrigin.SCHEDULED if scheduled else MappingOrigin.DISCOVERY
