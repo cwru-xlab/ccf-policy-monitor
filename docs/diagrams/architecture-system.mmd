@@ -1,0 +1,13 @@
+flowchart TB
+    U([Reviewer]) --> FE["React app in the browser<br/>links, reports and audit log<br/>stay in localStorage"]
+    FE -->|"HTTP /api/*"| API["FastAPI routes"]
+    SCH["Scheduler loop<br/>every 60s"] --> BG["Background jobs"]
+    API --> BG
+    API --> STORE
+    BG --> STORE
+    API --> EXT
+    BG --> EXT
+    STORE[("Storage<br/>Postgres + pgvector<br/>data/objects (raw files)")]
+    EXT["Outside services<br/>AWS Bedrock: Claude, Titan<br/>Firecrawl: search, scrape<br/>Public guideline APIs (jobs only)"]
+    classDef proc fill:#d6e4ff,stroke:#1d4ed8,color:#000
+    class API,SCH,BG proc

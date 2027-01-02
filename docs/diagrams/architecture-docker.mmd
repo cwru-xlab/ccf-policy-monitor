@@ -1,0 +1,16 @@
+flowchart TB
+    subgraph host[Your machine]
+        P8000[localhost:8000]
+        subgraph net[compose network]
+            api["api<br/>built from Dockerfile<br/>python:3.12-slim"]
+            db["db<br/>pgvector/pgvector:pg17<br/>port 5432, NOT published"]
+        end
+        v1[(volume objects)]
+        v2[(volume pgdata)]
+        schema[db/schema.sql]
+    end
+    P8000 --> api
+    api -->|"db:5432"| db
+    api --- v1
+    db --- v2
+    schema -.->|"runs only when pgdata is empty"| db

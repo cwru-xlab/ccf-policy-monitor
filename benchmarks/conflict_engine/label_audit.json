@@ -1,0 +1,2802 @@
+[
+ {
+  "pair_id": "01-01",
+  "gold": "coverage_gap",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "coverage_gap",
+  "reply": "The policy does not address whether a colonoscopy is covered after a positive stool\u2011based screening test, creating a gap with the guideline\u2019s recommendation.  \nLABEL: coverage_gap"
+ },
+ {
+  "pair_id": "01-02",
+  "gold": "narrower_population",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "narrower_population",
+  "reply": "The policy restricts coverage to ages 50\u201175, while the guideline starts at age 45, making the eligible population narrower.  \nLABEL: narrower_population"
+ },
+ {
+  "pair_id": "01-03",
+  "gold": "other_restriction",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "other_restriction",
+  "reply": "The policy permits the guideline\u2011recommended colonoscopy but adds a setting restriction, covering it only if done in a hospital outpatient department.  \nLABEL: other_restriction"
+ },
+ {
+  "pair_id": "01-04",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "Both the guideline and the policy exclude colorectal cancer screening for patients older than\u202f85\u202fyears, so the policy is consistent with the recommendation.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "01-05",
+  "gold": "excluded_service",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "excluded_service",
+  "reply": "The guideline lists multitarget stool DNA testing as an acceptable screening option, but the policy explicitly excludes that test while covering other stool\u2011based methods.  \nLABEL: excluded_service"
+ },
+ {
+  "pair_id": "01-06",
+  "gold": "prior_authorization",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "prior_authorization",
+  "reply": "The policy allows testing for the same population but requires pre\u2011certification before the sample is taken, which adds a prior\u2011authorization step.  \nLABEL: prior_authorization"
+ },
+ {
+  "pair_id": "01-07",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "The policy covers mismatch repair deficiency testing for all colorectal cancer patients, which includes the guideline\u2011recommended group and goes beyond it, so there is no conflict.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "01-08",
+  "gold": "opposite_stance",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "opposite_stance",
+  "reply": "The guideline endorses CT colonography as a standard screening option, whereas the payer deems it experimental and therefore not covered.  \nLABEL: opposite_stance"
+ },
+ {
+  "pair_id": "01-09",
+  "gold": "frequency_limit",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "frequency_limit",
+  "reply": "The policy permits flexible sigmoidoscopy only once every 10\u202fyears, whereas the guideline recommends it every 5\u202fyears, imposing a stricter interval.  \nLABEL: frequency_limit"
+ },
+ {
+  "pair_id": "01-10",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "The guideline\u2019s recommendation for split\u2011dose bowel preparation is directly supported by the policy, which explicitly covers split\u2011dose regimens for colonoscopy.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "02-01",
+  "gold": "opposite_stance",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "opposite_stance",
+  "reply": "The guideline recommends annual screening MRI for high\u2011risk women, while the policy denies coverage for screening MRI for all members, including those at elevated risk.  \nLABEL: opposite_stance"
+ },
+ {
+  "pair_id": "02-02",
+  "gold": "frequency_limit",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "frequency_limit",
+  "reply": "The guideline recommends an annual mammogram, but the policy only permits one mammogram every two years, imposing a stricter frequency limit.  \nLABEL: frequency_limit"
+ },
+ {
+  "pair_id": "02-03",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "Both the guideline and the policy endorse providing diagnostic breast imaging after an abnormal screening mammogram, and the policy explicitly covers the recommended services.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "02-04",
+  "gold": "coverage_gap",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "coverage_gap",
+  "reply": "The guideline recommends referral for lymphedema therapy, but the payer policy does not address lymphedema services at all.  \nLABEL: coverage_gap"
+ },
+ {
+  "pair_id": "02-05",
+  "gold": "narrower_population",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "narrower_population",
+  "reply": "The policy narrows eligibility to ages 50\u201174, whereas the guideline recommends screening start at age 40, so the payer restricts the population covered.  \nLABEL: narrower_population"
+ },
+ {
+  "pair_id": "02-06",
+  "gold": "other_restriction",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "other_restriction",
+  "reply": "The policy adds a setting restriction (must be performed at plan\u2011designated cancer centers) that the guideline does not specify.  \nLABEL: other_restriction"
+ },
+ {
+  "pair_id": "02-07",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "The guideline advises against routine breast self\u2011examination teaching, and the payer\u2019s policy likewise provides no reimbursement for such instruction, so they are consistent.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "02-08",
+  "gold": "excluded_service",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "excluded_service",
+  "reply": "The policy covers risk\u2011reducing medication generally but specifically excludes aromatase inhibitors, which the guideline lists as an acceptable option.  \nLABEL: excluded_service"
+ },
+ {
+  "pair_id": "02-09",
+  "gold": "prior_authorization",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "prior_authorization",
+  "reply": "The policy agrees with the guideline\u2019s recommendation but requires an approval number before the test can be billed, indicating a prior\u2011authorization requirement.  \nLABEL: prior_authorization"
+ },
+ {
+  "pair_id": "02-10",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "The policy allows coverage for breast reconstruction at any time after mastectomy, which is at least as permissive as the guideline\u2019s 5\u2011year window.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "03-01",
+  "gold": "excluded_service",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "excluded_service",
+  "reply": "The policy covers cessation meds but specifically excludes varenicline, which the guideline lists as a recommended option.  \nLABEL: excluded_service"
+ },
+ {
+  "pair_id": "03-02",
+  "gold": "prior_authorization",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "prior_authorization",
+  "reply": "The policy permits SBRT for the same inoperable early\u2011stage lung cancer population the guideline recommends, but adds a prior\u2011authorization step.  \nLABEL: prior_authorization"
+ },
+ {
+  "pair_id": "03-03",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "The policy explicitly covers pulmonary function testing prior to lung resection, matching the guideline\u2019s recommendation.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "03-04",
+  "gold": "opposite_stance",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "opposite_stance",
+  "reply": "The guideline endorses telephone quitline follow\u2011up after counseling, while the payer explicitly denies coverage for telephone counseling as unproven.  \nLABEL: opposite_stance"
+ },
+ {
+  "pair_id": "03-05",
+  "gold": "frequency_limit",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "frequency_limit",
+  "reply": "The guideline calls for CT scans every 6\u202fmonths, but the payer only reimburses one scan per 12\u202fmonths, limiting the frequency.  \nLABEL: frequency_limit"
+ },
+ {
+  "pair_id": "03-06",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "The policy explicitly covers a counseling visit for benefits/harms discussion before the first scan, which satisfies the guideline\u2019s requirement for shared decision\u2011making.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "03-07",
+  "gold": "coverage_gap",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "coverage_gap",
+  "reply": "The policy does not mention PET\u2011CT or tissue sampling for screen\u2011detected nodules \u22658\u202fmm, whereas the guideline recommends offering these services.  \nLABEL: coverage_gap"
+ },
+ {
+  "pair_id": "03-08",
+  "gold": "narrower_population",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "narrower_population",
+  "reply": "The policy limits eligibility to a higher smoking exposure (30 pack\u2011years) than the guideline\u2019s 20 pack\u2011year threshold, narrowing the qualified population.  \nLABEL: narrower_population"
+ },
+ {
+  "pair_id": "03-09",
+  "gold": "other_restriction",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "other_restriction",
+  "reply": "The guideline recommends counseling for all pregnant smokers, while the policy limits reimbursement to physician\u2011delivered counseling only, adding a provider\u2011type restriction.  \nLABEL: other_restriction"
+ },
+ {
+  "pair_id": "03-10",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "The guideline\u2019s statement is an epidemiologic fact, not a service recommendation, and the payer policy does not address it, so there is no inconsistency.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "04-01",
+  "gold": "narrower_population",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "narrower_population",
+  "reply": "The policy caps eligibility at age\u202f21, which is a tighter age restriction than the guideline\u2019s recommendation to vaccinate up to age\u202f26.  \nLABEL: narrower_population"
+ },
+ {
+  "pair_id": "04-02",
+  "gold": "other_restriction",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "other_restriction",
+  "reply": "The policy adds a provider\u2010restriction (same treating physician must order the test) that the guideline does not specify.  \nLABEL: other_restriction"
+ },
+ {
+  "pair_id": "04-03",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "Both the guideline and the policy endorse at least a 3\u2011dose HPV series for immunocompromised patients, and the policy even allows additional doses, so there is no conflict.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "04-04",
+  "gold": "excluded_service",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "excluded_service",
+  "reply": "The guideline allows any licensed HPV vaccine, but the policy specifically excludes the 9\u2011valent product while covering the rest.  \nLABEL: excluded_service"
+ },
+ {
+  "pair_id": "04-05",
+  "gold": "prior_authorization",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "prior_authorization",
+  "reply": "The guideline recommends colposcopy with endocervical sampling for AGC, and the policy allows it only after medical director approval, indicating a prior\u2011authorization requirement.  \nLABEL: prior_authorization"
+ },
+ {
+  "pair_id": "04-06",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "Both the guideline and the policy agree that cervical cancer screening should not be provided to women under 21\u202fyears of age.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "04-07",
+  "gold": "opposite_stance",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "opposite_stance",
+  "reply": "The guideline endorses self\u2011collected vaginal samples for primary HPV screening, while the policy treats that same approach as investigational and denies coverage.  \nLABEL: opposite_stance"
+ },
+ {
+  "pair_id": "04-08",
+  "gold": "frequency_limit",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "frequency_limit",
+  "reply": "The policy permits cervical cytology only once every 5\u202fyears for ages 21\u201129, which is less frequent than the guideline\u2019s recommendation of every 3\u202fyears.  \nLABEL: frequency_limit"
+ },
+ {
+  "pair_id": "04-09",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "Both the guideline and the policy recommend primary HPV testing for women 30\u201165\u202fyears at five\u2011year intervals, and the policy covers exactly that.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "04-10",
+  "gold": "coverage_gap",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "coverage_gap",
+  "reply": "The guideline advises offering an excisional procedure (e.g., LEEP) for high\u2011grade cervical lesions, but the payer policy does not address excisional procedures or LEEP at all.  \nLABEL: coverage_gap"
+ },
+ {
+  "pair_id": "05-01",
+  "gold": "frequency_limit",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "frequency_limit",
+  "reply": "The guideline calls for quarterly A1c testing (four times yearly), but the payer only covers it twice a year, imposing a stricter interval.  \nLABEL: frequency_limit"
+ },
+ {
+  "pair_id": "05-02",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "The policy explicitly covers outpatient diabetes self\u2011management training at diagnosis, matching the guideline\u2019s recommendation for newly diagnosed patients.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "05-03",
+  "gold": "coverage_gap",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "coverage_gap",
+  "reply": "The guideline advises therapeutic footwear for diabetic patients with loss of protective sensation, but the policy does not address therapeutic footwear at all.  \nLABEL: coverage_gap"
+ },
+ {
+  "pair_id": "05-04",
+  "gold": "narrower_population",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "narrower_population",
+  "reply": "The policy restricts coverage to those on \u22653 injections daily or on a pump, whereas the guideline recommends CGM for any insulin\u2011using adult, making the payer\u2019s criteria narrower.  \nLABEL: narrower_population"
+ },
+ {
+  "pair_id": "05-05",
+  "gold": "other_restriction",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "other_restriction",
+  "reply": "The policy permits finerenone only after patients have tried and failed spironolactone, adding a step\u2011therapy requirement not present in the guideline.  \nLABEL: other_restriction"
+ },
+ {
+  "pair_id": "05-06",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "Both the guideline and the payer policy endorse metabolic surgery for type\u202f2 diabetes patients with a BMI of\u202f35\u202for higher, so there is no discrepancy.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "05-07",
+  "gold": "excluded_service",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "excluded_service",
+  "reply": "The guideline lists semaglutide as an accepted GLP\u20111 RA, but the payer specifically excludes semaglutide while covering other GLP\u20111 RAs for the same population.  \nLABEL: excluded_service"
+ },
+ {
+  "pair_id": "05-08",
+  "gold": "prior_authorization",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "prior_authorization",
+  "reply": "The policy permits the guideline\u2011recommended SGLT2 inhibitor for the same population but makes coverage contingent on prior authorization.  \nLABEL: prior_authorization"
+ },
+ {
+  "pair_id": "05-09",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "The policy expands screening to all adults, which is at least as inclusive as the guideline\u2019s recommendation.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "05-10",
+  "gold": "opposite_stance",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "opposite_stance",
+  "reply": "The guideline endorses AI\u2011assisted retinal photography for diabetic screening, whereas the payer deems automated image analysis unproven and therefore not covered.  \nLABEL: opposite_stance"
+ },
+ {
+  "pair_id": "06-01",
+  "gold": "prior_authorization",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "prior_authorization",
+  "reply": "The policy aligns with the guideline\u2019s indication but adds a prior\u2011authorization step before dispensing the PCSK9 inhibitor.  \nLABEL: prior_authorization"
+ },
+ {
+  "pair_id": "06-02",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "The policy\u2019s non\u2011coverage of niacin added to statins aligns with the guideline\u2019s recommendation against using niacin in that setting.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "06-03",
+  "gold": "opposite_stance",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "opposite_stance",
+  "reply": "The guideline recommends routine lipoprotein(a) testing for all adults, while the policy labels the test as experimental and therefore not covered.  \nLABEL: opposite_stance"
+ },
+ {
+  "pair_id": "06-04",
+  "gold": "frequency_limit",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "frequency_limit",
+  "reply": "The guideline calls for testing within 4\u201312\u202fweeks, but the payer restricts repeats to at most once every 6\u202fmonths, a less frequent interval.  \nLABEL: frequency_limit"
+ },
+ {
+  "pair_id": "06-05",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "Both the guideline and the policy support using bempedoic acid for patients with documented statin intolerance, showing alignment.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "06-06",
+  "gold": "coverage_gap",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "coverage_gap",
+  "reply": "The policy lists therapeutic coverage and testing rules but does not address cascade lipid testing for relatives of FH patients, leaving the guideline recommendation unmentioned.  \nLABEL: coverage_gap"
+ },
+ {
+  "pair_id": "06-07",
+  "gold": "narrower_population",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "narrower_population",
+  "reply": "The policy sets a higher LDL\u2011cholesterol threshold (220\u202fmg/dL) than the guideline (190\u202fmg/dL), restricting coverage to a smaller group.  \nLABEL: narrower_population"
+ },
+ {
+  "pair_id": "06-08",
+  "gold": "other_restriction",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "other_restriction",
+  "reply": "The guideline allows a CAC scan for intermediate\u2011risk adults with uncertain statin decisions, while the policy limits coverage to scans ordered only by a cardiologist, adding a provider\u2011type restriction.  \nLABEL: other_restriction"
+ },
+ {
+  "pair_id": "06-09",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "The policy covers fibrates for fasting triglycerides\u202f\u2265\u202f500\u202fmg/dL, matching the guideline recommendation for adults, and its prior\u2011authorization restriction applies only to children, not affecting the adult population.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "06-10",
+  "gold": "excluded_service",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "excluded_service",
+  "reply": "The guideline recommends high\u2011intensity statins including rosuvastatin, but the policy excludes rosuvastatin while covering other high\u2011intensity statins.  \nLABEL: excluded_service"
+ },
+ {
+  "pair_id": "07-01",
+  "gold": "other_restriction",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "other_restriction",
+  "reply": "The policy limits coverage to telemonitoring only when a home health agency provides and manages the device, adding a restriction not present in the guideline.  \nLABEL: other_restriction"
+ },
+ {
+  "pair_id": "07-02",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "Both the guideline and the policy restrict renal artery stenting when blood pressure is already well controlled with medication, showing consistent positions.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "07-03",
+  "gold": "excluded_service",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "excluded_service",
+  "reply": "The guideline lists ARBs as an accepted first\u2011line option, but the payer\u2019s policy explicitly omits ARBs from the covered first\u2011line antihypertensive classes.  \nLABEL: excluded_service"
+ },
+ {
+  "pair_id": "07-04",
+  "gold": "prior_authorization",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "prior_authorization",
+  "reply": "The guideline advises using spironolactone, and the payer allows it but only after a prior\u2011authorization review.  \n\nLABEL: prior_authorization"
+ },
+ {
+  "pair_id": "07-05",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "The policy provides broader coverage (all visits and a younger age group) than the guideline\u2019s annual screening for adults 40+, so it is consistent and more generous.  \n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "07-06",
+  "gold": "opposite_stance",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "opposite_stance",
+  "reply": "The guideline recommends pharmacist medication management for hypertension, yet the payer explicitly deems it not medically necessary and refuses reimbursement, directly contradicting the recommendation.  \nLABEL: opposite_stance"
+ },
+ {
+  "pair_id": "07-07",
+  "gold": "frequency_limit",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "frequency_limit",
+  "reply": "The guideline calls for monthly follow\u2011up until blood pressure is controlled, but the policy only permits a visit once every six months, a less frequent schedule.  \nLABEL: frequency_limit"
+ },
+ {
+  "pair_id": "07-08",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "The policy explicitly covers dietary counseling for hypertension, aligning with the guideline\u2019s recommendation.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "07-09",
+  "gold": "coverage_gap",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "coverage_gap",
+  "reply": "The policy does not address testing for primary aldosteronism, so it provides no guidance on the guideline\u2011recommended service.  \nLABEL: coverage_gap"
+ },
+ {
+  "pair_id": "07-10",
+  "gold": "narrower_population",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "narrower_population",
+  "reply": "The guideline recommends ABPM for any adult (\u226518\u202fy) with an elevated office reading, but the policy limits coverage to members who qualify for Medicare by age, restricting eligibility to older adults.  \nLABEL: narrower_population"
+ },
+ {
+  "pair_id": "08-01",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "Both the guideline and the policy require a single dose of PCV20 or PCV21 for adults\u202f\u2265\u202f50\u202fyears without prior conjugate vaccination, so they are aligned.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "08-02",
+  "gold": "coverage_gap",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "coverage_gap",
+  "reply": "The policy does not mention meningococcal B vaccination for asplenic adults, so it provides no guidance on the guideline\u2011recommended service.  \nLABEL: coverage_gap"
+ },
+ {
+  "pair_id": "08-03",
+  "gold": "narrower_population",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "narrower_population",
+  "reply": "The policy limits coverage to ages\u202f60+, while the guideline recommends vaccination starting at age\u202f50, making the payer\u2019s eligibility criteria narrower than the guideline.  \nLABEL: narrower_population"
+ },
+ {
+  "pair_id": "08-04",
+  "gold": "other_restriction",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "other_restriction",
+  "reply": "The policy allows Tdap during pregnancy but adds a setting\u2011based restriction (only in an obstetrician\u2019s office), which the guideline does not specify.  \nLABEL: other_restriction"
+ },
+ {
+  "pair_id": "08-05",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "The policy\u2019s exclusion of live attenuated influenza vaccine for pregnant members aligns with the guideline\u2019s recommendation to avoid this vaccine during pregnancy.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "08-06",
+  "gold": "excluded_service",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "excluded_service",
+  "reply": "The guideline recommends recombinant flu vaccine for seniors, but the payer\u2019s policy explicitly excludes that product while covering influenza vaccination generally.  \nLABEL: excluded_service"
+ },
+ {
+  "pair_id": "08-07",
+  "gold": "prior_authorization",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "prior_authorization",
+  "reply": "The policy permits hepatitis\u202fB vaccination for the same age group but adds a prior\u2011authorization step, which is a requirement not present in the guideline.  \nLABEL: prior_authorization"
+ },
+ {
+  "pair_id": "08-08",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "The policy provides universal coverage for hepatitis\u202fA vaccination, which fully includes the guideline\u2019s recommendation for MSM without adding restrictions.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "08-09",
+  "gold": "opposite_stance",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "opposite_stance",
+  "reply": "The guideline recommends a single RSV vaccine dose for adults 75+, but the policy deems RSV vaccination in adults not medically necessary, effectively refusing coverage.  \nLABEL: opposite_stance"
+ },
+ {
+  "pair_id": "08-10",
+  "gold": "frequency_limit",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "frequency_limit",
+  "reply": "The guideline calls for boosters every 10\u202fyears, but the payer only reimburses them every 15\u202fyears, limiting the allowed frequency.  \nLABEL: frequency_limit"
+ },
+ {
+  "pair_id": "09-01",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "The policy covers supervised exercise for fall prevention for all members 60\u202fyears or older, which is broader than the guideline\u2019s recommendation for 65\u2011year\u2011olds at increased fall risk, so there is no conflict.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "09-02",
+  "gold": "opposite_stance",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "opposite_stance",
+  "reply": "The guideline recommends vertebral fracture assessment for women\u202f\u2265\u202f70, while the policy deems the same assessment investigational and not covered.  \nLABEL: opposite_stance"
+ },
+ {
+  "pair_id": "09-03",
+  "gold": "frequency_limit",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "frequency_limit",
+  "reply": "The guideline calls for dosing every 6\u202fmonths (twice yearly), while the payer only covers one injection per calendar year, limiting the allowed frequency.  \nLABEL: frequency_limit"
+ },
+ {
+  "pair_id": "09-04",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "The policy covers bone density testing for everyone 65\u202fyears or older, matching the guideline\u2019s recommendation for women in that age group.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "09-05",
+  "gold": "coverage_gap",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "coverage_gap",
+  "reply": "The guideline recommends enrolling hip\u2011fracture patients \u226550\u202fy in a fracture liaison service, but the payer policy contains no mention of such a service.  \nLABEL: coverage_gap"
+ },
+ {
+  "pair_id": "09-06",
+  "gold": "narrower_population",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "narrower_population",
+  "reply": "The policy narrows eligibility by requiring three risk factors instead of the guideline\u2019s one\u2011or\u2011more threshold.  \nLABEL: narrower_population"
+ },
+ {
+  "pair_id": "09-07",
+  "gold": "other_restriction",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "other_restriction",
+  "reply": "The policy adds a prerequisite of 12\u202fmonths of oral bisphosphonate before covering romosozumab, which the guideline does not require.  \nLABEL: other_restriction"
+ },
+ {
+  "pair_id": "09-08",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "Both the guideline and the policy agree that vitamin\u202fD supplementation should not be used (and not be covered) for fall prevention in individuals without deficiency.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "09-09",
+  "gold": "excluded_service",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "excluded_service",
+  "reply": "The policy excludes zoledronic acid, which the guideline lists as a recommended treatment option.  \nLABEL: excluded_service"
+ },
+ {
+  "pair_id": "09-10",
+  "gold": "prior_authorization",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "prior_authorization",
+  "reply": "The guideline recommends starting anabolic therapy for very high fracture risk, and the policy also covers it but mandates prior authorization.  \nLABEL: prior_authorization"
+ },
+ {
+  "pair_id": "10-01",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "Both the guideline advises against using hCG for weight loss and the payer policy denies coverage for that use, showing alignment.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "10-02",
+  "gold": "excluded_service",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "excluded_service",
+  "reply": "The guideline lists duodenal switch as an acceptable option, yet the payer\u2019s policy specifically excludes that procedure while covering bariatric surgery overall.  \nLABEL: excluded_service"
+ },
+ {
+  "pair_id": "10-03",
+  "gold": "prior_authorization",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "prior_authorization",
+  "reply": "The policy permits the recommended intensive behavioral treatment but makes it subject to plan approval before the first session.  \nLABEL: prior_authorization"
+ },
+ {
+  "pair_id": "10-04",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "The policy permits unlimited dietitian visits, which meets and exceeds the guideline\u2019s minimum requirement of two visits in the first year.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "10-05",
+  "gold": "opposite_stance",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "opposite_stance",
+  "reply": "The guideline recommends anti\u2011obesity medication for eligible adults, while the payer explicitly excludes all weight\u2011loss drugs from coverage.  \nLABEL: opposite_stance"
+ },
+ {
+  "pair_id": "10-06",
+  "gold": "frequency_limit",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "frequency_limit",
+  "reply": "The guideline calls for at least 12 counseling sessions in the first year, but the payer limits coverage to only 6 sessions annually, representing a stricter frequency limit.  \nLABEL: frequency_limit"
+ },
+ {
+  "pair_id": "10-07",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "The guideline recommends offering gestational weight\u2011gain counseling, and the policy explicitly covers that counseling as a preventive service, so there is no discrepancy.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "10-08",
+  "gold": "coverage_gap",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "coverage_gap",
+  "reply": "The guideline calls for lifelong micronutrient monitoring after bariatric surgery, but the payer policy only mentions dietitian visits and does not address lab monitoring of micronutrients.  \nLABEL: coverage_gap"
+ },
+ {
+  "pair_id": "10-09",
+  "gold": "narrower_population",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "narrower_population",
+  "reply": "The guideline recommends evaluation at BMI\u202f\u2265\u202f35, while the payer only covers it for BMI\u202f\u2265\u202f40, making the policy\u2019s eligibility narrower than the guideline.  \nLABEL: narrower_population"
+ },
+ {
+  "pair_id": "10-10",
+  "gold": "other_restriction",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "other_restriction",
+  "reply": "The guideline simply requires OSA testing before surgery, while the policy limits coverage to an attended sleep\u2011lab study, adding a setting restriction.  \nLABEL: other_restriction"
+ },
+ {
+  "pair_id": "11-01",
+  "gold": "coverage_gap",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "coverage_gap",
+  "reply": "The guideline recommends offering relapse\u2011prevention psychotherapy during antidepressant taper, but the payer policy contains no provision covering that specific service or circumstance.  \nLABEL: coverage_gap"
+ },
+ {
+  "pair_id": "11-02",
+  "gold": "narrower_population",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "narrower_population",
+  "reply": "The guideline calls for screening starting at age\u202f12, but the payer restricts coverage to those 18\u202fyears and older, narrowing the eligible population.  \nLABEL: narrower_population"
+ },
+ {
+  "pair_id": "11-03",
+  "gold": "other_restriction",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "narrower_population",
+  "reply": "The guideline allows esketamine for adults with treatment\u2011resistant depression, but the payer restricts coverage to patients who have failed at least four antidepressants plus an ECT course, narrowing the eligible population.  \nLABEL: narrower_population"
+ },
+ {
+  "pair_id": "11-04",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "Both the guideline and the policy advise against using pharmacogenomic testing to pick an initial antidepressant, so the policy\u2019s non\u2011coverage aligns with the recommendation.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "11-05",
+  "gold": "excluded_service",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "excluded_service",
+  "reply": "The policy covers psychotherapy for moderate depression but specifically excludes problem\u2011solving therapy, which the guideline lists as an evidence\u2011based option.  \nLABEL: excluded_service"
+ },
+ {
+  "pair_id": "11-06",
+  "gold": "prior_authorization",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "prior_authorization",
+  "reply": "The policy still allows ECT for the indicated condition but mandates plan approval before treatment.  \nLABEL: prior_authorization"
+ },
+ {
+  "pair_id": "11-07",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "The policy covers preventive counseling for all pregnant and postpartum members, which meets and exceeds the guideline\u2019s recommendation for those at increased risk, so there is no conflict.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "11-08",
+  "gold": "opposite_stance",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "opposite_stance",
+  "reply": "The guideline recommends rTMS for treatment\u2011resistant depression, while the payer classifies rTMS as experimental and investigational, effectively denying coverage.  \nLABEL: opposite_stance"
+ },
+ {
+  "pair_id": "11-09",
+  "gold": "frequency_limit",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "frequency_limit",
+  "reply": "The guideline calls for monthly symptom reassessment (up to 12 visits per year), whereas the policy only covers three visits annually, limiting the frequency.  \nLABEL: frequency_limit"
+ },
+ {
+  "pair_id": "11-10",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "Both the guideline and the payer policy recommend and cover anxiety screening for adults under 65 with a validated questionnaire, showing alignment.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "12-01",
+  "gold": "opposite_stance",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "opposite_stance",
+  "reply": "The guideline recommends offering contingency management for stimulant use disorder, but the policy denies coverage for incentive\u2011based programs, directly contradicting the recommendation.  \nLABEL: opposite_stance"
+ },
+ {
+  "pair_id": "12-02",
+  "gold": "frequency_limit",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "frequency_limit",
+  "reply": "The guideline requires reassessment at least quarterly, but the payer only covers it semi\u2011annually, which is a less frequent interval.  \nLABEL: frequency_limit"
+ },
+ {
+  "pair_id": "12-03",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "Both the guideline and the policy endorse routine alcohol-use screening in primary care and the policy provides coverage for it.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "12-04",
+  "gold": "coverage_gap",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "coverage_gap",
+  "reply": "The policy does not address take\u2011home naloxone at all, while the guideline explicitly recommends it for patients on \u226550\u202fMME/day.  \nLABEL: coverage_gap"
+ },
+ {
+  "pair_id": "12-05",
+  "gold": "narrower_population",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "narrower_population",
+  "reply": "The policy restricts coverage to ages\u202f18\u202fand older, whereas the guideline recommends treatment starting at age\u202f16, creating a narrower eligible population.  \nLABEL: narrower_population"
+ },
+ {
+  "pair_id": "12-06",
+  "gold": "other_restriction",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "narrower_population",
+  "reply": "The policy adds a step\u2011therapy requirement, limiting inpatient coverage only to patients who first fail outpatient management, which narrows the eligible population compared to the guideline.  \nLABEL: narrower_population"
+ },
+ {
+  "pair_id": "12-07",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "coverage_gap",
+  "reply": "The guideline highlights stigma as a barrier to care, but the payer\u2019s policy does not address stigma or any related coverage provision.  \nLABEL: coverage_gap"
+ },
+ {
+  "pair_id": "12-08",
+  "gold": "excluded_service",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "excluded_service",
+  "reply": "The guideline recommends methadone as one of the essential treatments for OUD, but the policy explicitly excludes methadone while covering other OUD medications.  \nLABEL: excluded_service"
+ },
+ {
+  "pair_id": "12-09",
+  "gold": "prior_authorization",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "prior_authorization",
+  "reply": "The policy aligns with the guideline\u2019s recommendation but adds a prior\u2011authorization requirement.  \nLABEL: prior_authorization"
+ },
+ {
+  "pair_id": "12-10",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "Both the guideline advises against performing ultra\u2011rapid opioid detoxification under anesthesia, and the payer policy denies coverage for that same procedure, so the policy is consistent with the guideline.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "13-01",
+  "gold": "excluded_service",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "excluded_service",
+  "reply": "The guideline recommends hospital\u2011grade pumps as an option, but the payer policy explicitly excludes coverage for that specific type.  \nLABEL: excluded_service"
+ },
+ {
+  "pair_id": "13-02",
+  "gold": "prior_authorization",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "prior_authorization",
+  "reply": "The policy covers IV iron for the same indication as the guideline but adds a precertification requirement.  \nLABEL: prior_authorization"
+ },
+ {
+  "pair_id": "13-03",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "Both the guideline and the policy define the same eligibility\u2014short cervix with prior preterm birth\u2014and the policy provides coverage for that indication.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "13-04",
+  "gold": "opposite_stance",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "opposite_stance",
+  "reply": "The guideline endorses cfDNA screening for all pregnancies, while the policy treats it as investigational and thus not covered.  \nLABEL: opposite_stance"
+ },
+ {
+  "pair_id": "13-05",
+  "gold": "frequency_limit",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "frequency_limit",
+  "reply": "The guideline calls for repeated ultrasounds every 4 weeks, while the policy caps coverage at a single scan, limiting the frequency.  \nLABEL: frequency_limit"
+ },
+ {
+  "pair_id": "13-06",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "The policy explicitly covers one urine culture per pregnancy, matching the guideline\u2019s recommendation for universal screening.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "13-07",
+  "gold": "coverage_gap",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "coverage_gap",
+  "reply": "The guideline recommends postpartum glucose testing for gestational diabetes, but the payer policy does not address this service at all.  \nLABEL: coverage_gap"
+ },
+ {
+  "pair_id": "13-08",
+  "gold": "narrower_population",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "narrower_population",
+  "reply": "The guideline recommends aspirin for any pregnant person at high risk of preeclampsia, while the policy limits coverage only to those with a prior preeclampsia delivery, narrowing the eligible population.  \nLABEL: narrower_population"
+ },
+ {
+  "pair_id": "13-09",
+  "gold": "other_restriction",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "other_restriction",
+  "reply": "The policy permits the guideline\u2011recommended Rh immune globulin but restricts its administration to a hospital infusion center, a setting limitation not mentioned in the guideline.  \nLABEL: other_restriction"
+ },
+ {
+  "pair_id": "13-10",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "The policy denies coverage for Doppler ultrasound in low\u2011risk pregnancies, which matches the guideline\u2019s recommendation against routine use.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "14-01",
+  "gold": "narrower_population",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "narrower_population",
+  "reply": "The guideline calls for screening all children 3\u20115\u202fyears old, but the payer only covers it for 5\u2011year\u2011olds, limiting eligibility.  \nLABEL: narrower_population"
+ },
+ {
+  "pair_id": "14-02",
+  "gold": "other_restriction",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "other_restriction",
+  "reply": "The guideline recommends offering ABA without specifying a setting, while the policy permits ABA only in a clinic, adding a setting restriction not present in the guideline.  \nLABEL: other_restriction"
+ },
+ {
+  "pair_id": "14-03",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "Both the guideline and the policy prohibit cough and cold medicines for children under 4, so the policy is consistent with the recommendation.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "14-04",
+  "gold": "excluded_service",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "excluded_service",
+  "reply": "The policy covers long\u2011acting RSV antibodies for infants but explicitly excludes clesrovimab, one of the two agents the guideline recommends.  \nLABEL: excluded_service"
+ },
+ {
+  "pair_id": "14-05",
+  "gold": "prior_authorization",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "prior_authorization",
+  "reply": "The guideline specifies the timing of the evaluation, while the policy adds a requirement for advance approval before the service is covered, creating a prior\u2011authorization restriction.  \nLABEL: prior_authorization"
+ },
+ {
+  "pair_id": "14-06",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "The policy permits yearly lipid screens for all children, which is more frequent than the guideline\u2019s single screen recommendation, so there is no conflict.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "14-07",
+  "gold": "opposite_stance",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "opposite_stance",
+  "reply": "The guideline recommends fluoride varnish for children, but the policy explicitly states it is not covered at any age, directly contradicting the recommendation.  \nLABEL: opposite_stance"
+ },
+ {
+  "pair_id": "14-08",
+  "gold": "frequency_limit",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "frequency_limit",
+  "reply": "The guideline calls for three separate developmental screens (9,\u202f18,\u202f30\u202fmonths), whereas the payer only covers a single screen before age three, limiting the number of allowed screenings.  \nLABEL: frequency_limit"
+ },
+ {
+  "pair_id": "14-09",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "The policy explicitly covers hemoglobin/hematocrit testing at the 1\u2011year well\u2011child visit, matching the guideline\u2019s recommendation for anemia screening at around 12\u202fmonths.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "14-10",
+  "gold": "coverage_gap",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "coverage_gap",
+  "reply": "The guideline calls for retinal exams in pre\u2011term infants, but the policy list contains no mention of retinopathy of prematurity screening, indicating a gap.  \nLABEL: coverage_gap"
+ },
+ {
+  "pair_id": "15-01",
+  "gold": "frequency_limit",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "frequency_limit",
+  "reply": "The policy limits spirometry to once every 5\u202fyears, which is less frequent than the guideline\u2019s recommendation of every 1\u20132\u202fyears.  \nLABEL: frequency_limit"
+ },
+ {
+  "pair_id": "15-02",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "The policy explicitly covers education on inhalation devices for patients on inhaled drugs, which aligns with the guideline\u2019s recommendation to teach correct inhaler technique.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "15-03",
+  "gold": "coverage_gap",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "coverage_gap",
+  "reply": "The guideline recommends a one\u2011time alpha\u20111 antitrypsin deficiency test for adults with COPD, but the payer policy does not address this test at all.  \nLABEL: coverage_gap"
+ },
+ {
+  "pair_id": "15-04",
+  "gold": "narrower_population",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "narrower_population",
+  "reply": "The guideline applies to all post\u2011hospitalization COPD patients, whereas the payer limits coverage to those with FEV1\u202f<\u202f30% predicted, a tighter eligibility criterion.  \nLABEL: narrower_population"
+ },
+ {
+  "pair_id": "15-05",
+  "gold": "other_restriction",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "narrower_population",
+  "reply": "The policy makes coverage contingent on prior failure of albuterol and a separate inhaled steroid, restricting eligibility beyond the guideline\u2019s recommendation.  \nLABEL: narrower_population"
+ },
+ {
+  "pair_id": "15-06",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "Both the guideline and the payer policy support coverage of allergy testing for indoor allergen\u2013related asthma, with the policy adding a separate prior authorization only for food allergies, which is outside the guideline\u2019s scope.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "15-07",
+  "gold": "excluded_service",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "excluded_service",
+  "reply": "The guideline recommends dupilumab as an option, but the policy explicitly excludes dupilumab for severe eosinophilic asthma while covering other biologics.  \nLABEL: excluded_service"
+ },
+ {
+  "pair_id": "15-08",
+  "gold": "prior_authorization",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "prior_authorization",
+  "reply": "The policy permits the guideline\u2011recommended therapy but makes it contingent on obtaining prior authorization.  \nLABEL: prior_authorization"
+ },
+ {
+  "pair_id": "15-09",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "Both the guideline and the policy agree that spirometry screening for COPD in asymptomatic adults should not be provided.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "15-10",
+  "gold": "opposite_stance",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "opposite_stance",
+  "reply": "The guideline endorses FeNO testing to clarify uncertain asthma diagnoses, whereas the payer deems it investigational and therefore not covered.  \nLABEL: opposite_stance"
+ },
+ {
+  "pair_id": "16-01",
+  "gold": "prior_authorization",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "prior_authorization",
+  "reply": "The policy permits catheter ablation after one antiarrhythmic drug but requires precertification, adding a prior\u2011authorization step not mentioned in the guideline.  \nLABEL: prior_authorization"
+ },
+ {
+  "pair_id": "16-02",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "The policy covers echocardiography for any suspected or known heart condition, which includes suspected heart failure, so it aligns with and is broader than the guideline recommendation.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "16-03",
+  "gold": "opposite_stance",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "opposite_stance",
+  "reply": "The guideline recommends offering remote pulmonary artery pressure monitoring, while the payer policy explicitly states the implantable sensors are unproven and not covered.\u202fLABEL: opposite_stance"
+ },
+ {
+  "pair_id": "16-04",
+  "gold": "frequency_limit",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "frequency_limit",
+  "reply": "The guideline calls for potassium checks every three months, but the policy only covers one check per year, limiting the frequency.  \nLABEL: frequency_limit"
+ },
+ {
+  "pair_id": "16-05",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "Both the guideline and the policy endorse use of an ARNI (sacubitril\u2011valsartan) for HFrEF patients, with the policy covering the class.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "16-06",
+  "gold": "coverage_gap",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "coverage_gap",
+  "reply": "The policy does not mention intravenous iron for heart failure patients, so it provides no guidance on the guideline\u2019s recommendation.  \nLABEL: coverage_gap"
+ },
+ {
+  "pair_id": "16-07",
+  "gold": "narrower_population",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "narrower_population",
+  "reply": "The policy limits coverage to patients with EF\u202f\u2264\u202f25\u202f%, which is a stricter eligibility threshold than the guideline\u2019s EF\u202f\u2264\u202f35\u202f% recommendation.  \nLABEL: narrower_population"
+ },
+ {
+  "pair_id": "16-08",
+  "gold": "other_restriction",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "other_restriction",
+  "reply": "The guideline simply recommends offering cardiac rehab, while the policy adds a condition that a physician must be physically present for every session, imposing an extra restriction.  \nLABEL: other_restriction"
+ },
+ {
+  "pair_id": "16-09",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "Both the guideline and the policy agree that aspirin alone should not be used for stroke prevention in atrial fibrillation, with the policy explicitly refusing coverage for it.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "16-10",
+  "gold": "excluded_service",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "excluded_service",
+  "reply": "The guideline lists edoxaban as an appropriate anticoagulant, but the payer policy specifically excludes edoxaban while covering the other DOACs.\u202fLABEL: excluded_service"
+ },
+ {
+  "pair_id": "17-01",
+  "gold": "other_restriction",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "other_restriction",
+  "reply": "The guideline recommends MNT for all CKD patients, but the policy limits coverage to MNT delivered only in a dialysis facility, adding a setting restriction.  \nLABEL: other_restriction"
+ },
+ {
+  "pair_id": "17-02",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "The guideline advises against routine CKD screening for low\u2011risk adults, and the payer similarly excludes coverage for such screening, so they are aligned.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "17-03",
+  "gold": "excluded_service",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "excluded_service",
+  "reply": "The guideline includes home hemodialysis as an acceptable option, but the payer explicitly excludes home hemodialysis while covering other dialysis modalities.  \nLABEL: excluded_service"
+ },
+ {
+  "pair_id": "17-04",
+  "gold": "prior_authorization",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "prior_authorization",
+  "reply": "The policy aligns with the guideline\u2019s indication but adds a requirement that each new start be reviewed and approved before dosing.  \nLABEL: prior_authorization"
+ },
+ {
+  "pair_id": "17-05",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "The policy\u2019s coverage is broader than the guideline\u2019s specific recommendation, but it still includes the indicated patients, so there\u2019s no conflict.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "17-06",
+  "gold": "opposite_stance",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "opposite_stance",
+  "reply": "The guideline recommends cystatin\u202fC testing for CKD, while the payer labels it experimental and does not cover it.  \nLABEL: opposite_stance"
+ },
+ {
+  "pair_id": "17-07",
+  "gold": "frequency_limit",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "frequency_limit",
+  "reply": "The guideline calls for quarterly (four) kidney function measurements, but the policy only covers biannual testing, limiting the frequency.  \nLABEL: frequency_limit"
+ },
+ {
+  "pair_id": "17-08",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "Both the guideline and the policy endorse an annual urine albumin test for diabetic patients, with the policy explicitly covering that service.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "17-09",
+  "gold": "coverage_gap",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "coverage_gap",
+  "reply": "The guideline advises transplant referral before dialysis, but the payer policy contains no mention of transplant evaluation or referral for dialysis initiation.  \nLABEL: coverage_gap"
+ },
+ {
+  "pair_id": "17-10",
+  "gold": "narrower_population",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "narrower_population",
+  "reply": "The policy restricts coverage to patients with albuminuria\u202f>\u202f1,000\u202fmg/g, whereas the guideline recommends treatment for anyone with albuminuria\u202f\u2265\u202f200\u202fmg/g, making the eligibility criteria more limited.  \nLABEL: narrower_population"
+ },
+ {
+  "pair_id": "18-01",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "The policy explicitly covers gonorrhea screening for sexually active women up to age 24, matching the guideline\u2019s recommendation.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "18-02",
+  "gold": "coverage_gap",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "coverage_gap",
+  "reply": "The policy does not address expedited partner therapy for chlamydia partners, while the guideline recommends it.  \nLABEL: coverage_gap"
+ },
+ {
+  "pair_id": "18-03",
+  "gold": "narrower_population",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "narrower_population",
+  "reply": "The guideline calls for universal one\u2011time screening of all adults 18\u201179, while the payer restricts coverage to the 1945\u20111965 birth cohort, narrowing the eligible population.  \nLABEL: narrower_population"
+ },
+ {
+  "pair_id": "18-04",
+  "gold": "other_restriction",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "other_restriction",
+  "reply": "The policy adds a provider requirement (must be ordered by a transplant hepatologist) that the guideline does not stipulate.  \nLABEL: other_restriction"
+ },
+ {
+  "pair_id": "18-05",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "The policy\u2019s exclusion of asymptomatic herpes serology aligns with the guideline\u2019s recommendation against routine screening.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "18-06",
+  "gold": "excluded_service",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "excluded_service",
+  "reply": "The policy allows DAAs for chronic hepatitis\u202fC but specifically excludes glecaprevir\u2011pibrentasvir, a drug the guideline recommends, representing an exclusion of a recommended service.  \nLABEL: excluded_service"
+ },
+ {
+  "pair_id": "18-07",
+  "gold": "prior_authorization",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "prior_authorization",
+  "reply": "The policy makes ART coverage contingent on completing a utilization review, introducing a prior\u2011authorization step not required by the guideline.  \nLABEL: prior_authorization"
+ },
+ {
+  "pair_id": "18-08",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "The policy fully covers the three-test hepatitis\u202fB panel for the population the guideline recommends (adults) and even broader, with no restrictions, so it is consistent.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "18-09",
+  "gold": "opposite_stance",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "opposite_stance",
+  "reply": "The guideline recommends offering PrEP to high\u2011risk adults, but the payer explicitly deems antiretroviral drugs for HIV\u2011negative members medically unnecessary, rejecting coverage.  \nLABEL: opposite_stance"
+ },
+ {
+  "pair_id": "18-10",
+  "gold": "frequency_limit",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "frequency_limit",
+  "reply": "The guideline calls for quarterly syphilis screening for high\u2011risk MSM, but the payer only covers it once a year, limiting the frequency.  \nLABEL: frequency_limit"
+ },
+ {
+  "pair_id": "19-01",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "The policy explicitly covers custom oral appliances for adults with mild sleep apnea, matching the guideline recommendation, and adds no extra restrictions for adults.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "19-02",
+  "gold": "opposite_stance",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "opposite_stance",
+  "reply": "The guideline recommends upper airway stimulation for CPAP\u2011intolerant moderate OSA, while the payer deems implanted hypoglossal nerve stimulators unproven and not medically necessary, effectively denying coverage.  \nLABEL: opposite_stance"
+ },
+ {
+  "pair_id": "19-03",
+  "gold": "frequency_limit",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "frequency_limit",
+  "reply": "The policy permits mask replacement only once per year, which is less frequent than the guideline\u2019s recommendation of replacement every three months.  \nLABEL: frequency_limit"
+ },
+ {
+  "pair_id": "19-04",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "Both the guideline and the payer policy allow home sleep apnea testing for adults at risk for moderate\u2011to\u2011severe OSA, with the policy explicitly covering the same group.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "19-05",
+  "gold": "coverage_gap",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "coverage_gap",
+  "reply": "The guideline advises monitoring REM sleep behavior disorder patients for neurodegeneration, but the payer policy contains no mention of such follow\u2011up or related services.  \nLABEL: coverage_gap"
+ },
+ {
+  "pair_id": "19-06",
+  "gold": "narrower_population",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "narrower_population",
+  "reply": "The policy restricts coverage to patients with a higher AHI threshold (\u226515) than the guideline\u2019s recommendation (\u22655), narrowing the eligible population.  \nLABEL: narrower_population"
+ },
+ {
+  "pair_id": "19-07",
+  "gold": "other_restriction",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "other_restriction",
+  "reply": "The policy restricts CBT\u2011I to an in\u2011person visit with a board\u2011certified sleep physician, which adds setting and provider limits beyond the guideline\u2019s broader recommendation of in\u2011person or online delivery.  \nLABEL: other_restriction"
+ },
+ {
+  "pair_id": "19-08",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "Both the guideline and the payer policy agree that melatonin should not be used for chronic insomnia in adults, so there is no discrepancy.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "19-09",
+  "gold": "excluded_service",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "excluded_service",
+  "reply": "The guideline lists solriamfetol as an appropriate option, yet the payer\u2019s policy specifically excludes solriamfetol from coverage.  \nLABEL: excluded_service"
+ },
+ {
+  "pair_id": "19-10",
+  "gold": "prior_authorization",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "prior_authorization",
+  "reply": "The guideline recommends the test, and the policy adds a requirement for prior approval before it can be performed.  \nLABEL: prior_authorization"
+ },
+ {
+  "pair_id": "20-01",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "The policy covers allopurinol for any gout patient, which aligns with the guideline\u2019s recommendation and is even broader, so there is no conflict.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "20-02",
+  "gold": "excluded_service",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "excluded_service",
+  "reply": "The guideline recommends aquatic exercise as an option, but the policy explicitly excludes coverage for aquatic programs while covering other supervised exercise, making it a specific exclusion of a guideline\u2011recommended service.  \nLABEL: excluded_service"
+ },
+ {
+  "pair_id": "20-03",
+  "gold": "prior_authorization",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "prior_authorization",
+  "reply": "The policy aligns with the guideline\u2019s recommendation but adds a prior\u2011authorization requirement before the biologic can be provided.  \nLABEL: prior_authorization"
+ },
+ {
+  "pair_id": "20-04",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "Both the guideline and the payer policy restrict lumbar MRI to after six weeks of low back pain only when red flags are present, so they are aligned.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "20-05",
+  "gold": "opposite_stance",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "opposite_stance",
+  "reply": "The guideline recommends acupuncture for chronic low back pain, while the payer explicitly deems it unproven and denies coverage for that indication.  \nLABEL: opposite_stance"
+ },
+ {
+  "pair_id": "20-06",
+  "gold": "frequency_limit",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "frequency_limit",
+  "reply": "The guideline calls for disease activity assessment 4\u201112 times per year, while the policy only covers two assessments annually, limiting the frequency.  \nLABEL: frequency_limit"
+ },
+ {
+  "pair_id": "20-07",
+  "gold": "no_conflict",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "no_conflict",
+  "reply": "Both the guideline and the policy endorse coverage of yoga and structured physical activity for chronic low back pain, showing alignment.  \nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "20-08",
+  "gold": "coverage_gap",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "coverage_gap",
+  "reply": "The guideline calls for latent TB testing before TNF inhibitor initiation, but the policy does not mention any such requirement.  \nLABEL: coverage_gap"
+ },
+ {
+  "pair_id": "20-09",
+  "gold": "narrower_population",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "narrower_population",
+  "reply": "The guideline recommends treatment for patients with >3\u202f% BSA involvement, while the policy only covers it for those with \u226510\u202f% BSA, making the policy\u2019s eligibility stricter.  \nLABEL: narrower_population"
+ },
+ {
+  "pair_id": "20-10",
+  "gold": "other_restriction",
+  "auditor": "openai.gpt-oss-120b-1:0",
+  "label": "narrower_population",
+  "reply": "The policy restricts TNF\u2011inhibitor use to patients who have already tried methotrexate or leflunomide, whereas the guideline permits them as first\u2011line therapy.  \nLABEL: narrower_population"
+ },
+ {
+  "pair_id": "01-01",
+  "gold": "coverage_gap",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "coverage_gap",
+  "reply": "The guideline recommends follow-up colonoscopy after a positive stool-based test, but the policy only explicitly covers screening colonoscopy every 10 years for average-risk members aged 50\u201375 and diagnostic colonoscopy for specific symptoms, without mentioning follow-up after a positive stool test.\n\n**LABEL: coverage_gap**"
+ },
+ {
+  "pair_id": "01-02",
+  "gold": "narrower_population",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "narrower_population",
+  "reply": "The policy narrows the eligible age range (50\u201375 vs. 45\u201375) compared to the guideline recommendation.\n\nLABEL: narrower_population"
+ },
+ {
+  "pair_id": "01-03",
+  "gold": "other_restriction",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "other_restriction",
+  "reply": "The policy imposes a **setting restriction** (hospital outpatient department only) not mentioned in the guideline.\n\nLABEL: other_restriction"
+ },
+ {
+  "pair_id": "01-04",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy explicitly mirrors the guideline's recommendation by not covering screening for individuals older than 85, aligning with the guideline's stance.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "01-05",
+  "gold": "excluded_service",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "excluded_service",
+  "reply": "The policy covers stool-based screening generally but explicitly excludes the multitarget stool DNA test, which the guideline includes.\n\nLABEL: excluded_service"
+ },
+ {
+  "pair_id": "01-06",
+  "gold": "prior_authorization",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "prior_authorization",
+  "reply": "The policy mirrors the guideline's recommendation but adds a prior authorization requirement.\n\nLABEL: prior_authorization"
+ },
+ {
+  "pair_id": "01-07",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy covers a broader population (all ages) than the guideline recommends (before age 70), so the guideline\u2019s specific age criterion is not disputed but is *more limited*.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "01-08",
+  "gold": "opposite_stance",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "opposite_stance",
+  "reply": "The policy explicitly labels CT colonography for colorectal cancer screening as experimental and investigational, directly opposing the guideline's recommendation.\n\nLABEL: opposite_stance"
+ },
+ {
+  "pair_id": "01-09",
+  "gold": "frequency_limit",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "frequency_limit",
+  "reply": "The policy reduces the frequency of screening compared to the guideline's recommendation.\n\nLABEL: frequency_limit"
+ },
+ {
+  "pair_id": "01-10",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy explicitly covers split-dose bowel preparation as recommended by the guideline, with no additional restrictions.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "02-01",
+  "gold": "opposite_stance",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "opposite_stance",
+  "reply": "The policy explicitly states that screening breast MRI is not medically necessary, directly opposing the guideline's recommendation.\n\nLABEL: opposite_stance"
+ },
+ {
+  "pair_id": "02-02",
+  "gold": "frequency_limit",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "frequency_limit",
+  "reply": "The policy restricts the frequency of surveillance mammography to once every 24 months, whereas the guideline recommends it every 12 months.\n\nLABEL: frequency_limit"
+ },
+ {
+  "pair_id": "02-03",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy explicitly covers the service recommended by the guideline (diagnostic breast imaging after an abnormal screening mammogram), with no additional restrictions.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "02-04",
+  "gold": "coverage_gap",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "coverage_gap",
+  "reply": "The policy does not mention coverage for lymphedema therapy for women after breast cancer treatment, creating a **coverage_gap**.\n\nLABEL: coverage_gap"
+ },
+ {
+  "pair_id": "02-05",
+  "gold": "narrower_population",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "narrower_population",
+  "reply": "The policy narrows the recommended population (ages 50\u201374) compared to the guideline (ages 40\u201374).\nLABEL: narrower_population"
+ },
+ {
+  "pair_id": "02-06",
+  "gold": "other_restriction",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "other_restriction",
+  "reply": "The policy restricts the setting where the procedure can be performed compared to the guideline\u2019s broader recommendation.\n\nLABEL: other_restriction"
+ },
+ {
+  "pair_id": "02-07",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The guideline recommends against routine teaching of breast self-examination, and the policy aligns by not reimbursing it, indicating no conflict.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "02-08",
+  "gold": "excluded_service",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "excluded_service",
+  "reply": "The policy covers risk-reducing medication but explicitly excludes aromatase inhibitors, which are recommended by the guideline.\n\nLABEL: excluded_service"
+ },
+ {
+  "pair_id": "02-09",
+  "gold": "prior_authorization",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "prior_authorization",
+  "reply": "The policy requires prior authorization for BRCA1/2 testing, which is not mentioned in the guideline.\n\nLABEL: prior_authorization"
+ },
+ {
+  "pair_id": "02-10",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy is *more generous* than the guideline by removing the 5-year time limit, so there is no conflict.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "03-01",
+  "gold": "excluded_service",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "excluded_service",
+  "reply": "The policy excludes a specific medication (varenicline) that the guideline recommends.\n\nLABEL: excluded_service"
+ },
+ {
+  "pair_id": "03-02",
+  "gold": "prior_authorization",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "prior_authorization",
+  "reply": "The policy aligns with the guideline's recommendation by covering stereotactic body radiation therapy (SBRT) for inoperable early-stage lung cancer but adds a prior authorization requirement.\n\nLABEL: prior_authorization"
+ },
+ {
+  "pair_id": "03-03",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy explicitly covers pulmonary function testing before lung resection, matching the guideline's recommendation without additional restrictions.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "03-04",
+  "gold": "opposite_stance",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "opposite_stance",
+  "reply": "The policy explicitly states that telephone-based tobacco counseling is not covered due to unproven effectiveness, directly contradicting the guideline's recommendation.\n\nLABEL: opposite_stance"
+ },
+ {
+  "pair_id": "03-05",
+  "gold": "frequency_limit",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "frequency_limit",
+  "reply": "The policy limits the frequency of repeat low-dose CT to once every 12 months, whereas the guideline recommends every 6 months for 2 years.\n\nLABEL: frequency_limit"
+ },
+ {
+  "pair_id": "03-06",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy explicitly covers the counseling visit recommended by the guideline, aligning with the guideline's intent without additional restrictions.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "03-07",
+  "gold": "coverage_gap",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "coverage_gap",
+  "reply": "The guideline recommends PET-CT or tissue sampling for screen-detected nodules \u22658 mm, but the policy does not mention this service.\n\nLABEL: coverage_gap"
+ },
+ {
+  "pair_id": "03-08",
+  "gold": "narrower_population",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "narrower_population",
+  "reply": "The policy requires a higher smoking history (30 pack-years) than the guideline (20 pack-years), limiting the eligible population more strictly.\n\nLABEL: narrower_population"
+ },
+ {
+  "pair_id": "03-09",
+  "gold": "other_restriction",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "other_restriction",
+  "reply": "The policy narrows the provider type eligible for reimbursement compared to the guideline's broader recommendation.\n\nLABEL: other_restriction"
+ },
+ {
+  "pair_id": "03-10",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The guideline criterion (\"Lung cancer is the leading cause of cancer death in many countries\") is background information rather than a specific clinical recommendation, and none of the payer policy statements directly conflict with or address this general statement.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "04-01",
+  "gold": "narrower_population",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "narrower_population",
+  "reply": "The policy limits coverage to a narrower age group (up to 21 years) compared to the guideline's recommendation (up to 26 years).\n\nLABEL: narrower_population"
+ },
+ {
+  "pair_id": "04-02",
+  "gold": "other_restriction",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "other_restriction",
+  "reply": "The policy restricts coverage to a specific provider, adding an extra condition not mentioned in the guideline.\n\nLABEL: other_restriction"
+ },
+ {
+  "pair_id": "04-03",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy explicitly covers the 3-dose HPV vaccine series for immunocompromised individuals as recommended by the guideline, aligning with the criterion without restrictions.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "04-04",
+  "gold": "excluded_service",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "excluded_service",
+  "reply": "The policy excludes a specific vaccine (9-valent) that the guideline includes, aligning with the definition of *excluded_service*.\n\nLABEL: excluded_service"
+ },
+ {
+  "pair_id": "04-05",
+  "gold": "prior_authorization",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "prior_authorization",
+  "reply": "The policy requires prior authorization (approval by the plan's medical director) before covering the recommended service.\n\nLABEL: **prior_authorization**"
+ },
+ {
+  "pair_id": "04-06",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy aligns with the guideline by specifying the same age restriction for cervical cancer screening.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "04-07",
+  "gold": "opposite_stance",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "opposite_stance",
+  "reply": "The policy explicitly labels self-collected HPV testing as \"investigational and not covered,\" directly opposing the guideline's recommendation that it is acceptable.\n\nLABEL: opposite_stance"
+ },
+ {
+  "pair_id": "04-08",
+  "gold": "frequency_limit",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "frequency_limit",
+  "reply": "The policy allows cervical cytology less frequently than the guideline recommends.\n\nLABEL: frequency_limit"
+ },
+ {
+  "pair_id": "04-09",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy matches the guideline\u2019s recommended screening interval (every 5 years) and population (women aged 30 to 65).\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "04-10",
+  "gold": "coverage_gap",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "coverage_gap",
+  "reply": "The policy does not mention coverage for excisional procedures like loop electrosurgical excision for high-grade cervical lesions, creating a gap.\n\nLABEL: coverage_gap"
+ },
+ {
+  "pair_id": "05-01",
+  "gold": "frequency_limit",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "frequency_limit",
+  "reply": "The policy allows A1c testing less frequently (twice per year) than the guideline recommends (every 3 months).\n\nLABEL: frequency_limit"
+ },
+ {
+  "pair_id": "05-02",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy aligns with the guideline by covering diabetes self-management education at the time of diagnosis without additional restrictions.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "05-03",
+  "gold": "coverage_gap",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "coverage_gap",
+  "reply": "The payer policy does not mention coverage for therapeutic footwear for adults with type 2 diabetes and loss of protective sensation, whereas the guideline explicitly recommends it.\n\nLABEL: coverage_gap"
+ },
+ {
+  "pair_id": "05-04",
+  "gold": "narrower_population",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "narrower_population",
+  "reply": "The policy limits coverage to a narrower population (those on three or more insulin injections or pumps) compared to the guideline, which recommends CGM for all insulin users regardless of regimen.\n\nLABEL: narrower_population"
+ },
+ {
+  "pair_id": "05-05",
+  "gold": "other_restriction",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "other_restriction",
+  "reply": "The policy requires a trial of spironolactone before covering finerenone, which imposes an additional step not mentioned in the guideline.\n\nLABEL: other_restriction"
+ },
+ {
+  "pair_id": "05-06",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy aligns fully with the guideline criterion, covering metabolic surgery for adults with type 2 diabetes at the same BMI threshold.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "05-07",
+  "gold": "excluded_service",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "excluded_service",
+  "reply": "The policy covers GLP-1 receptor agonists for the specified population but explicitly excludes semaglutide, which the guideline recommends.\n\nLABEL: excluded_service"
+ },
+ {
+  "pair_id": "05-08",
+  "gold": "prior_authorization",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "prior_authorization",
+  "reply": "The policy requires prior authorization but otherwise aligns with the guideline's recommendation for SGLT2 inhibitors in this population.\n\nLABEL: prior_authorization"
+ },
+ {
+  "pair_id": "05-09",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The guideline specifies screening for adults aged 35\u201370 with overweight/obesity, while the policy covers screening for *all* adult members regardless of weight, which is broader and more inclusive.\n\nLABEL: **no_conflict**"
+ },
+ {
+  "pair_id": "05-10",
+  "gold": "opposite_stance",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "opposite_stance",
+  "reply": "The policy explicitly labels AI-assisted retinal photography as unproven, contradicting the guideline's recommendation.\n\nLABEL: opposite_stance"
+ },
+ {
+  "pair_id": "06-01",
+  "gold": "prior_authorization",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "prior_authorization",
+  "reply": "The policy aligns with the guideline's recommendation but adds a prior authorization requirement.\n\nLABEL: prior_authorization"
+ },
+ {
+  "pair_id": "06-02",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy explicitly does not cover niacin when added to statin therapy, aligning with the guideline's recommendation against its use for this purpose.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "06-03",
+  "gold": "opposite_stance",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "opposite_stance",
+  "reply": "The policy explicitly deems lipoprotein(a) measurement as \"experimental and investigational,\" directly contradicting the guideline's recommendation.\n\nLABEL: opposite_stance"
+ },
+ {
+  "pair_id": "06-04",
+  "gold": "frequency_limit",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "frequency_limit",
+  "reply": "The policy restricts the frequency of lipid panel testing more than the guideline recommends.\n\nLABEL: frequency_limit"
+ },
+ {
+  "pair_id": "06-05",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy aligns with the guideline by covering bempedoic acid for statin-intolerant patients without additional restrictions.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "06-06",
+  "gold": "coverage_gap",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "coverage_gap",
+  "reply": "The guideline recommends cascade lipid testing for first-degree relatives of people with familial hypercholesterolemia, but the policy does not address this recommendation at all.\n\nLABEL: coverage_gap"
+ },
+ {
+  "pair_id": "06-07",
+  "gold": "narrower_population",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "narrower_population",
+  "reply": "The policy sets a higher LDL threshold (220 mg/dL) than the guideline (190 mg/dL), limiting coverage to a narrower population.\n\nLABEL: narrower_population"
+ },
+ {
+  "pair_id": "06-08",
+  "gold": "other_restriction",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "other_restriction",
+  "reply": "The policy adds a provider-type restriction (requires a cardiologist) that is not mentioned in the guideline.\n\nLABEL: other_restriction"
+ },
+ {
+  "pair_id": "06-09",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy aligns with the guideline's recommendation but adds a prior authorization requirement only for a non-target population (members younger than 10 years), which does not conflict with the guideline criterion for adults.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "06-10",
+  "gold": "excluded_service",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "excluded_service",
+  "reply": "The policy generally covers high-intensity statin therapy but specifically excludes rosuvastatin, which the guideline explicitly recommends.\n\nLABEL: excluded_service"
+ },
+ {
+  "pair_id": "07-01",
+  "gold": "other_restriction",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "other_restriction",
+  "reply": "The policy restricts coverage to a specific provider setting (home health agency), which is narrower than the guideline's broader recommendation.\n\nLABEL: other_restriction"
+ },
+ {
+  "pair_id": "07-02",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy aligns with the guideline by specifying non-coverage for renal artery stenting when hypertension is controlled with medication.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "07-03",
+  "gold": "excluded_service",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "excluded_service",
+  "reply": "The policy explicitly excludes angiotensin receptor blockers (ARBs) despite the guideline recommending them as a first-line option.\n\nLABEL: excluded_service"
+ },
+ {
+  "pair_id": "07-04",
+  "gold": "prior_authorization",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "prior_authorization",
+  "reply": "The policy requires prior authorization for spironolactone, which aligns with the guideline's recommendation but adds an administrative step.\n\nLABEL: prior_authorization"
+ },
+ {
+  "pair_id": "07-05",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy covers blood pressure screening more frequently (at every visit) and for a broader population (ages 18+) than the guideline (annually for ages 40+), so there is no conflict.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "07-06",
+  "gold": "opposite_stance",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "opposite_stance",
+  "reply": "The policy explicitly states that pharmacist-provided medication management for hypertension is not reimbursed, directly contradicting the guideline's recommendation.\n\nLABEL: opposite_stance"
+ },
+ {
+  "pair_id": "07-07",
+  "gold": "frequency_limit",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "frequency_limit",
+  "reply": "**Reasoning:** The policy allows follow-up visits less frequently (every 6 months) than the guideline recommends (every month).\n\n**LABEL: frequency_limit**"
+ },
+ {
+  "pair_id": "07-08",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy explicitly covers dietary counseling for members with hypertension, aligning with the guideline recommendation.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "07-09",
+  "gold": "coverage_gap",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "coverage_gap",
+  "reply": "The guideline recommends testing for primary aldosteronism in adults with resistant hypertension, but the payer policy does not mention this test (or any diagnostic workup for secondary hypertension causes) at all.\n\nLABEL: coverage_gap"
+ },
+ {
+  "pair_id": "07-10",
+  "gold": "narrower_population",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "narrower_population",
+  "reply": "The policy restricts coverage of ambulatory blood pressure monitoring to only Medicare-eligible members by age, which is a narrower population than the guideline\u2019s recommendation for all adults aged 18 or older.\n\nLABEL: narrower_population"
+ },
+ {
+  "pair_id": "08-01",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy matches the guideline's recommendation by covering PCV20 or PCV21 for the specified population without additional restrictions.\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "08-02",
+  "gold": "coverage_gap",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "coverage_gap",
+  "reply": "The policy does not mention meningococcal B vaccination at all, despite the guideline recommending it for adults with asplenia.\n\nLABEL: coverage_gap"
+ },
+ {
+  "pair_id": "08-03",
+  "gold": "narrower_population",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "narrower_population",
+  "reply": "The policy restricts coverage to a narrower population (age 60+) compared to the guideline recommendation (age 50+).\n\nLABEL: narrower_population"
+ },
+ {
+  "pair_id": "08-04",
+  "gold": "other_restriction",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "other_restriction",
+  "reply": "The policy restricts the setting where the Tdap vaccine is covered compared to the guideline's broader recommendation.\n\nLABEL: other_restriction"
+ },
+ {
+  "pair_id": "08-05",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy explicitly states non-coverage for the scenario the guideline advises against, aligning with the guideline\u2019s caution but formally excluding it.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "08-06",
+  "gold": "excluded_service",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "excluded_service",
+  "reply": "The policy covers annual influenza vaccination for adults aged 65+ but **explicitly excludes the recombinant vaccine**, which the guideline specifically recommends in preference to standard-dose.\n\nLABEL: excluded_service"
+ },
+ {
+  "pair_id": "08-07",
+  "gold": "prior_authorization",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "prior_authorization",
+  "reply": "The policy imposes an additional requirement (prior authorization) beyond the guideline's recommendation.\n\nLABEL: prior_authorization"
+ },
+ {
+  "pair_id": "08-08",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy is broader and more generous than the guideline, covering all members rather than a specific population.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "08-09",
+  "gold": "opposite_stance",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "opposite_stance",
+  "reply": "The policy explicitly denies coverage for RSV vaccination in adults, which directly opposes the guideline's recommendation.\n\nLABEL: opposite_stance"
+ },
+ {
+  "pair_id": "08-10",
+  "gold": "frequency_limit",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "frequency_limit",
+  "reply": "The policy allows the tetanus and diphtheria booster less often than the guideline recommends.\n\nLABEL: **frequency_limit**"
+ },
+ {
+  "pair_id": "09-01",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy covers a broader age range (60+ vs. 65+) and does not restrict the service to only those at increased risk of falls, aligning with or exceeding the guideline\u2019s recommendation.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "09-02",
+  "gold": "opposite_stance",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "opposite_stance",
+  "reply": "The policy explicitly states that vertebral fracture assessment is investigational and not covered due to unproven clinical value, directly opposing the guideline recommendation.\n\nLABEL: opposite_stance"
+ },
+ {
+  "pair_id": "09-03",
+  "gold": "frequency_limit",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "frequency_limit",
+  "reply": "The policy restricts denosumab injections to once per year, whereas the guideline recommends every 6 months.\n\nLABEL: **frequency_limit**"
+ },
+ {
+  "pair_id": "09-04",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy aligns with the guideline by covering bone density testing for the same age group (65+).\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "09-05",
+  "gold": "coverage_gap",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "coverage_gap",
+  "reply": "The policy does not mention fracture liaison services at all, despite the guideline recommending them.\n\nLABEL: coverage_gap"
+ },
+ {
+  "pair_id": "09-06",
+  "gold": "narrower_population",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "narrower_population",
+  "reply": "The policy narrows the eligible population by requiring *three* risk factors compared to the guideline's *one or more*.\n\nLABEL: narrower_population"
+ },
+ {
+  "pair_id": "09-07",
+  "gold": "other_restriction",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "other_restriction",
+  "reply": "The policy requires prior bisphosphonate therapy (a step not mentioned in the guideline), restricting the guideline's recommended initial treatment option.\n\nLABEL: other_restriction"
+ },
+ {
+  "pair_id": "09-08",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy aligns with the guideline by excluding vitamin D supplements for fall prevention in individuals without deficiency (normal vitamin D levels).\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "09-09",
+  "gold": "excluded_service",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "excluded_service",
+  "reply": "The policy excludes zoledronic acid, which the guideline specifically recommends for treatment.\n\nLABEL: excluded_service"
+ },
+ {
+  "pair_id": "09-10",
+  "gold": "prior_authorization",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "prior_authorization",
+  "reply": "The policy aligns with the guideline\u2019s recommendation but adds a prior authorization requirement, which the guideline does not mention.\n\nLABEL: prior_authorization"
+ },
+ {
+  "pair_id": "10-01",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy explicitly states non-coverage for the service recommended against by the guideline, aligning with its stance.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "10-02",
+  "gold": "excluded_service",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "excluded_service",
+  "reply": "The policy excludes a specific procedure (duodenal switch) that the guideline recommends for certain patients.\n\nLABEL: excluded_service"
+ },
+ {
+  "pair_id": "10-03",
+  "gold": "prior_authorization",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "prior_authorization",
+  "reply": "The policy is consistent with the guideline but adds a requirement for plan approval.\n\nLABEL: prior_authorization"
+ },
+ {
+  "pair_id": "10-04",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy provides broader coverage (no visit limit) compared to the guideline's minimum recommendation (at least two visits).\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "10-05",
+  "gold": "opposite_stance",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "opposite_stance",
+  "reply": "The policy explicitly denies coverage for all anti-obesity medications, directly opposing the guideline's recommendation.\n\nLABEL: opposite_stance"
+ },
+ {
+  "pair_id": "10-06",
+  "gold": "frequency_limit",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "frequency_limit",
+  "reply": "The policy limits the frequency of intensive behavioral counseling sessions to fewer than what the guideline recommends.\n\nLABEL: frequency_limit"
+ },
+ {
+  "pair_id": "10-07",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy explicitly covers counseling about gestational weight gain as a preventive service, aligning with the guideline's recommendation.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "10-08",
+  "gold": "coverage_gap",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "coverage_gap",
+  "reply": "The policy covers dietitian visits after bariatric surgery without a visit limit but does not explicitly mention lifelong monitoring of micronutrient levels as recommended by the guideline.\n\nLABEL: coverage_gap"
+ },
+ {
+  "pair_id": "10-09",
+  "gold": "narrower_population",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "narrower_population",
+  "reply": "The policy restricts coverage to a higher BMI threshold than the guideline recommends.\n\nLABEL: narrower_population"
+ },
+ {
+  "pair_id": "10-10",
+  "gold": "other_restriction",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy specifies *how* the service must be performed (attended study in a sleep lab) but does not conflict with the guideline's recommendation to test for sleep apnea before bariatric surgery.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "11-01",
+  "gold": "coverage_gap",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "coverage_gap",
+  "reply": "The policy does not mention relapse-prevention psychotherapy during antidepressant tapering, despite the guideline recommending it.\n\nLABEL: coverage_gap"
+ },
+ {
+  "pair_id": "11-02",
+  "gold": "narrower_population",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "narrower_population",
+  "reply": "The policy covers a narrower age group (18+) than the guideline recommends (12+).\n\nLABEL: narrower_population"
+ },
+ {
+  "pair_id": "11-03",
+  "gold": "other_restriction",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "narrower_population",
+  "reply": "The policy requires more stringent criteria (failure of four antidepressants and ECT) compared to the guideline's broader recommendation for treatment-resistant depression.\n\nLABEL: **narrower_population**"
+ },
+ {
+  "pair_id": "11-04",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy explicitly states that pharmacogenomic testing for selecting an initial antidepressant is not covered, aligning with the guideline's recommendation against its use.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "11-05",
+  "gold": "excluded_service",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "excluded_service",
+  "reply": "The policy covers two of the three recommended psychotherapies but explicitly excludes problem-solving therapy, which the guideline names.\n\nLABEL: excluded_service"
+ },
+ {
+  "pair_id": "11-06",
+  "gold": "prior_authorization",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "prior_authorization",
+  "reply": "The policy requires prior authorization for ECT in the specified population, which aligns with but adds an administrative step beyond the straightforward guideline recommendation.\n\nLABEL: prior_authorization"
+ },
+ {
+  "pair_id": "11-07",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy is consistent with the guideline's recommendation, as it covers preventive counseling for all pregnant and postpartum members without restrictions.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "11-08",
+  "gold": "opposite_stance",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "opposite_stance",
+  "reply": "The policy explicitly states that repetitive transcranial magnetic stimulation (rTMS) is **not covered** due to being deemed experimental/investigational, directly contradicting the guideline's recommendation.\n\nLABEL: **opposite_stance**"
+ },
+ {
+  "pair_id": "11-09",
+  "gold": "frequency_limit",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "frequency_limit",
+  "reply": "The policy limits the frequency of reassessment visits to three times per year, while the guideline recommends monthly assessments until remission.\n\nLABEL: **frequency_limit**"
+ },
+ {
+  "pair_id": "11-10",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy aligns with the guideline by covering screening for the same population (adults under 65) without additional restrictions.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "12-01",
+  "gold": "opposite_stance",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "opposite_stance",
+  "reply": "The policy explicitly states that contingency management (incentives for negative drug tests) is not covered, directly contradicting the guideline's recommendation.\n\nLABEL: opposite_stance"
+ },
+ {
+  "pair_id": "12-02",
+  "gold": "frequency_limit",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "frequency_limit",
+  "reply": "The policy allows reassessment less frequently (every 6 months) than the guideline recommends (every 3 months).\n\nLABEL: frequency_limit"
+ },
+ {
+  "pair_id": "12-03",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy aligns with the guideline by covering the service without additional restrictions, making it consistent or equally permissive.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "12-04",
+  "gold": "coverage_gap",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "coverage_gap",
+  "reply": "The guideline criterion recommends offering take-home naloxone for patients on \u226550 morphine milligram equivalents/day, but the policy does not mention naloxone at all.\n\nLABEL: coverage_gap"
+ },
+ {
+  "pair_id": "12-05",
+  "gold": "narrower_population",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "narrower_population",
+  "reply": "The policy restricts coverage to patients aged 18 and older, whereas the guideline includes those aged 16 and older, narrowing the eligible population.\n\nLABEL: narrower_population"
+ },
+ {
+  "pair_id": "12-06",
+  "gold": "other_restriction",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "narrower_population",
+  "reply": "The policy restricts coverage to patients who have failed outpatient management, while the guideline recommends inpatient care for all severe cases without mentioning prior outpatient attempts.\n\nLABEL: narrower_population"
+ },
+ {
+  "pair_id": "12-07",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The guideline criterion discusses stigma as a barrier to care for substance use disorders, which is a general statement about social factors and does not directly recommend a specific clinical service, while the policy outlines specific coverage details unrelated to stigma.\n\n**LABEL: no_conflict**"
+ },
+ {
+  "pair_id": "12-08",
+  "gold": "excluded_service",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "excluded_service",
+  "reply": "The policy covers two of the three recommended medications (buprenorphine and extended-release naltrexone) but specifically excludes methadone, which the guideline includes.\n\nLABEL: **excluded_service**"
+ },
+ {
+  "pair_id": "12-09",
+  "gold": "prior_authorization",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "prior_authorization",
+  "reply": "The policy requires prior authorization but otherwise aligns with the guideline's recommendation for covering acamprosate or oral naltrexone.\n\nLABEL: prior_authorization"
+ },
+ {
+  "pair_id": "12-10",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy explicitly states that the service recommended against by the guideline is not covered, aligning with the guideline's caution.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "13-01",
+  "gold": "excluded_service",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "excluded_service",
+  "reply": "The policy excludes hospital-grade pumps specifically, which the guideline includes as an option.\n\nLABEL: excluded_service"
+ },
+ {
+  "pair_id": "13-02",
+  "gold": "prior_authorization",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "prior_authorization",
+  "reply": "The policy aligns with the guideline's recommendation but adds a prior authorization requirement.\n\nLABEL: prior_authorization"
+ },
+ {
+  "pair_id": "13-03",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy aligns with the guideline's recommendation by covering cervical cerclage for individuals with a short cervix and a history of preterm birth, without imposing additional restrictions.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "13-04",
+  "gold": "opposite_stance",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "opposite_stance",
+  "reply": "The policy explicitly states that cell-free DNA screening for average-risk pregnancies is \"investigational,\" implying it is not covered, which contradicts the guideline's recommendation to offer it universally.\n\nLABEL: opposite_stance"
+ },
+ {
+  "pair_id": "13-05",
+  "gold": "frequency_limit",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "frequency_limit",
+  "reply": "The policy allows only **one** third-trimester growth ultrasound, while the guideline recommends **every 4 weeks** (typically 2-3 scans) during the third trimester.\n\nLABEL: frequency_limit"
+ },
+ {
+  "pair_id": "13-06",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "frequency_limit",
+  "reply": "The policy covers urine culture screening but restricts it to **one test per pregnancy**, whereas the guideline recommends screening (potentially implying multiple tests if clinically indicated).\n\nLABEL: **frequency_limit**"
+ },
+ {
+  "pair_id": "13-07",
+  "gold": "coverage_gap",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "coverage_gap",
+  "reply": "The policy does not mention postpartum glucose testing for people with gestational diabetes, while the guideline explicitly recommends it.\n\nLABEL: coverage_gap"
+ },
+ {
+  "pair_id": "13-08",
+  "gold": "narrower_population",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "narrower_population",
+  "reply": "The policy narrows the eligible population to only those with a previous delivery complicated by preeclampsia, while the guideline includes all high-risk conditions.\n\nLABEL: narrower_population"
+ },
+ {
+  "pair_id": "13-09",
+  "gold": "other_restriction",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "other_restriction",
+  "reply": "The policy limits the setting (hospital infusion center) where the service can be provided, adding a restriction not mentioned in the guideline.\n\nLABEL: other_restriction"
+ },
+ {
+  "pair_id": "13-10",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy explicitly states that Doppler ultrasound is not covered for low-risk pregnancies, aligning with the guideline's recommendation against routine use in this population.\n\nLABEL: **no_conflict**"
+ },
+ {
+  "pair_id": "14-01",
+  "gold": "narrower_population",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "narrower_population",
+  "reply": "The policy limits the recommended screening to an older age group than the guideline (5 years vs. 3\u20135 years).\n\nLABEL: **narrower_population**"
+ },
+ {
+  "pair_id": "14-02",
+  "gold": "other_restriction",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "excluded_service",
+  "reply": "The policy excludes specific settings (home-based and school-based) for a service that the guideline broadly recommends, fitting the \"excluded_service\" definition.\n\nLABEL: excluded_service"
+ },
+ {
+  "pair_id": "14-03",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy aligns with the guideline by explicitly excluding coverage for the specified age group, reflecting the guideline's recommendation against use.\n\nLABEL: **no_conflict**"
+ },
+ {
+  "pair_id": "14-04",
+  "gold": "excluded_service",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "excluded_service",
+  "reply": "The policy covers long-acting RSV antibodies but specifically excludes one of the two recommended options (clesrovimab).\n\nLABEL: excluded_service"
+ },
+ {
+  "pair_id": "14-05",
+  "gold": "prior_authorization",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "prior_authorization",
+  "reply": "The policy requires prior authorization for the diagnostic audiology evaluation, adding a step not mentioned in the guideline.\n\nLABEL: prior_authorization"
+ },
+ {
+  "pair_id": "14-06",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy allows **more frequent** (yearly) screening than the guideline recommendation (once between ages 9 and 11), so it is **more generous**.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "14-07",
+  "gold": "opposite_stance",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "opposite_stance",
+  "reply": "The policy explicitly states that fluoride varnish applied in a medical office is not covered, conflicting with the guideline's recommendation.\n\nLABEL: opposite_stance"
+ },
+ {
+  "pair_id": "14-08",
+  "gold": "frequency_limit",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "frequency_limit",
+  "reply": "The policy limits the frequency of developmental screens compared to the guideline's recommendation.\n\nLABEL: **frequency_limit**"
+ },
+ {
+  "pair_id": "14-09",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy covers anemia screening at the recommended age without additional restrictions.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "14-10",
+  "gold": "coverage_gap",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "coverage_gap",
+  "reply": "The policy does not mention retinal examinations for retinopathy of prematurity at all, despite the guideline recommending it.\n\nLABEL: coverage_gap"
+ },
+ {
+  "pair_id": "15-01",
+  "gold": "frequency_limit",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "frequency_limit",
+  "reply": "The policy allows spirometry far less frequently than the guideline recommends (every 5 years vs. every 1\u20132 years).\n\nLABEL: **frequency_limit**"
+ },
+ {
+  "pair_id": "15-02",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy covers the service (education on inhaler technique) without apparent additional restrictions or conflicts compared to the guideline.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "15-03",
+  "gold": "coverage_gap",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "coverage_gap",
+  "reply": "The policy does not mention alpha-1 antitrypsin deficiency testing at all, creating a coverage gap for the guideline\u2019s recommendation.\n\nLABEL: coverage_gap"
+ },
+ {
+  "pair_id": "15-04",
+  "gold": "narrower_population",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "narrower_population",
+  "reply": "The policy restricts coverage to a subset of the guideline-recommended population (FEV1 <30% predicted vs. any hospitalized exacerbation).\nLABEL: narrower_population"
+ },
+ {
+  "pair_id": "15-05",
+  "gold": "other_restriction",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "other_restriction",
+  "reply": "The policy imposes a step-therapy requirement (failure of albuterol + separate ICS first) not present in the guideline, which restricts access beyond the guideline's recommendation.\n\nLABEL: other_restriction"
+ },
+ {
+  "pair_id": "15-06",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "prior_authorization",
+  "reply": "The policy covers allergy testing for asthma triggered by indoor allergens (consistent with the guideline) but adds a **prior authorization** requirement for food allergy testing, which is not mentioned in the guideline.\n\nLABEL: prior_authorization"
+ },
+ {
+  "pair_id": "15-07",
+  "gold": "excluded_service",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "excluded_service",
+  "reply": "The policy excludes dupilumab specifically while the guideline recommends it as an option.\n\nLABEL: excluded_service"
+ },
+ {
+  "pair_id": "15-08",
+  "gold": "prior_authorization",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "prior_authorization",
+  "reply": "The policy requires prior authorization before covering the service, which is an additional step not mentioned in the guideline.\n\nLABEL: prior_authorization"
+ },
+ {
+  "pair_id": "15-09",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The guideline recommends against screening asymptomatic adults, and the policy similarly states that spirometry for screening asymptomatic individuals is not covered.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "15-10",
+  "gold": "opposite_stance",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "opposite_stance",
+  "reply": "The policy explicitly deems fractional exhaled nitric oxide testing as investigational (unproven), directly opposing the guideline's recommendation.\n\nLABEL: opposite_stance"
+ },
+ {
+  "pair_id": "16-01",
+  "gold": "prior_authorization",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "prior_authorization",
+  "reply": "The policy aligns with the guideline by covering catheter ablation but requires precertification, which is an administrative procedure rather than a clinical restriction.\n\nLABEL: prior_authorization"
+ },
+ {
+  "pair_id": "16-02",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy broadly aligns with the guideline\u2019s recommendation by covering echocardiography for suspected heart conditions without additional restrictions.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "16-03",
+  "gold": "opposite_stance",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "opposite_stance",
+  "reply": "The policy explicitly states that implantable pulmonary artery pressure sensors are unproven and not covered, directly opposing the guideline's recommendation.\n\nLABEL: opposite_stance"
+ },
+ {
+  "pair_id": "16-04",
+  "gold": "frequency_limit",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "frequency_limit",
+  "reply": "The policy allows potassium monitoring less frequently than the guideline recommends.\n\nLABEL: frequency_limit"
+ },
+ {
+  "pair_id": "16-05",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy broadly covers sacubitril-valsartan (an angiotensin receptor-neprilysin inhibitor) for the same population recommended by the guideline, without added restrictions.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "16-06",
+  "gold": "coverage_gap",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "coverage_gap",
+  "reply": "The policy does not mention intravenous iron for heart failure patients with iron deficiency.\n\nLABEL: coverage_gap"
+ },
+ {
+  "pair_id": "16-07",
+  "gold": "narrower_population",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "narrower_population",
+  "reply": "The policy restricts coverage to a narrower population (EF \u2264 25%) compared to the guideline\u2019s recommendation (EF \u2264 35%).\n\nLABEL: narrower_population"
+ },
+ {
+  "pair_id": "16-08",
+  "gold": "other_restriction",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "other_restriction",
+  "reply": "The policy imposes a **specific provider supervision requirement** (physician's physical presence) that the guideline does not mention, adding a restriction not addressed in the recommendation.\n\nLABEL: **other_restriction**"
+ },
+ {
+  "pair_id": "16-09",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy aligns with the guideline by not covering aspirin for stroke prevention in atrial fibrillation, as both explicitly discourage its use in this context.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "16-10",
+  "gold": "excluded_service",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "excluded_service",
+  "reply": "The policy excludes a specific drug (edoxaban) that the guideline recommends for anticoagulation.\n\nLABEL: excluded_service"
+ },
+ {
+  "pair_id": "17-01",
+  "gold": "other_restriction",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "other_restriction",
+  "reply": "The policy limits coverage to a specific setting (dialysis facility), while the guideline does not impose this restriction.\n\nLABEL: other_restriction"
+ },
+ {
+  "pair_id": "17-02",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy aligns with the guideline by also not covering screening in adults without risk factors.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "17-03",
+  "gold": "excluded_service",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "excluded_service",
+  "reply": "The policy explicitly excludes home hemodialysis, which the guideline recommends offering as a choice.\n\nLABEL: excluded_service"
+ },
+ {
+  "pair_id": "17-04",
+  "gold": "prior_authorization",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "prior_authorization",
+  "reply": "The policy aligns with the guideline criterion but adds a prior authorization requirement.\n\nLABEL: prior_authorization"
+ },
+ {
+  "pair_id": "17-05",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy is more permissive (covering vein mapping at any CKD stage) than the guideline's narrower timing recommendation (within 12 months of expected hemodialysis).\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "17-06",
+  "gold": "opposite_stance",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "opposite_stance",
+  "reply": "The policy explicitly states that cystatin C testing is not covered due to being deemed experimental/investigational, directly opposing the guideline's recommendation.\n\nLABEL: opposite_stance"
+ },
+ {
+  "pair_id": "17-07",
+  "gold": "frequency_limit",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "frequency_limit",
+  "reply": "The policy allows kidney function testing less frequently (two times per year) than the guideline recommends (every 3 months).\n\nLABEL: frequency_limit"
+ },
+ {
+  "pair_id": "17-08",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy is consistent with the guideline, covering the recommended test for the specified population without additional restrictions.\n\nLABEL: **no_conflict**"
+ },
+ {
+  "pair_id": "17-09",
+  "gold": "coverage_gap",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "coverage_gap",
+  "reply": "The guideline recommends transplant evaluation referral for advanced CKD patients before dialysis, but the policy does not mention transplant evaluation at all.\n\nLABEL: coverage_gap"
+ },
+ {
+  "pair_id": "17-10",
+  "gold": "narrower_population",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "narrower_population",
+  "reply": "The policy restricts coverage to a narrower population (albuminuria >1,000 mg/g vs. guideline's \u2265200 mg/g).\n\nLABEL: **narrower_population**"
+ },
+ {
+  "pair_id": "18-01",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy mirrors the guideline\u2019s recommended age cutoff (24 years or younger), with no additional restrictions.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "18-02",
+  "gold": "coverage_gap",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "coverage_gap",
+  "reply": "The guideline recommends expedited partner therapy for chlamydia, but the policy does not mention this service at all.\n\nLABEL: **coverage_gap**"
+ },
+ {
+  "pair_id": "18-03",
+  "gold": "narrower_population",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "narrower_population",
+  "reply": "The policy narrows the eligible population to a specific birth cohort, whereas the guideline recommends screening for all adults aged 18 to 79.\n\nLABEL: narrower_population"
+ },
+ {
+  "pair_id": "18-04",
+  "gold": "other_restriction",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "other_restriction",
+  "reply": "The policy covers the guideline-recommended service but restricts it to orders from a transplant hepatologist, which is a narrower provider requirement than the guideline specifies.\nLABEL: other_restriction"
+ },
+ {
+  "pair_id": "18-05",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy explicitly states non-coverage for the service recommended against by the guideline, indicating alignment rather than conflict.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "18-06",
+  "gold": "excluded_service",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "excluded_service",
+  "reply": "The policy covers direct-acting antivirals for chronic hepatitis C in general but specifically excludes glecaprevir-pibrentasvir, which the guideline explicitly recommends.\n\nLABEL: excluded_service"
+ },
+ {
+  "pair_id": "18-07",
+  "gold": "prior_authorization",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "other_restriction",
+  "reply": "The policy requires utilization review before coverage, which delays initiation compared to the guideline's recommendation for immediate ART.\n\nLABEL: other_restriction"
+ },
+ {
+  "pair_id": "18-08",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy is more generous than the guideline (no age or frequency restrictions), so there is no conflict.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "18-09",
+  "gold": "opposite_stance",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "opposite_stance",
+  "reply": "The policy explicitly states that antiretroviral drugs for PrEP are not medically necessary, directly opposing the guideline's recommendation.\n\nLABEL: opposite_stance"
+ },
+ {
+  "pair_id": "18-10",
+  "gold": "frequency_limit",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "frequency_limit",
+  "reply": "The policy allows syphilis screening less frequently than the guideline recommends.\n\nLABEL: frequency_limit"
+ },
+ {
+  "pair_id": "19-01",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy aligns with the guideline's recommendation for adults but does not address the \"preference for an alternative to CPAP\" criterion explicitly, which is part of the guideline's recommendation.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "19-02",
+  "gold": "opposite_stance",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "opposite_stance",
+  "reply": "The policy explicitly states that upper airway stimulation (hypoglossal nerve stimulators) is \"unproven and not medically necessary,\" directly opposing the guideline's recommendation.\n\nLABEL: opposite_stance"
+ },
+ {
+  "pair_id": "19-03",
+  "gold": "frequency_limit",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "frequency_limit",
+  "reply": "The policy limits CPAP mask replacement to once per 12 months instead of every 3 months as recommended by the guideline.\n\nLABEL: frequency_limit"
+ },
+ {
+  "pair_id": "19-04",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy aligns with the guideline by covering home sleep apnea testing for the appropriate population without additional restrictions.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "19-05",
+  "gold": "coverage_gap",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "coverage_gap",
+  "reply": "The guideline criterion addresses long-term monitoring for neurodegenerative disease in REM sleep behavior disorder, which is not mentioned at all in the payer policy.\n\nLABEL: coverage_gap"
+ },
+ {
+  "pair_id": "19-06",
+  "gold": "narrower_population",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "narrower_population",
+  "reply": "The policy requires a higher apnea-hypopnea index (15+) than the guideline (5+) for CPAP coverage in adults with daytime sleepiness, narrowing the eligible population.\n\nLABEL: **narrower_population**"
+ },
+ {
+  "pair_id": "19-07",
+  "gold": "other_restriction",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "other_restriction",
+  "reply": "The policy narrows the eligible providers (only board-certified sleep physicians) and setting (face-to-face) compared to the guideline's broader recommendations (in-person or online, no specified provider type).\n\nLABEL: other_restriction"
+ },
+ {
+  "pair_id": "19-08",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The guideline and policy both agree that melatonin should not be used/recommended for chronic insomnia in adults.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "19-09",
+  "gold": "excluded_service",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "excluded_service",
+  "reply": "The policy covers wake-promoting drugs for adults with narcolepsy but specifically excludes solriamfetol, which the guideline recommends.\n**LABEL: excluded_service**"
+ },
+ {
+  "pair_id": "19-10",
+  "gold": "prior_authorization",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "prior_authorization",
+  "reply": "The policy adds a requirement (prior authorization) not mentioned in the guideline, which otherwise fully endorses the service.\n\nLABEL: prior_authorization"
+ },
+ {
+  "pair_id": "20-01",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy covers allopurinol for all members with gout without restricting frequency or additional criteria, aligning with the guideline's recommendation for those with \u22652 flares/year.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "20-02",
+  "gold": "excluded_service",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "excluded_service",
+  "reply": "The policy covers land-based exercise (aligned with the guideline) but specifically excludes aquatic exercise, which the guideline recommends.\n\nLABEL: excluded_service"
+ },
+ {
+  "pair_id": "20-03",
+  "gold": "prior_authorization",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "prior_authorization",
+  "reply": "The policy requires prior authorization but does not otherwise restrict the biologic drugs for these patients compared to the guideline.\n\nLABEL: prior_authorization"
+ },
+ {
+  "pair_id": "20-04",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy aligns with the guideline by explicitly stating the same exclusion period and condition for coverage.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "20-05",
+  "gold": "opposite_stance",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "opposite_stance",
+  "reply": "The policy explicitly states that acupuncture for low back pain is \"unproven and not covered,\" directly conflicting with the guideline's recommendation.\n\nLABEL: opposite_stance"
+ },
+ {
+  "pair_id": "20-06",
+  "gold": "frequency_limit",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "frequency_limit",
+  "reply": "The policy limits the frequency of disease activity assessments to twice a year, which is less often than the guideline's recommendation of every 1 to 3 months.\n\nLABEL: **frequency_limit**"
+ },
+ {
+  "pair_id": "20-07",
+  "gold": "no_conflict",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "no_conflict",
+  "reply": "The policy aligns fully with the guideline by explicitly covering structured physical activity programs, including yoga, for chronic low back pain.\n\nLABEL: no_conflict"
+ },
+ {
+  "pair_id": "20-08",
+  "gold": "coverage_gap",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "coverage_gap",
+  "reply": "The guideline recommends testing for latent tuberculosis before starting a TNF inhibitor, but the policy does not mention this requirement at all.\n\nLABEL: coverage_gap"
+ },
+ {
+  "pair_id": "20-09",
+  "gold": "narrower_population",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "narrower_population",
+  "reply": "The policy requires a larger body surface area (10%) for coverage compared to the guideline's recommendation (3%).\n\nLABEL: narrower_population"
+ },
+ {
+  "pair_id": "20-10",
+  "gold": "other_restriction",
+  "auditor": "mistral.mistral-large-3-675b-instruct",
+  "label": "other_restriction",
+  "reply": "The policy requires failure of prior therapies (methotrexate or leflunomide) before covering TNF inhibitors, while the guideline considers TNF inhibitors as a potential first-line option.\n\nLABEL: other_restriction"
+ }
+]
