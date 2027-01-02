@@ -1,0 +1,116 @@
+{
+ "mode": "engine",
+ "model": "us.anthropic.claude-opus-5-5",
+ "workers": 3,
+ "started": "2027-01-02T10:38:49.385292+00:00",
+ "runs": [
+  {
+   "trial": 1,
+   "document": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "error": "InstructorRetryException: Read timeout on endpoint URL: \"https://bedrock-runtime.us-east-1.amazonaws.com/model/us.anthropic.claude-opus-5-5/converse\"",
+   "seconds": 307.749258928,
+   "calls": []
+  },
+  {
+   "trial": 1,
+   "document": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "error": "InstructorRetryException: Read timeout on endpoint URL: \"https://bedrock-runtime.us-east-1.amazonaws.com/model/us.anthropic.claude-opus-5-5/converse\"",
+   "seconds": 313.4888222960001,
+   "calls": []
+  },
+  {
+   "trial": 2,
+   "document": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "error": "InstructorRetryException: Read timeout on endpoint URL: \"https://bedrock-runtime.us-east-1.amazonaws.com/model/us.anthropic.claude-opus-5-5/converse\"",
+   "seconds": 312.644576313,
+   "calls": []
+  },
+  {
+   "trial": 2,
+   "document": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "error": "InstructorRetryException: Read timeout on endpoint URL: \"https://bedrock-runtime.us-east-1.amazonaws.com/model/us.anthropic.claude-opus-5-5/converse\"",
+   "seconds": 312.83529516199997,
+   "calls": []
+  },
+  {
+   "trial": 3,
+   "document": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "error": "InstructorRetryException: Read timeout on endpoint URL: \"https://bedrock-runtime.us-east-1.amazonaws.com/model/us.anthropic.claude-opus-5-5/converse\"",
+   "seconds": 309.69926302299996,
+   "calls": []
+  },
+  {
+   "trial": 3,
+   "document": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "error": "InstructorRetryException: Read timeout on endpoint URL: \"https://bedrock-runtime.us-east-1.amazonaws.com/model/us.anthropic.claude-opus-5-5/converse\"",
+   "seconds": 312.33794545599994,
+   "calls": []
+  }
+ ]
+}

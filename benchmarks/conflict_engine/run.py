@@ -68,7 +68,13 @@ async def engine_trial(doc: dict) -> dict:
 
 async def seed(docs: list[dict]) -> None:
     from policy_radar import db
-    from policy_radar.models import Guideline, GuidelineCriterion, Policy, PolicyCriterion, SourceDocument
+    from policy_radar.models import (
+        Guideline,
+        GuidelineCriterion,
+        Policy,
+        PolicyCriterion,
+        SourceDocument,
+    )
 
     zero = [0.0] * 1024  # the conflict engine never reads embeddings
     for d in docs:
@@ -91,6 +97,19 @@ async def seed(docs: list[dict]) -> None:
             coverage_effect="covered", effective_date=date(2026, 1, 1), document_id=d["policy_number"],
             criteria=criteria(PolicyCriterion, d["policy_number"], d["policy_criteria"]),
         ), [zero] * len(d["policy_criteria"]))
+
+
+def merge(docs: list[dict], size: int) -> list[dict]:
+    """Join every ``size`` consecutive documents into one longer guideline and policy. Criterion
+    ids, texts and labels are unchanged; only the amount to compare in one check grows."""
+    out = []
+    for i in range(0, len(docs), size):
+        part = docs[i : i + size]
+        out.append({"document": [d["document"] for d in part], "topic": "; ".join(d["topic"] for d in part),
+                    "guideline_id": f"merged-{size}-{i}", "policy_number": f"MERGED-{size}-{i}",
+                    "guideline_criteria": [c for d in part for c in d["guideline_criteria"]],
+                    "policy_criteria": [c for d in part for c in d["policy_criteria"]]})
+    return out
 
 
 async def e2e_trial(doc: dict, client) -> dict:
@@ -122,11 +141,22 @@ async def main() -> None:
     args.add_argument("--trials", type=int, default=1)
     args.add_argument("--workers", type=int, default=5)
     args.add_argument("--limit", type=int, help="only the first N documents")
+    args.add_argument("--merge", type=int, default=1, help="documents joined into one check")
+    args.add_argument("--read-timeout", type=int, help="diagnosis only: override the 60 s client timeout")
     args.add_argument("--out", type=Path)
     a = args.parse_args()
     docs = json.loads((HERE / "benchmark.json").read_text())[: a.limit]
-    out = a.out or HERE / "results" / f"{a.mode}.json"
+    suffix = ""
+    if a.merge > 1:
+        docs, suffix = merge(docs, a.merge), f"_merge{a.merge}"
+    out = a.out or HERE / "results" / f"{a.mode}{suffix}.json"
 
+    if a.read_timeout:  # must happen before policy_radar.llm creates its client
+        import boto3
+        from botocore.config import Config
+
+        boto3.setup_default_session(region_name=os.getenv("AWS_REGION_NAME", "us-east-1"))
+        boto3.DEFAULT_SESSION._session.set_default_client_config(Config(read_timeout=a.read_timeout))
     await reset_database(os.environ["DATABASE_URL"])
     from policy_radar import db, llm
     from policy_radar.api import app
@@ -155,7 +185,7 @@ async def main() -> None:
             except Exception as e:  # noqa: BLE001 - a failed run is a result; it scores zero
                 row["error"] = f"{type(e).__name__}: {e}"[:500]
             row |= {"seconds": time.perf_counter() - start, "calls": log}
-            print(f"trial {trial} doc {doc['document']:2} {row['seconds']:6.1f}s "
+            print(f"trial {trial} doc {doc['document']} {row['seconds']:6.1f}s "
                   f"{len(row.get('conflicts', []))} conflicts {row.get('error', '')}", file=real, flush=True)
             return row
 
