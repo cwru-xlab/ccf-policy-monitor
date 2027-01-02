@@ -27,7 +27,7 @@ testable statements (**criteria**), and asks an LLM where a policy falls short o
 
 ![System architecture](diagrams/architecture-system.png)
 
-There is no queue, worker, cache or separate vector database. Background jobs run inside the
+The three blue boxes run inside one Python process. There is no queue, worker, cache or separate vector database. Background jobs run inside the
 API process, so restarting the API kills them and leaves their `job` row stuck in `running`.
 
 ## 3. Docker
