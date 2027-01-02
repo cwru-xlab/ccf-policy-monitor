@@ -1,6 +1,7 @@
 # Architecture map
 
 Describes `main` at `643eb87`. Where this file and the code disagree, the code wins.
+Diagram sources are the `.mmd` files in `docs/diagrams/`.
 
 ## 0. In one paragraph
 
@@ -24,30 +25,7 @@ testable statements (**criteria**), and asks an LLM where a policy falls short o
 
 ## 2. System architecture
 
-```mermaid
-flowchart LR
-    U([Reviewer]) --> FE
-    subgraph Browser
-        FE[React app] --- LS[(localStorage:<br/>links, reports, audit log)]
-    end
-    FE -->|"HTTP /api/*"| API
-    subgraph Server["API process (one)"]
-        API[FastAPI routes]
-        BG[Background jobs]
-        SCH[Scheduler loop, every 60s]
-        API --> BG
-        SCH --> BG
-    end
-    API --> PG[(Postgres + pgvector)]
-    BG --> PG
-    API --> FS[(data/objects)]
-    BG --> FS
-    API --> BR[AWS Bedrock]
-    BG --> BR
-    BG --> FC[Firecrawl]
-    API --> FC
-    BG --> GOV[Guideline APIs]
-```
+![System architecture](diagrams/architecture-system.png)
 
 There is no queue, worker, cache or separate vector database. Background jobs run inside the
 API process, so restarting the API kills them and leaves their `job` row stuck in `running`.
@@ -57,24 +35,7 @@ API process, so restarting the API kills them and leaves their `job` row stuck i
 Two words that matter: an **image** is a frozen filesystem built from the `Dockerfile`; a
 **container** is a running copy of an image. A **volume** is a folder that outlives containers.
 
-```mermaid
-flowchart TB
-    subgraph host[Your machine]
-        P8000[localhost:8000]
-        subgraph net[compose network]
-            api["api<br/>built from Dockerfile<br/>python:3.12-slim"]
-            db["db<br/>pgvector/pgvector:pg17<br/>port 5432, NOT published"]
-        end
-        v1[(volume objects)]
-        v2[(volume pgdata)]
-        schema[db/schema.sql]
-    end
-    P8000 --> api
-    api -->|"db:5432"| db
-    api --- v1
-    db --- v2
-    schema -.->|"runs only when pgdata is empty"| db
-```
+![Docker setup](diagrams/architecture-docker.png)
 
 - `api` reaches the database as host `db` (the service name), not `localhost`.
 - Your machine cannot connect to the compose database: no `ports:` entry. Use
@@ -88,25 +49,7 @@ flowchart TB
 
 ### 4.1 Relationships
 
-```mermaid
-erDiagram
-    source ||--o{ source_document : "came from"
-    source_document ||--o| guideline : "atomized into"
-    source_document ||--o{ policy : "parsed into"
-    guideline ||--o{ guideline_criterion : has
-    policy ||--o{ policy_criterion : has
-    policy ||--o{ code : lists
-    guideline_criterion ||--o{ criterion_conflict : ""
-    policy_criterion |o--o{ criterion_conflict : ""
-    guideline_criterion ||--o{ criterion_match : ""
-    policy_criterion |o--o{ criterion_match : ""
-    guideline_criterion ||--o{ guideline_criterion_update : ""
-    policy_criterion ||--o{ policy_criterion_update : ""
-    authority |o--o{ tracked_source : publishes
-    tracked_source ||--o{ source_mapping : ""
-    source_document ||--o{ source_mapping : "policy upload"
-    tracked_source ||--o{ guideline_change : ""
-```
+![Table relationships](diagrams/architecture-tables.png)
 
 ### 4.2 Tables (17)
 
@@ -146,38 +89,11 @@ This app does the first half (store vectors). No query uses a distance operator 
 nothing is retrieved by similarity. `POST /conflicts` sends **every** criterion of one
 guideline and one policy to Claude in a single prompt:
 
-```mermaid
-flowchart LR
-    A[all guideline criteria] --> P[one prompt per policy]
-    B[all policy criteria] --> P
-    P --> LLM[Claude]
-    LLM --> S["conflicts.shape():<br/>drop invented ids,<br/>check quotes are verbatim"]
-    S --> T[(criterion_conflict)]
-```
+![Conflict check](diagrams/architecture-conflict-check.png)
 
 ## 5. Flows
 
-```mermaid
-sequenceDiagram
-    participant FE as Frontend
-    participant API
-    participant DB as Postgres
-    participant LLM as Bedrock
-    FE->>API: POST /policies/documents (file)
-    API->>DB: source_document (file goes to data/objects)
-    FE->>API: POST /policies/parse
-    API->>DB: job = queued
-    API-->>FE: 202 {job_id}
-    API->>LLM: Claude: extract criteria and codes
-    API->>LLM: Titan: embed each criterion
-    API->>DB: policy, policy_criterion, code
-    loop every 2s
-        FE->>API: GET /jobs/{id}
-    end
-    FE->>API: POST /conflicts
-    API->>LLM: Claude: compare
-    API-->>FE: conflict reports (no job, request stays open)
-```
+![Upload to conflict flow](diagrams/architecture-policy-flow.png)
 
 Discovery: `POST /mapping/discover` runs an agent loop (max 12 turns) with three tools,
 `search_web`, `read_page`, `submit_proposals`. Proposed URLs it never actually saw are
@@ -231,18 +147,19 @@ Observed by running it:
 1. **A job can be `succeeded` with every document failed.** Read `detail.processed` and
    `detail.failed`.
 2. `ruff check .` reports 24 errors.
+3. Two files with the same policy number overwrite each other on **every** parse run: the
+   displaced file counts as unparsed, so old and new editions alternate. Their stored
+   conflicts are deleted each time.
 
 From reading code and config:
 
-3. Login is a demo: any input works. The API has no authentication.
-4. Which guideline goes with which policy, conflict reports shown in the UI, and the audit log
+4. Login is a demo: any input works. The API has no authentication.
+5. Which guideline goes with which policy, conflict reports shown in the UI, and the audit log
    live in browser `localStorage`, so they differ per browser.
-5. `render.yaml` deploys branch `backend-deploy`, which is 13 commits behind `main`
+6. `render.yaml` deploys branch `backend-deploy`, which is 13 commits behind `main`
    (progress reporting, discovery and LLM changes are missing there).
-6. `render.yaml` declares no persistent disk on a free plan, so uploaded files are likely
+7. `render.yaml` declares no persistent disk on a free plan, so uploaded files are likely
    lost on restart while their database rows remain.
-7. Two different files with the same policy number replace each other. The displaced file
-   then counts as unparsed, so the next parse run may overwrite the newer one. Worth a test.
 
 ## 9. How to verify what an agent builds
 

@@ -1,0 +1,6 @@
+flowchart LR
+    A[all guideline criteria] --> P[one prompt per policy]
+    B[all policy criteria] --> P
+    P --> LLM[Claude]
+    LLM --> S["conflicts.shape():<br/>drop invented ids,<br/>check quotes are verbatim"]
+    S --> T[(criterion_conflict)]

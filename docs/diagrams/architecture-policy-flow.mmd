@@ -1,0 +1,19 @@
+sequenceDiagram
+    participant FE as Frontend
+    participant API
+    participant DB as Postgres
+    participant LLM as Bedrock
+    FE->>API: POST /policies/documents (file)
+    API->>DB: source_document (file goes to data/objects)
+    FE->>API: POST /policies/parse
+    API->>DB: job = queued
+    API-->>FE: 202 {job_id}
+    API->>LLM: Claude: extract criteria and codes
+    API->>LLM: Titan: embed each criterion
+    API->>DB: policy, policy_criterion, code
+    loop every 2s
+        FE->>API: GET /jobs/{id}
+    end
+    FE->>API: POST /conflicts
+    API->>LLM: Claude: compare
+    API-->>FE: conflict reports (no job, request stays open)

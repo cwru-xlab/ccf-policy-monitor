@@ -1,0 +1,12 @@
+flowchart TB
+    U([Reviewer]) --> FE["React app in the browser<br/>keeps links, reports and audit log in localStorage"]
+    FE -->|"HTTP /api/*"| API
+    subgraph Server["API process (one)"]
+        API["FastAPI routes"] --> BG["Background jobs"]
+        SCH["Scheduler loop<br/>every 60s"] --> BG
+    end
+    Server --> PG[("Postgres<br/>+ pgvector")]
+    Server --> FS[("data/objects<br/>raw files")]
+    Server --> BR["AWS Bedrock<br/>Claude, Titan"]
+    Server --> FC["Firecrawl<br/>search, scrape"]
+    Server --> GOV["Public<br/>guideline APIs"]

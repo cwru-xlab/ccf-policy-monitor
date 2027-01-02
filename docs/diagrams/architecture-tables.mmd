@@ -1,0 +1,17 @@
+erDiagram
+    source ||--o{ source_document : "came from"
+    source_document ||--o| guideline : "atomized into"
+    source_document ||--o{ policy : "parsed into"
+    guideline ||--o{ guideline_criterion : has
+    policy ||--o{ policy_criterion : has
+    policy ||--o{ code : lists
+    guideline_criterion ||--o{ criterion_conflict : ""
+    policy_criterion |o--o{ criterion_conflict : ""
+    guideline_criterion ||--o{ criterion_match : ""
+    policy_criterion |o--o{ criterion_match : ""
+    guideline_criterion ||--o{ guideline_criterion_update : ""
+    policy_criterion ||--o{ policy_criterion_update : ""
+    authority |o--o{ tracked_source : publishes
+    tracked_source ||--o{ source_mapping : ""
+    source_document ||--o{ source_mapping : "policy upload"
+    tracked_source ||--o{ guideline_change : ""
