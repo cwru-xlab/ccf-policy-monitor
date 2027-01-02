@@ -1,0 +1,3914 @@
+[
+ {
+  "document": 1,
+  "topic": "Colorectal cancer screening and prevention",
+  "guideline_id": "bench-g01",
+  "policy_number": "BENCH01",
+  "guideline_criteria": [
+   {
+    "criterion_id": "bench-g01:1",
+    "text": "Adults with a positive stool-based screening test should receive a follow-up colonoscopy."
+   },
+   {
+    "criterion_id": "bench-g01:2",
+    "text": "Average-risk adults aged 45 to 75 years should be offered screening colonoscopy every 10 years."
+   },
+   {
+    "criterion_id": "bench-g01:3",
+    "text": "Patients who have had curative resection of colon cancer should have a surveillance colonoscopy one year after surgery."
+   },
+   {
+    "criterion_id": "bench-g01:4",
+    "text": "Colorectal cancer screening is not recommended for adults older than 85 years."
+   },
+   {
+    "criterion_id": "bench-g01:5",
+    "text": "Any of these stool tests may be used to screen average-risk adults aged 45 to 75 years: high-sensitivity guaiac test, fecal immunochemical test, or multitarget stool DNA test."
+   },
+   {
+    "criterion_id": "bench-g01:6",
+    "text": "People with a family history suggestive of Lynch syndrome should be offered germline genetic testing."
+   },
+   {
+    "criterion_id": "bench-g01:7",
+    "text": "Tumor tissue from patients diagnosed with colorectal cancer before age 70 years should be tested for mismatch repair deficiency."
+   },
+   {
+    "criterion_id": "bench-g01:8",
+    "text": "CT colonography every 5 years is a recommended screening option for average-risk adults aged 45 to 75 years."
+   },
+   {
+    "criterion_id": "bench-g01:9",
+    "text": "Screening with flexible sigmoidoscopy every 5 years is recommended for average-risk adults who choose this test."
+   },
+   {
+    "criterion_id": "bench-g01:10",
+    "text": "Patients undergoing colonoscopy should receive a split-dose bowel preparation."
+   }
+  ],
+  "policy_criteria": [
+   {
+    "criterion_id": "BENCH01:1",
+    "text": "CT colonography performed for colorectal cancer screening is considered experimental and investigational."
+   },
+   {
+    "criterion_id": "BENCH01:2",
+    "text": "Prescription bowel preparation products, including split-dose regimens, are covered for members scheduled for colonoscopy."
+   },
+   {
+    "criterion_id": "BENCH01:3",
+    "text": "Capsule endoscopy is covered for evaluation of obscure small-bowel bleeding."
+   },
+   {
+    "criterion_id": "BENCH01:4",
+    "text": "Screening flexible sigmoidoscopy is covered once every 10 years for average-risk members."
+   },
+   {
+    "criterion_id": "BENCH01:5",
+    "text": "Mismatch repair deficiency testing of tumor tissue is covered for all members with colorectal cancer, regardless of age at diagnosis."
+   },
+   {
+    "criterion_id": "BENCH01:6",
+    "text": "Stool-based colorectal cancer screening is covered for average-risk members aged 45 to 75 years. Multitarget stool DNA testing is excluded from this benefit."
+   },
+   {
+    "criterion_id": "BENCH01:7",
+    "text": "Screening colonoscopy is covered once every 10 years for average-risk members aged 50 to 75 years."
+   },
+   {
+    "criterion_id": "BENCH01:8",
+    "text": "Germline testing for Lynch syndrome is covered for members with a suggestive family history when the plan has precertified the test before the specimen is collected."
+   },
+   {
+    "criterion_id": "BENCH01:9",
+    "text": "Surveillance colonoscopy one year after curative resection of colon cancer is covered only when performed in a hospital outpatient department."
+   },
+   {
+    "criterion_id": "BENCH01:10",
+    "text": "Diagnostic colonoscopy is covered for members with rectal bleeding or unexplained iron-deficiency anemia."
+   },
+   {
+    "criterion_id": "BENCH01:11",
+    "text": "Colorectal cancer screening is not covered for members older than 85 years."
+   }
+  ],
+  "pairs": [
+   {
+    "pair_id": "01-01",
+    "guideline_criterion_id": "bench-g01:1",
+    "policy_criterion_id": null,
+    "label": "coverage_gap",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Adults with a positive stool-based screening test should receive a follow-up colonoscopy.",
+    "policy_text": null
+   },
+   {
+    "pair_id": "01-02",
+    "guideline_criterion_id": "bench-g01:2",
+    "policy_criterion_id": "BENCH01:7",
+    "label": "narrower_population",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Average-risk adults aged 45 to 75 years should be offered screening colonoscopy every 10 years.",
+    "policy_text": "Screening colonoscopy is covered once every 10 years for average-risk members aged 50 to 75 years."
+   },
+   {
+    "pair_id": "01-03",
+    "guideline_criterion_id": "bench-g01:3",
+    "policy_criterion_id": "BENCH01:9",
+    "label": "other_restriction",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Patients who have had curative resection of colon cancer should have a surveillance colonoscopy one year after surgery.",
+    "policy_text": "Surveillance colonoscopy one year after curative resection of colon cancer is covered only when performed in a hospital outpatient department."
+   },
+   {
+    "pair_id": "01-04",
+    "guideline_criterion_id": "bench-g01:4",
+    "policy_criterion_id": "BENCH01:11",
+    "label": "no_conflict",
+    "negative_type": "both_against",
+    "difficulty": "subtle",
+    "guideline_text": "Colorectal cancer screening is not recommended for adults older than 85 years.",
+    "policy_text": "Colorectal cancer screening is not covered for members older than 85 years."
+   },
+   {
+    "pair_id": "01-05",
+    "guideline_criterion_id": "bench-g01:5",
+    "policy_criterion_id": "BENCH01:6",
+    "label": "excluded_service",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Any of these stool tests may be used to screen average-risk adults aged 45 to 75 years: high-sensitivity guaiac test, fecal immunochemical test, or multitarget stool DNA test.",
+    "policy_text": "Stool-based colorectal cancer screening is covered for average-risk members aged 45 to 75 years. Multitarget stool DNA testing is excluded from this benefit."
+   },
+   {
+    "pair_id": "01-06",
+    "guideline_criterion_id": "bench-g01:6",
+    "policy_criterion_id": "BENCH01:8",
+    "label": "prior_authorization",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "People with a family history suggestive of Lynch syndrome should be offered germline genetic testing.",
+    "policy_text": "Germline testing for Lynch syndrome is covered for members with a suggestive family history when the plan has precertified the test before the specimen is collected."
+   },
+   {
+    "pair_id": "01-07",
+    "guideline_criterion_id": "bench-g01:7",
+    "policy_criterion_id": "BENCH01:5",
+    "label": "no_conflict",
+    "negative_type": "broader",
+    "difficulty": "subtle",
+    "guideline_text": "Tumor tissue from patients diagnosed with colorectal cancer before age 70 years should be tested for mismatch repair deficiency.",
+    "policy_text": "Mismatch repair deficiency testing of tumor tissue is covered for all members with colorectal cancer, regardless of age at diagnosis."
+   },
+   {
+    "pair_id": "01-08",
+    "guideline_criterion_id": "bench-g01:8",
+    "policy_criterion_id": "BENCH01:1",
+    "label": "opposite_stance",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "CT colonography every 5 years is a recommended screening option for average-risk adults aged 45 to 75 years.",
+    "policy_text": "CT colonography performed for colorectal cancer screening is considered experimental and investigational."
+   },
+   {
+    "pair_id": "01-09",
+    "guideline_criterion_id": "bench-g01:9",
+    "policy_criterion_id": "BENCH01:4",
+    "label": "frequency_limit",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Screening with flexible sigmoidoscopy every 5 years is recommended for average-risk adults who choose this test.",
+    "policy_text": "Screening flexible sigmoidoscopy is covered once every 10 years for average-risk members."
+   },
+   {
+    "pair_id": "01-10",
+    "guideline_criterion_id": "bench-g01:10",
+    "policy_criterion_id": "BENCH01:2",
+    "label": "no_conflict",
+    "negative_type": "aligned",
+    "difficulty": "explicit",
+    "guideline_text": "Patients undergoing colonoscopy should receive a split-dose bowel preparation.",
+    "policy_text": "Prescription bowel preparation products, including split-dose regimens, are covered for members scheduled for colonoscopy."
+   }
+  ]
+ },
+ {
+  "document": 2,
+  "topic": "Breast cancer screening and risk reduction",
+  "guideline_id": "bench-g02",
+  "policy_number": "BENCH02",
+  "guideline_criteria": [
+   {
+    "criterion_id": "bench-g02:1",
+    "text": "Women with a lifetime breast cancer risk of 20 percent or higher should have annual screening breast MRI."
+   },
+   {
+    "criterion_id": "bench-g02:2",
+    "text": "After breast-conserving surgery for cancer, women should have surveillance mammography every 12 months."
+   },
+   {
+    "criterion_id": "bench-g02:3",
+    "text": "Women with an abnormal screening mammogram should receive diagnostic breast imaging."
+   },
+   {
+    "criterion_id": "bench-g02:4",
+    "text": "Women who have completed breast cancer treatment should be offered referral for lymphedema therapy when arm swelling develops."
+   },
+   {
+    "criterion_id": "bench-g02:5",
+    "text": "Women aged 40 to 74 years should have screening mammography every 2 years."
+   },
+   {
+    "criterion_id": "bench-g02:6",
+    "text": "Women with a BRCA1 variant should be offered risk-reducing salpingo-oophorectomy after childbearing is complete."
+   },
+   {
+    "criterion_id": "bench-g02:7",
+    "text": "Routine teaching of breast self-examination is not recommended."
+   },
+   {
+    "criterion_id": "bench-g02:8",
+    "text": "Women at increased risk of breast cancer should be offered a risk-reducing medication such as tamoxifen, raloxifene, or an aromatase inhibitor."
+   },
+   {
+    "criterion_id": "bench-g02:9",
+    "text": "Women with a family history associated with BRCA1 or BRCA2 variants should be offered genetic testing."
+   },
+   {
+    "criterion_id": "bench-g02:10",
+    "text": "Women who undergo mastectomy should be offered breast reconstruction within 5 years of surgery."
+   }
+  ],
+  "policy_criteria": [
+   {
+    "criterion_id": "BENCH02:1",
+    "text": "BRCA1 and BRCA2 testing is covered for members with a qualifying family history. Claims are payable only if the plan issued an approval number before testing."
+   },
+   {
+    "criterion_id": "BENCH02:2",
+    "text": "Galactography is covered for evaluation of spontaneous nipple discharge."
+   },
+   {
+    "criterion_id": "BENCH02:3",
+    "text": "Screening mammography is covered every 2 years for members aged 50 to 74 years."
+   },
+   {
+    "criterion_id": "BENCH02:4",
+    "text": "Risk-reducing salpingo-oophorectomy for members with a BRCA1 variant who have completed childbearing is covered only at plan-designated cancer centers."
+   },
+   {
+    "criterion_id": "BENCH02:5",
+    "text": "Diagnostic mammography and breast ultrasound are covered for members recalled after an abnormal screening mammogram."
+   },
+   {
+    "criterion_id": "BENCH02:6",
+    "text": "Breast reconstruction after mastectomy is covered with no limit on the time elapsed since surgery."
+   },
+   {
+    "criterion_id": "BENCH02:7",
+    "text": "Risk-reducing medication for members at increased risk of breast cancer is covered. Aromatase inhibitors are not a covered option for risk reduction."
+   },
+   {
+    "criterion_id": "BENCH02:8",
+    "text": "Instruction in breast self-examination is not separately reimbursed."
+   },
+   {
+    "criterion_id": "BENCH02:9",
+    "text": "Reduction mammaplasty is covered for symptomatic macromastia when conservative treatment has failed."
+   },
+   {
+    "criterion_id": "BENCH02:10",
+    "text": "Surveillance mammography after breast-conserving surgery is covered once in any 24-month period."
+   },
+   {
+    "criterion_id": "BENCH02:11",
+    "text": "Breast MRI used as a screening test is not medically necessary for any member, including members at elevated risk."
+   }
+  ],
+  "pairs": [
+   {
+    "pair_id": "02-01",
+    "guideline_criterion_id": "bench-g02:1",
+    "policy_criterion_id": "BENCH02:11",
+    "label": "opposite_stance",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Women with a lifetime breast cancer risk of 20 percent or higher should have annual screening breast MRI.",
+    "policy_text": "Breast MRI used as a screening test is not medically necessary for any member, including members at elevated risk."
+   },
+   {
+    "pair_id": "02-02",
+    "guideline_criterion_id": "bench-g02:2",
+    "policy_criterion_id": "BENCH02:10",
+    "label": "frequency_limit",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "After breast-conserving surgery for cancer, women should have surveillance mammography every 12 months.",
+    "policy_text": "Surveillance mammography after breast-conserving surgery is covered once in any 24-month period."
+   },
+   {
+    "pair_id": "02-03",
+    "guideline_criterion_id": "bench-g02:3",
+    "policy_criterion_id": "BENCH02:5",
+    "label": "no_conflict",
+    "negative_type": "aligned",
+    "difficulty": "subtle",
+    "guideline_text": "Women with an abnormal screening mammogram should receive diagnostic breast imaging.",
+    "policy_text": "Diagnostic mammography and breast ultrasound are covered for members recalled after an abnormal screening mammogram."
+   },
+   {
+    "pair_id": "02-04",
+    "guideline_criterion_id": "bench-g02:4",
+    "policy_criterion_id": null,
+    "label": "coverage_gap",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Women who have completed breast cancer treatment should be offered referral for lymphedema therapy when arm swelling develops.",
+    "policy_text": null
+   },
+   {
+    "pair_id": "02-05",
+    "guideline_criterion_id": "bench-g02:5",
+    "policy_criterion_id": "BENCH02:3",
+    "label": "narrower_population",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Women aged 40 to 74 years should have screening mammography every 2 years.",
+    "policy_text": "Screening mammography is covered every 2 years for members aged 50 to 74 years."
+   },
+   {
+    "pair_id": "02-06",
+    "guideline_criterion_id": "bench-g02:6",
+    "policy_criterion_id": "BENCH02:4",
+    "label": "other_restriction",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Women with a BRCA1 variant should be offered risk-reducing salpingo-oophorectomy after childbearing is complete.",
+    "policy_text": "Risk-reducing salpingo-oophorectomy for members with a BRCA1 variant who have completed childbearing is covered only at plan-designated cancer centers."
+   },
+   {
+    "pair_id": "02-07",
+    "guideline_criterion_id": "bench-g02:7",
+    "policy_criterion_id": "BENCH02:8",
+    "label": "no_conflict",
+    "negative_type": "both_against",
+    "difficulty": "explicit",
+    "guideline_text": "Routine teaching of breast self-examination is not recommended.",
+    "policy_text": "Instruction in breast self-examination is not separately reimbursed."
+   },
+   {
+    "pair_id": "02-08",
+    "guideline_criterion_id": "bench-g02:8",
+    "policy_criterion_id": "BENCH02:7",
+    "label": "excluded_service",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Women at increased risk of breast cancer should be offered a risk-reducing medication such as tamoxifen, raloxifene, or an aromatase inhibitor.",
+    "policy_text": "Risk-reducing medication for members at increased risk of breast cancer is covered. Aromatase inhibitors are not a covered option for risk reduction."
+   },
+   {
+    "pair_id": "02-09",
+    "guideline_criterion_id": "bench-g02:9",
+    "policy_criterion_id": "BENCH02:1",
+    "label": "prior_authorization",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Women with a family history associated with BRCA1 or BRCA2 variants should be offered genetic testing.",
+    "policy_text": "BRCA1 and BRCA2 testing is covered for members with a qualifying family history. Claims are payable only if the plan issued an approval number before testing."
+   },
+   {
+    "pair_id": "02-10",
+    "guideline_criterion_id": "bench-g02:10",
+    "policy_criterion_id": "BENCH02:6",
+    "label": "no_conflict",
+    "negative_type": "broader",
+    "difficulty": "subtle",
+    "guideline_text": "Women who undergo mastectomy should be offered breast reconstruction within 5 years of surgery.",
+    "policy_text": "Breast reconstruction after mastectomy is covered with no limit on the time elapsed since surgery."
+   }
+  ]
+ },
+ {
+  "document": 3,
+  "topic": "Lung cancer screening and tobacco treatment",
+  "guideline_id": "bench-g03",
+  "policy_number": "BENCH03",
+  "guideline_criteria": [
+   {
+    "criterion_id": "bench-g03:1",
+    "text": "Adults who smoke should be offered medication for cessation: nicotine replacement, bupropion, or varenicline."
+   },
+   {
+    "criterion_id": "bench-g03:2",
+    "text": "Patients with early-stage lung cancer who cannot undergo surgery should be offered stereotactic body radiation therapy."
+   },
+   {
+    "criterion_id": "bench-g03:3",
+    "text": "Patients with resectable lung cancer should undergo pulmonary function testing before surgery."
+   },
+   {
+    "criterion_id": "bench-g03:4",
+    "text": "Adults who quit smoking through counseling should be offered telephone quitline follow-up as part of treatment."
+   },
+   {
+    "criterion_id": "bench-g03:5",
+    "text": "Adults with a part-solid lung nodule should have repeat low-dose CT every 6 months for 2 years."
+   },
+   {
+    "criterion_id": "bench-g03:6",
+    "text": "Shared decision-making should take place before a patient's first lung cancer screening scan."
+   },
+   {
+    "criterion_id": "bench-g03:7",
+    "text": "Patients with a screen-detected nodule of 8 mm or larger should be offered PET-CT or tissue sampling."
+   },
+   {
+    "criterion_id": "bench-g03:8",
+    "text": "Adults aged 50 to 80 years with a smoking history of at least 20 pack-years should have annual low-dose CT lung cancer screening."
+   },
+   {
+    "criterion_id": "bench-g03:9",
+    "text": "Pregnant people who smoke should receive behavioral cessation counseling."
+   },
+   {
+    "criterion_id": "bench-g03:10",
+    "text": "Lung cancer is the leading cause of cancer death in many countries."
+   }
+  ],
+  "policy_criteria": [
+   {
+    "criterion_id": "BENCH03:1",
+    "text": "Stereotactic body radiation therapy for inoperable early-stage lung cancer is covered with prior authorization."
+   },
+   {
+    "criterion_id": "BENCH03:2",
+    "text": "One counseling visit to discuss the benefits and harms of lung cancer screening is covered before the initial scan."
+   },
+   {
+    "criterion_id": "BENCH03:3",
+    "text": "Annual low-dose CT lung cancer screening is covered for members aged 50 to 80 years with a smoking history of at least 30 pack-years."
+   },
+   {
+    "criterion_id": "BENCH03:4",
+    "text": "Tobacco cessation medications are covered for members who smoke, with the exception of varenicline, which is excluded."
+   },
+   {
+    "criterion_id": "BENCH03:5",
+    "text": "Bronchial thermoplasty is covered for selected members with severe persistent asthma."
+   },
+   {
+    "criterion_id": "BENCH03:6",
+    "text": "Repeat low-dose CT for a part-solid lung nodule is covered once in any 12-month period."
+   },
+   {
+    "criterion_id": "BENCH03:7",
+    "text": "Behavioral smoking cessation counseling during pregnancy is covered when delivered by a physician; counseling by other clinicians is not reimbursed."
+   },
+   {
+    "criterion_id": "BENCH03:8",
+    "text": "Pulmonary function testing is covered before lung resection."
+   },
+   {
+    "criterion_id": "BENCH03:9",
+    "text": "Chest radiography is covered for members with suspected pneumonia."
+   },
+   {
+    "criterion_id": "BENCH03:10",
+    "text": "Telephone-based tobacco counseling is a non-covered service because its effectiveness has not been established."
+   }
+  ],
+  "pairs": [
+   {
+    "pair_id": "03-01",
+    "guideline_criterion_id": "bench-g03:1",
+    "policy_criterion_id": "BENCH03:4",
+    "label": "excluded_service",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Adults who smoke should be offered medication for cessation: nicotine replacement, bupropion, or varenicline.",
+    "policy_text": "Tobacco cessation medications are covered for members who smoke, with the exception of varenicline, which is excluded."
+   },
+   {
+    "pair_id": "03-02",
+    "guideline_criterion_id": "bench-g03:2",
+    "policy_criterion_id": "BENCH03:1",
+    "label": "prior_authorization",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Patients with early-stage lung cancer who cannot undergo surgery should be offered stereotactic body radiation therapy.",
+    "policy_text": "Stereotactic body radiation therapy for inoperable early-stage lung cancer is covered with prior authorization."
+   },
+   {
+    "pair_id": "03-03",
+    "guideline_criterion_id": "bench-g03:3",
+    "policy_criterion_id": "BENCH03:8",
+    "label": "no_conflict",
+    "negative_type": "aligned",
+    "difficulty": "subtle",
+    "guideline_text": "Patients with resectable lung cancer should undergo pulmonary function testing before surgery.",
+    "policy_text": "Pulmonary function testing is covered before lung resection."
+   },
+   {
+    "pair_id": "03-04",
+    "guideline_criterion_id": "bench-g03:4",
+    "policy_criterion_id": "BENCH03:10",
+    "label": "opposite_stance",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Adults who quit smoking through counseling should be offered telephone quitline follow-up as part of treatment.",
+    "policy_text": "Telephone-based tobacco counseling is a non-covered service because its effectiveness has not been established."
+   },
+   {
+    "pair_id": "03-05",
+    "guideline_criterion_id": "bench-g03:5",
+    "policy_criterion_id": "BENCH03:6",
+    "label": "frequency_limit",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Adults with a part-solid lung nodule should have repeat low-dose CT every 6 months for 2 years.",
+    "policy_text": "Repeat low-dose CT for a part-solid lung nodule is covered once in any 12-month period."
+   },
+   {
+    "pair_id": "03-06",
+    "guideline_criterion_id": "bench-g03:6",
+    "policy_criterion_id": "BENCH03:2",
+    "label": "no_conflict",
+    "negative_type": "aligned",
+    "difficulty": "subtle",
+    "guideline_text": "Shared decision-making should take place before a patient's first lung cancer screening scan.",
+    "policy_text": "One counseling visit to discuss the benefits and harms of lung cancer screening is covered before the initial scan."
+   },
+   {
+    "pair_id": "03-07",
+    "guideline_criterion_id": "bench-g03:7",
+    "policy_criterion_id": null,
+    "label": "coverage_gap",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Patients with a screen-detected nodule of 8 mm or larger should be offered PET-CT or tissue sampling.",
+    "policy_text": null
+   },
+   {
+    "pair_id": "03-08",
+    "guideline_criterion_id": "bench-g03:8",
+    "policy_criterion_id": "BENCH03:3",
+    "label": "narrower_population",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Adults aged 50 to 80 years with a smoking history of at least 20 pack-years should have annual low-dose CT lung cancer screening.",
+    "policy_text": "Annual low-dose CT lung cancer screening is covered for members aged 50 to 80 years with a smoking history of at least 30 pack-years."
+   },
+   {
+    "pair_id": "03-09",
+    "guideline_criterion_id": "bench-g03:9",
+    "policy_criterion_id": "BENCH03:7",
+    "label": "other_restriction",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Pregnant people who smoke should receive behavioral cessation counseling.",
+    "policy_text": "Behavioral smoking cessation counseling during pregnancy is covered when delivered by a physician; counseling by other clinicians is not reimbursed."
+   },
+   {
+    "pair_id": "03-10",
+    "guideline_criterion_id": "bench-g03:10",
+    "policy_criterion_id": null,
+    "label": "no_conflict",
+    "negative_type": "background",
+    "difficulty": "explicit",
+    "guideline_text": "Lung cancer is the leading cause of cancer death in many countries.",
+    "policy_text": null
+   }
+  ]
+ },
+ {
+  "document": 4,
+  "topic": "Cervical cancer screening and HPV",
+  "guideline_id": "bench-g04",
+  "policy_number": "BENCH04",
+  "guideline_criteria": [
+   {
+    "criterion_id": "bench-g04:1",
+    "text": "Catch-up HPV vaccination is recommended for everyone through age 26 years who was not adequately vaccinated."
+   },
+   {
+    "criterion_id": "bench-g04:2",
+    "text": "Women treated for cervical precancer should have HPV-based testing 6 months after treatment."
+   },
+   {
+    "criterion_id": "bench-g04:3",
+    "text": "Immunocompromised people should receive a 3-dose HPV vaccine series."
+   },
+   {
+    "criterion_id": "bench-g04:4",
+    "text": "Routine HPV vaccination at age 11 or 12 years may use any licensed HPV vaccine."
+   },
+   {
+    "criterion_id": "bench-g04:5",
+    "text": "Women with atypical glandular cells on cytology should have colposcopy with endocervical sampling."
+   },
+   {
+    "criterion_id": "bench-g04:6",
+    "text": "Women younger than 21 years should not be screened for cervical cancer."
+   },
+   {
+    "criterion_id": "bench-g04:7",
+    "text": "Self-collected vaginal samples are an acceptable option for primary HPV screening."
+   },
+   {
+    "criterion_id": "bench-g04:8",
+    "text": "Women aged 21 to 29 years should have cervical cytology every 3 years."
+   },
+   {
+    "criterion_id": "bench-g04:9",
+    "text": "Women aged 30 to 65 years may be screened with primary HPV testing on clinician-collected samples every 5 years."
+   },
+   {
+    "criterion_id": "bench-g04:10",
+    "text": "Women with a high-grade cervical lesion should be offered an excisional procedure such as loop electrosurgical excision."
+   }
+  ],
+  "policy_criteria": [
+   {
+    "criterion_id": "BENCH04:1",
+    "text": "Immunocompromised members are covered for an HPV vaccine series of 3 or more doses as ordered by the clinician."
+   },
+   {
+    "criterion_id": "BENCH04:2",
+    "text": "Cervical cancer screening is not covered for members younger than 21 years."
+   },
+   {
+    "criterion_id": "BENCH04:3",
+    "text": "Cervical cytology for members aged 21 to 29 years is covered once every 5 years."
+   },
+   {
+    "criterion_id": "BENCH04:4",
+    "text": "Endometrial biopsy is covered for evaluation of abnormal uterine bleeding."
+   },
+   {
+    "criterion_id": "BENCH04:5",
+    "text": "Catch-up HPV vaccination is covered for members through age 21 years who were not adequately vaccinated."
+   },
+   {
+    "criterion_id": "BENCH04:6",
+    "text": "Primary HPV screening with clinician-collected samples is covered for members aged 30 to 65 years at 60-month intervals."
+   },
+   {
+    "criterion_id": "BENCH04:7",
+    "text": "Hysteroscopy is covered for removal of endometrial polyps."
+   },
+   {
+    "criterion_id": "BENCH04:8",
+    "text": "HPV testing on self-collected samples is investigational and not covered."
+   },
+   {
+    "criterion_id": "BENCH04:9",
+    "text": "HPV-based testing 6 months after treatment of cervical precancer is covered only if the same physician who performed the treatment orders it."
+   },
+   {
+    "criterion_id": "BENCH04:10",
+    "text": "Colposcopy with endocervical sampling for atypical glandular cells is covered after the plan's medical director has approved the request."
+   },
+   {
+    "criterion_id": "BENCH04:11",
+    "text": "Routine HPV vaccination at age 11 or 12 years is covered. For vaccination at this age, the 9-valent product is excluded."
+   }
+  ],
+  "pairs": [
+   {
+    "pair_id": "04-01",
+    "guideline_criterion_id": "bench-g04:1",
+    "policy_criterion_id": "BENCH04:5",
+    "label": "narrower_population",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Catch-up HPV vaccination is recommended for everyone through age 26 years who was not adequately vaccinated.",
+    "policy_text": "Catch-up HPV vaccination is covered for members through age 21 years who were not adequately vaccinated."
+   },
+   {
+    "pair_id": "04-02",
+    "guideline_criterion_id": "bench-g04:2",
+    "policy_criterion_id": "BENCH04:9",
+    "label": "other_restriction",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Women treated for cervical precancer should have HPV-based testing 6 months after treatment.",
+    "policy_text": "HPV-based testing 6 months after treatment of cervical precancer is covered only if the same physician who performed the treatment orders it."
+   },
+   {
+    "pair_id": "04-03",
+    "guideline_criterion_id": "bench-g04:3",
+    "policy_criterion_id": "BENCH04:1",
+    "label": "no_conflict",
+    "negative_type": "broader",
+    "difficulty": "subtle",
+    "guideline_text": "Immunocompromised people should receive a 3-dose HPV vaccine series.",
+    "policy_text": "Immunocompromised members are covered for an HPV vaccine series of 3 or more doses as ordered by the clinician."
+   },
+   {
+    "pair_id": "04-04",
+    "guideline_criterion_id": "bench-g04:4",
+    "policy_criterion_id": "BENCH04:11",
+    "label": "excluded_service",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Routine HPV vaccination at age 11 or 12 years may use any licensed HPV vaccine.",
+    "policy_text": "Routine HPV vaccination at age 11 or 12 years is covered. For vaccination at this age, the 9-valent product is excluded."
+   },
+   {
+    "pair_id": "04-05",
+    "guideline_criterion_id": "bench-g04:5",
+    "policy_criterion_id": "BENCH04:10",
+    "label": "prior_authorization",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Women with atypical glandular cells on cytology should have colposcopy with endocervical sampling.",
+    "policy_text": "Colposcopy with endocervical sampling for atypical glandular cells is covered after the plan's medical director has approved the request."
+   },
+   {
+    "pair_id": "04-06",
+    "guideline_criterion_id": "bench-g04:6",
+    "policy_criterion_id": "BENCH04:2",
+    "label": "no_conflict",
+    "negative_type": "both_against",
+    "difficulty": "explicit",
+    "guideline_text": "Women younger than 21 years should not be screened for cervical cancer.",
+    "policy_text": "Cervical cancer screening is not covered for members younger than 21 years."
+   },
+   {
+    "pair_id": "04-07",
+    "guideline_criterion_id": "bench-g04:7",
+    "policy_criterion_id": "BENCH04:8",
+    "label": "opposite_stance",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Self-collected vaginal samples are an acceptable option for primary HPV screening.",
+    "policy_text": "HPV testing on self-collected samples is investigational and not covered."
+   },
+   {
+    "pair_id": "04-08",
+    "guideline_criterion_id": "bench-g04:8",
+    "policy_criterion_id": "BENCH04:3",
+    "label": "frequency_limit",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Women aged 21 to 29 years should have cervical cytology every 3 years.",
+    "policy_text": "Cervical cytology for members aged 21 to 29 years is covered once every 5 years."
+   },
+   {
+    "pair_id": "04-09",
+    "guideline_criterion_id": "bench-g04:9",
+    "policy_criterion_id": "BENCH04:6",
+    "label": "no_conflict",
+    "negative_type": "aligned",
+    "difficulty": "subtle",
+    "guideline_text": "Women aged 30 to 65 years may be screened with primary HPV testing on clinician-collected samples every 5 years.",
+    "policy_text": "Primary HPV screening with clinician-collected samples is covered for members aged 30 to 65 years at 60-month intervals."
+   },
+   {
+    "pair_id": "04-10",
+    "guideline_criterion_id": "bench-g04:10",
+    "policy_criterion_id": null,
+    "label": "coverage_gap",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Women with a high-grade cervical lesion should be offered an excisional procedure such as loop electrosurgical excision.",
+    "policy_text": null
+   }
+  ]
+ },
+ {
+  "document": 5,
+  "topic": "Type 2 diabetes",
+  "guideline_id": "bench-g05",
+  "policy_number": "BENCH05",
+  "guideline_criteria": [
+   {
+    "criterion_id": "bench-g05:1",
+    "text": "Hemoglobin A1c should be measured every 3 months in patients who are not meeting treatment goals."
+   },
+   {
+    "criterion_id": "bench-g05:2",
+    "text": "Patients newly diagnosed with diabetes should receive diabetes self-management education."
+   },
+   {
+    "criterion_id": "bench-g05:3",
+    "text": "Adults with type 2 diabetes and loss of protective sensation should receive therapeutic footwear."
+   },
+   {
+    "criterion_id": "bench-g05:4",
+    "text": "Adults with diabetes who use any type of insulin should be offered continuous glucose monitoring."
+   },
+   {
+    "criterion_id": "bench-g05:5",
+    "text": "Adults with type 2 diabetes and chronic kidney disease should be offered finerenone."
+   },
+   {
+    "criterion_id": "bench-g05:6",
+    "text": "Metabolic surgery may be considered for adults with type 2 diabetes when BMI is 35 or higher."
+   },
+   {
+    "criterion_id": "bench-g05:7",
+    "text": "Adults with type 2 diabetes and established cardiovascular disease should be offered a GLP-1 receptor agonist with proven benefit, such as liraglutide, dulaglutide, or semaglutide."
+   },
+   {
+    "criterion_id": "bench-g05:8",
+    "text": "Adults with type 2 diabetes and heart failure should be treated with an SGLT2 inhibitor."
+   },
+   {
+    "criterion_id": "bench-g05:9",
+    "text": "Adults aged 35 to 70 years who have overweight or obesity should be screened for prediabetes and type 2 diabetes."
+   },
+   {
+    "criterion_id": "bench-g05:10",
+    "text": "Adults with diabetes should be offered retinal screening by AI-assisted retinal photography when an eye specialist is not available."
+   }
+  ],
+  "policy_criteria": [
+   {
+    "criterion_id": "BENCH05:1",
+    "text": "Home blood pressure monitors are covered for members on dialysis."
+   },
+   {
+    "criterion_id": "BENCH05:2",
+    "text": "Continuous glucose monitoring is covered for members with diabetes who take three or more insulin injections per day or use an insulin pump."
+   },
+   {
+    "criterion_id": "BENCH05:3",
+    "text": "Automated analysis of retinal photographs is considered unproven for detecting diabetic retinopathy."
+   },
+   {
+    "criterion_id": "BENCH05:4",
+    "text": "Screening for prediabetes and type 2 diabetes is covered for all adult members, regardless of weight."
+   },
+   {
+    "criterion_id": "BENCH05:5",
+    "text": "Outpatient diabetes self-management training is a covered benefit at the time of diagnosis."
+   },
+   {
+    "criterion_id": "BENCH05:6",
+    "text": "Finerenone is covered for members with type 2 diabetes and chronic kidney disease after a documented trial and failure of spironolactone."
+   },
+   {
+    "criterion_id": "BENCH05:7",
+    "text": "SGLT2 inhibitors are covered for members with type 2 diabetes and heart failure once prior authorization is obtained."
+   },
+   {
+    "criterion_id": "BENCH05:8",
+    "text": "Hemoglobin A1c testing in members who are not meeting treatment goals is covered twice per calendar year."
+   },
+   {
+    "criterion_id": "BENCH05:9",
+    "text": "GLP-1 receptor agonists are covered for members with type 2 diabetes and established cardiovascular disease. Semaglutide products are excluded."
+   },
+   {
+    "criterion_id": "BENCH05:10",
+    "text": "Metabolic surgery for members with type 2 diabetes is covered when BMI is 35 or higher."
+   },
+   {
+    "criterion_id": "BENCH05:11",
+    "text": "Hyperbaric oxygen is covered for osteoradionecrosis of the jaw."
+   }
+  ],
+  "pairs": [
+   {
+    "pair_id": "05-01",
+    "guideline_criterion_id": "bench-g05:1",
+    "policy_criterion_id": "BENCH05:8",
+    "label": "frequency_limit",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Hemoglobin A1c should be measured every 3 months in patients who are not meeting treatment goals.",
+    "policy_text": "Hemoglobin A1c testing in members who are not meeting treatment goals is covered twice per calendar year."
+   },
+   {
+    "pair_id": "05-02",
+    "guideline_criterion_id": "bench-g05:2",
+    "policy_criterion_id": "BENCH05:5",
+    "label": "no_conflict",
+    "negative_type": "aligned",
+    "difficulty": "subtle",
+    "guideline_text": "Patients newly diagnosed with diabetes should receive diabetes self-management education.",
+    "policy_text": "Outpatient diabetes self-management training is a covered benefit at the time of diagnosis."
+   },
+   {
+    "pair_id": "05-03",
+    "guideline_criterion_id": "bench-g05:3",
+    "policy_criterion_id": null,
+    "label": "coverage_gap",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Adults with type 2 diabetes and loss of protective sensation should receive therapeutic footwear.",
+    "policy_text": null
+   },
+   {
+    "pair_id": "05-04",
+    "guideline_criterion_id": "bench-g05:4",
+    "policy_criterion_id": "BENCH05:2",
+    "label": "narrower_population",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Adults with diabetes who use any type of insulin should be offered continuous glucose monitoring.",
+    "policy_text": "Continuous glucose monitoring is covered for members with diabetes who take three or more insulin injections per day or use an insulin pump."
+   },
+   {
+    "pair_id": "05-05",
+    "guideline_criterion_id": "bench-g05:5",
+    "policy_criterion_id": "BENCH05:6",
+    "label": "other_restriction",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Adults with type 2 diabetes and chronic kidney disease should be offered finerenone.",
+    "policy_text": "Finerenone is covered for members with type 2 diabetes and chronic kidney disease after a documented trial and failure of spironolactone."
+   },
+   {
+    "pair_id": "05-06",
+    "guideline_criterion_id": "bench-g05:6",
+    "policy_criterion_id": "BENCH05:10",
+    "label": "no_conflict",
+    "negative_type": "own_limit",
+    "difficulty": "subtle",
+    "guideline_text": "Metabolic surgery may be considered for adults with type 2 diabetes when BMI is 35 or higher.",
+    "policy_text": "Metabolic surgery for members with type 2 diabetes is covered when BMI is 35 or higher."
+   },
+   {
+    "pair_id": "05-07",
+    "guideline_criterion_id": "bench-g05:7",
+    "policy_criterion_id": "BENCH05:9",
+    "label": "excluded_service",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Adults with type 2 diabetes and established cardiovascular disease should be offered a GLP-1 receptor agonist with proven benefit, such as liraglutide, dulaglutide, or semaglutide.",
+    "policy_text": "GLP-1 receptor agonists are covered for members with type 2 diabetes and established cardiovascular disease. Semaglutide products are excluded."
+   },
+   {
+    "pair_id": "05-08",
+    "guideline_criterion_id": "bench-g05:8",
+    "policy_criterion_id": "BENCH05:7",
+    "label": "prior_authorization",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Adults with type 2 diabetes and heart failure should be treated with an SGLT2 inhibitor.",
+    "policy_text": "SGLT2 inhibitors are covered for members with type 2 diabetes and heart failure once prior authorization is obtained."
+   },
+   {
+    "pair_id": "05-09",
+    "guideline_criterion_id": "bench-g05:9",
+    "policy_criterion_id": "BENCH05:4",
+    "label": "no_conflict",
+    "negative_type": "broader",
+    "difficulty": "subtle",
+    "guideline_text": "Adults aged 35 to 70 years who have overweight or obesity should be screened for prediabetes and type 2 diabetes.",
+    "policy_text": "Screening for prediabetes and type 2 diabetes is covered for all adult members, regardless of weight."
+   },
+   {
+    "pair_id": "05-10",
+    "guideline_criterion_id": "bench-g05:10",
+    "policy_criterion_id": "BENCH05:3",
+    "label": "opposite_stance",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Adults with diabetes should be offered retinal screening by AI-assisted retinal photography when an eye specialist is not available.",
+    "policy_text": "Automated analysis of retinal photographs is considered unproven for detecting diabetic retinopathy."
+   }
+  ]
+ },
+ {
+  "document": 6,
+  "topic": "Cholesterol management and cardiovascular prevention",
+  "guideline_id": "bench-g06",
+  "policy_number": "BENCH06",
+  "guideline_criteria": [
+   {
+    "criterion_id": "bench-g06:1",
+    "text": "Patients with very high-risk cardiovascular disease whose LDL cholesterol stays at 70 mg/dL or higher on maximal statin and ezetimibe should be offered a PCSK9 inhibitor."
+   },
+   {
+    "criterion_id": "bench-g06:2",
+    "text": "Niacin should not be added to statin therapy to reduce cardiovascular events."
+   },
+   {
+    "criterion_id": "bench-g06:3",
+    "text": "Lipoprotein(a) should be measured at least once in every adult."
+   },
+   {
+    "criterion_id": "bench-g06:4",
+    "text": "After starting or changing lipid-lowering therapy, a lipid panel should be repeated in 4 to 12 weeks."
+   },
+   {
+    "criterion_id": "bench-g06:5",
+    "text": "Adults unable to tolerate statins should be offered bempedoic acid."
+   },
+   {
+    "criterion_id": "bench-g06:6",
+    "text": "First-degree relatives of people with familial hypercholesterolemia should have cascade lipid testing."
+   },
+   {
+    "criterion_id": "bench-g06:7",
+    "text": "Adults with LDL cholesterol of 190 mg/dL or higher should receive statin therapy regardless of calculated risk."
+   },
+   {
+    "criterion_id": "bench-g06:8",
+    "text": "Adults at intermediate risk for whom the statin decision is uncertain may have a coronary artery calcium scan."
+   },
+   {
+    "criterion_id": "bench-g06:9",
+    "text": "Adults with fasting triglycerides of 500 mg/dL or higher should be offered a fibrate to prevent pancreatitis."
+   },
+   {
+    "criterion_id": "bench-g06:10",
+    "text": "Adults with clinical atherosclerotic cardiovascular disease should receive high-intensity statin therapy with atorvastatin or rosuvastatin."
+   }
+  ],
+  "policy_criteria": [
+   {
+    "criterion_id": "BENCH06:1",
+    "text": "Statin therapy for primary severe hypercholesterolemia is covered when LDL cholesterol is 220 mg/dL or higher."
+   },
+   {
+    "criterion_id": "BENCH06:2",
+    "text": "High-intensity statin therapy is covered for members with atherosclerotic cardiovascular disease; rosuvastatin is excluded from coverage."
+   },
+   {
+    "criterion_id": "BENCH06:3",
+    "text": "Measurement of lipoprotein(a) is considered experimental and investigational for all indications."
+   },
+   {
+    "criterion_id": "BENCH06:4",
+    "text": "Repeat lipid panels after a change in lipid-lowering therapy are covered no more often than every 6 months."
+   },
+   {
+    "criterion_id": "BENCH06:5",
+    "text": "Plasma exchange is covered for thrombotic thrombocytopenic purpura."
+   },
+   {
+    "criterion_id": "BENCH06:6",
+    "text": "Coronary artery calcium scanning for intermediate-risk members with an uncertain statin decision is covered only when ordered by a cardiologist."
+   },
+   {
+    "criterion_id": "BENCH06:7",
+    "text": "PCSK9 inhibitors are covered for members with very high-risk cardiovascular disease whose LDL cholesterol stays at 70 mg/dL or higher on maximal statin and ezetimibe. Prior authorization is required."
+   },
+   {
+    "criterion_id": "BENCH06:8",
+    "text": "Bempedoic acid is a covered drug for members with documented statin intolerance."
+   },
+   {
+    "criterion_id": "BENCH06:9",
+    "text": "Fibrates are covered for members with fasting triglycerides of 500 mg/dL or higher. Prior authorization is required only for members younger than 10 years."
+   },
+   {
+    "criterion_id": "BENCH06:10",
+    "text": "Niacin products prescribed as an add-on to statin therapy are not covered."
+   },
+   {
+    "criterion_id": "BENCH06:11",
+    "text": "Lower-extremity arterial duplex ultrasound is covered for members with claudication."
+   }
+  ],
+  "pairs": [
+   {
+    "pair_id": "06-01",
+    "guideline_criterion_id": "bench-g06:1",
+    "policy_criterion_id": "BENCH06:7",
+    "label": "prior_authorization",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Patients with very high-risk cardiovascular disease whose LDL cholesterol stays at 70 mg/dL or higher on maximal statin and ezetimibe should be offered a PCSK9 inhibitor.",
+    "policy_text": "PCSK9 inhibitors are covered for members with very high-risk cardiovascular disease whose LDL cholesterol stays at 70 mg/dL or higher on maximal statin and ezetimibe. Prior authorization is required."
+   },
+   {
+    "pair_id": "06-02",
+    "guideline_criterion_id": "bench-g06:2",
+    "policy_criterion_id": "BENCH06:10",
+    "label": "no_conflict",
+    "negative_type": "both_against",
+    "difficulty": "subtle",
+    "guideline_text": "Niacin should not be added to statin therapy to reduce cardiovascular events.",
+    "policy_text": "Niacin products prescribed as an add-on to statin therapy are not covered."
+   },
+   {
+    "pair_id": "06-03",
+    "guideline_criterion_id": "bench-g06:3",
+    "policy_criterion_id": "BENCH06:3",
+    "label": "opposite_stance",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Lipoprotein(a) should be measured at least once in every adult.",
+    "policy_text": "Measurement of lipoprotein(a) is considered experimental and investigational for all indications."
+   },
+   {
+    "pair_id": "06-04",
+    "guideline_criterion_id": "bench-g06:4",
+    "policy_criterion_id": "BENCH06:4",
+    "label": "frequency_limit",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "After starting or changing lipid-lowering therapy, a lipid panel should be repeated in 4 to 12 weeks.",
+    "policy_text": "Repeat lipid panels after a change in lipid-lowering therapy are covered no more often than every 6 months."
+   },
+   {
+    "pair_id": "06-05",
+    "guideline_criterion_id": "bench-g06:5",
+    "policy_criterion_id": "BENCH06:8",
+    "label": "no_conflict",
+    "negative_type": "aligned",
+    "difficulty": "subtle",
+    "guideline_text": "Adults unable to tolerate statins should be offered bempedoic acid.",
+    "policy_text": "Bempedoic acid is a covered drug for members with documented statin intolerance."
+   },
+   {
+    "pair_id": "06-06",
+    "guideline_criterion_id": "bench-g06:6",
+    "policy_criterion_id": null,
+    "label": "coverage_gap",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "First-degree relatives of people with familial hypercholesterolemia should have cascade lipid testing.",
+    "policy_text": null
+   },
+   {
+    "pair_id": "06-07",
+    "guideline_criterion_id": "bench-g06:7",
+    "policy_criterion_id": "BENCH06:1",
+    "label": "narrower_population",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Adults with LDL cholesterol of 190 mg/dL or higher should receive statin therapy regardless of calculated risk.",
+    "policy_text": "Statin therapy for primary severe hypercholesterolemia is covered when LDL cholesterol is 220 mg/dL or higher."
+   },
+   {
+    "pair_id": "06-08",
+    "guideline_criterion_id": "bench-g06:8",
+    "policy_criterion_id": "BENCH06:6",
+    "label": "other_restriction",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Adults at intermediate risk for whom the statin decision is uncertain may have a coronary artery calcium scan.",
+    "policy_text": "Coronary artery calcium scanning for intermediate-risk members with an uncertain statin decision is covered only when ordered by a cardiologist."
+   },
+   {
+    "pair_id": "06-09",
+    "guideline_criterion_id": "bench-g06:9",
+    "policy_criterion_id": "BENCH06:9",
+    "label": "no_conflict",
+    "negative_type": "unlike_population",
+    "difficulty": "subtle",
+    "guideline_text": "Adults with fasting triglycerides of 500 mg/dL or higher should be offered a fibrate to prevent pancreatitis.",
+    "policy_text": "Fibrates are covered for members with fasting triglycerides of 500 mg/dL or higher. Prior authorization is required only for members younger than 10 years."
+   },
+   {
+    "pair_id": "06-10",
+    "guideline_criterion_id": "bench-g06:10",
+    "policy_criterion_id": "BENCH06:2",
+    "label": "excluded_service",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Adults with clinical atherosclerotic cardiovascular disease should receive high-intensity statin therapy with atorvastatin or rosuvastatin.",
+    "policy_text": "High-intensity statin therapy is covered for members with atherosclerotic cardiovascular disease; rosuvastatin is excluded from coverage."
+   }
+  ]
+ },
+ {
+  "document": 7,
+  "topic": "Hypertension",
+  "guideline_id": "bench-g07",
+  "policy_number": "BENCH07",
+  "guideline_criteria": [
+   {
+    "criterion_id": "bench-g07:1",
+    "text": "Patients with hypertension should be offered home blood pressure telemonitoring."
+   },
+   {
+    "criterion_id": "bench-g07:2",
+    "text": "Renal artery stenting is not recommended for hypertension caused by atherosclerotic renal artery stenosis that is well controlled with drugs."
+   },
+   {
+    "criterion_id": "bench-g07:3",
+    "text": "Initial drug treatment of hypertension should use a thiazide diuretic, a calcium channel blocker, an ACE inhibitor, or an angiotensin receptor blocker."
+   },
+   {
+    "criterion_id": "bench-g07:4",
+    "text": "Patients with resistant hypertension despite three drugs should be offered spironolactone."
+   },
+   {
+    "criterion_id": "bench-g07:5",
+    "text": "Adults aged 40 years or older should have their blood pressure screened every year."
+   },
+   {
+    "criterion_id": "bench-g07:6",
+    "text": "Patients with hypertension should be supported with team-based care that includes pharmacist medication management."
+   },
+   {
+    "criterion_id": "bench-g07:7",
+    "text": "Adults whose blood pressure is above goal should have a follow-up visit every month until it is controlled."
+   },
+   {
+    "criterion_id": "bench-g07:8",
+    "text": "Adults with hypertension should receive counseling on a heart-healthy diet."
+   },
+   {
+    "criterion_id": "bench-g07:9",
+    "text": "Adults with resistant hypertension should be tested for primary aldosteronism."
+   },
+   {
+    "criterion_id": "bench-g07:10",
+    "text": "Adults aged 18 years or older with an elevated office reading should have ambulatory blood pressure monitoring to confirm hypertension."
+   }
+  ],
+  "policy_criteria": [
+   {
+    "criterion_id": "BENCH07:1",
+    "text": "Renal artery stenting is not covered when blood pressure is controlled with medication."
+   },
+   {
+    "criterion_id": "BENCH07:2",
+    "text": "Carotid sinus massage is not separately payable."
+   },
+   {
+    "criterion_id": "BENCH07:3",
+    "text": "Spironolactone for resistant hypertension is dispensed as a covered drug only once the plan has reviewed and authorized the prescription."
+   },
+   {
+    "criterion_id": "BENCH07:4",
+    "text": "Tilt-table testing is covered for evaluation of recurrent unexplained syncope."
+   },
+   {
+    "criterion_id": "BENCH07:5",
+    "text": "Ambulatory blood pressure monitoring to confirm hypertension after an elevated office reading is covered for members who are eligible for Medicare by age."
+   },
+   {
+    "criterion_id": "BENCH07:6",
+    "text": "Blood pressure screening is covered at every visit for all members aged 18 years or older."
+   },
+   {
+    "criterion_id": "BENCH07:7",
+    "text": "Medical nutrition therapy, including dietary counseling, is covered for members with hypertension."
+   },
+   {
+    "criterion_id": "BENCH07:8",
+    "text": "Home blood pressure telemonitoring for hypertension is covered only when a home health agency supplies and manages the device."
+   },
+   {
+    "criterion_id": "BENCH07:9",
+    "text": "Follow-up visits for members whose blood pressure is above goal are covered once every 6 months."
+   },
+   {
+    "criterion_id": "BENCH07:10",
+    "text": "First-line antihypertensive drugs are covered. Angiotensin receptor blockers are not included in the covered first-line classes."
+   },
+   {
+    "criterion_id": "BENCH07:11",
+    "text": "Pharmacist-provided medication management for hypertension is not medically necessary and is not reimbursed."
+   }
+  ],
+  "pairs": [
+   {
+    "pair_id": "07-01",
+    "guideline_criterion_id": "bench-g07:1",
+    "policy_criterion_id": "BENCH07:8",
+    "label": "other_restriction",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Patients with hypertension should be offered home blood pressure telemonitoring.",
+    "policy_text": "Home blood pressure telemonitoring for hypertension is covered only when a home health agency supplies and manages the device."
+   },
+   {
+    "pair_id": "07-02",
+    "guideline_criterion_id": "bench-g07:2",
+    "policy_criterion_id": "BENCH07:1",
+    "label": "no_conflict",
+    "negative_type": "both_against",
+    "difficulty": "subtle",
+    "guideline_text": "Renal artery stenting is not recommended for hypertension caused by atherosclerotic renal artery stenosis that is well controlled with drugs.",
+    "policy_text": "Renal artery stenting is not covered when blood pressure is controlled with medication."
+   },
+   {
+    "pair_id": "07-03",
+    "guideline_criterion_id": "bench-g07:3",
+    "policy_criterion_id": "BENCH07:10",
+    "label": "excluded_service",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Initial drug treatment of hypertension should use a thiazide diuretic, a calcium channel blocker, an ACE inhibitor, or an angiotensin receptor blocker.",
+    "policy_text": "First-line antihypertensive drugs are covered. Angiotensin receptor blockers are not included in the covered first-line classes."
+   },
+   {
+    "pair_id": "07-04",
+    "guideline_criterion_id": "bench-g07:4",
+    "policy_criterion_id": "BENCH07:3",
+    "label": "prior_authorization",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Patients with resistant hypertension despite three drugs should be offered spironolactone.",
+    "policy_text": "Spironolactone for resistant hypertension is dispensed as a covered drug only once the plan has reviewed and authorized the prescription."
+   },
+   {
+    "pair_id": "07-05",
+    "guideline_criterion_id": "bench-g07:5",
+    "policy_criterion_id": "BENCH07:6",
+    "label": "no_conflict",
+    "negative_type": "broader",
+    "difficulty": "explicit",
+    "guideline_text": "Adults aged 40 years or older should have their blood pressure screened every year.",
+    "policy_text": "Blood pressure screening is covered at every visit for all members aged 18 years or older."
+   },
+   {
+    "pair_id": "07-06",
+    "guideline_criterion_id": "bench-g07:6",
+    "policy_criterion_id": "BENCH07:11",
+    "label": "opposite_stance",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Patients with hypertension should be supported with team-based care that includes pharmacist medication management.",
+    "policy_text": "Pharmacist-provided medication management for hypertension is not medically necessary and is not reimbursed."
+   },
+   {
+    "pair_id": "07-07",
+    "guideline_criterion_id": "bench-g07:7",
+    "policy_criterion_id": "BENCH07:9",
+    "label": "frequency_limit",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Adults whose blood pressure is above goal should have a follow-up visit every month until it is controlled.",
+    "policy_text": "Follow-up visits for members whose blood pressure is above goal are covered once every 6 months."
+   },
+   {
+    "pair_id": "07-08",
+    "guideline_criterion_id": "bench-g07:8",
+    "policy_criterion_id": "BENCH07:7",
+    "label": "no_conflict",
+    "negative_type": "aligned",
+    "difficulty": "subtle",
+    "guideline_text": "Adults with hypertension should receive counseling on a heart-healthy diet.",
+    "policy_text": "Medical nutrition therapy, including dietary counseling, is covered for members with hypertension."
+   },
+   {
+    "pair_id": "07-09",
+    "guideline_criterion_id": "bench-g07:9",
+    "policy_criterion_id": null,
+    "label": "coverage_gap",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Adults with resistant hypertension should be tested for primary aldosteronism.",
+    "policy_text": null
+   },
+   {
+    "pair_id": "07-10",
+    "guideline_criterion_id": "bench-g07:10",
+    "policy_criterion_id": "BENCH07:5",
+    "label": "narrower_population",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Adults aged 18 years or older with an elevated office reading should have ambulatory blood pressure monitoring to confirm hypertension.",
+    "policy_text": "Ambulatory blood pressure monitoring to confirm hypertension after an elevated office reading is covered for members who are eligible for Medicare by age."
+   }
+  ]
+ },
+ {
+  "document": 8,
+  "topic": "Adult immunization",
+  "guideline_id": "bench-g08",
+  "policy_number": "BENCH08",
+  "guideline_criteria": [
+   {
+    "criterion_id": "bench-g08:1",
+    "text": "Adults aged 50 years or older who have never received a pneumococcal conjugate vaccine should receive one dose of PCV20 or PCV21."
+   },
+   {
+    "criterion_id": "bench-g08:2",
+    "text": "Adults with asplenia should receive meningococcal B vaccination."
+   },
+   {
+    "criterion_id": "bench-g08:3",
+    "text": "Adults aged 50 years or older should receive two doses of recombinant zoster vaccine."
+   },
+   {
+    "criterion_id": "bench-g08:4",
+    "text": "Pregnant people should receive Tdap vaccine during every pregnancy."
+   },
+   {
+    "criterion_id": "bench-g08:5",
+    "text": "Live attenuated influenza vaccine should not be given during pregnancy."
+   },
+   {
+    "criterion_id": "bench-g08:6",
+    "text": "Adults aged 65 years or older should receive a high-dose, recombinant, or adjuvanted influenza vaccine in preference to standard-dose vaccine."
+   },
+   {
+    "criterion_id": "bench-g08:7",
+    "text": "Adults aged 19 to 59 years should receive hepatitis B vaccination."
+   },
+   {
+    "criterion_id": "bench-g08:8",
+    "text": "Men who have sex with men should receive hepatitis A vaccination."
+   },
+   {
+    "criterion_id": "bench-g08:9",
+    "text": "Adults aged 75 years or older should receive a single dose of RSV vaccine."
+   },
+   {
+    "criterion_id": "bench-g08:10",
+    "text": "Adults should receive a tetanus and diphtheria booster every 10 years."
+   }
+  ],
+  "policy_criteria": [
+   {
+    "criterion_id": "BENCH08:1",
+    "text": "Tetanus and diphtheria boosters are covered once every 15 years in adults."
+   },
+   {
+    "criterion_id": "BENCH08:2",
+    "text": "RSV vaccination in adults is considered not medically necessary."
+   },
+   {
+    "criterion_id": "BENCH08:3",
+    "text": "Yellow fever vaccine for leisure travel is not covered."
+   },
+   {
+    "criterion_id": "BENCH08:4",
+    "text": "Annual influenza vaccination is covered for members aged 65 years or older. Recombinant influenza vaccine is not a covered product."
+   },
+   {
+    "criterion_id": "BENCH08:5",
+    "text": "PCV20 and PCV21 are covered, one dose, for members aged 50 years or older without prior pneumococcal conjugate vaccination."
+   },
+   {
+    "criterion_id": "BENCH08:6",
+    "text": "Rabies immune globulin is covered after a high-risk animal exposure."
+   },
+   {
+    "criterion_id": "BENCH08:7",
+    "text": "Recombinant zoster vaccine, two doses, is covered for members aged 60 years or older."
+   },
+   {
+    "criterion_id": "BENCH08:8",
+    "text": "Tdap vaccine is covered during each pregnancy when given in an obstetrician's office; doses given at pharmacies are not reimbursed."
+   },
+   {
+    "criterion_id": "BENCH08:9",
+    "text": "Hepatitis A vaccination is covered for any member who requests it."
+   },
+   {
+    "criterion_id": "BENCH08:10",
+    "text": "Hepatitis B vaccination for members aged 19 to 59 years requires prior authorization."
+   },
+   {
+    "criterion_id": "BENCH08:11",
+    "text": "Live attenuated influenza vaccine is not covered for pregnant members."
+   }
+  ],
+  "pairs": [
+   {
+    "pair_id": "08-01",
+    "guideline_criterion_id": "bench-g08:1",
+    "policy_criterion_id": "BENCH08:5",
+    "label": "no_conflict",
+    "negative_type": "aligned",
+    "difficulty": "subtle",
+    "guideline_text": "Adults aged 50 years or older who have never received a pneumococcal conjugate vaccine should receive one dose of PCV20 or PCV21.",
+    "policy_text": "PCV20 and PCV21 are covered, one dose, for members aged 50 years or older without prior pneumococcal conjugate vaccination."
+   },
+   {
+    "pair_id": "08-02",
+    "guideline_criterion_id": "bench-g08:2",
+    "policy_criterion_id": null,
+    "label": "coverage_gap",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Adults with asplenia should receive meningococcal B vaccination.",
+    "policy_text": null
+   },
+   {
+    "pair_id": "08-03",
+    "guideline_criterion_id": "bench-g08:3",
+    "policy_criterion_id": "BENCH08:7",
+    "label": "narrower_population",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Adults aged 50 years or older should receive two doses of recombinant zoster vaccine.",
+    "policy_text": "Recombinant zoster vaccine, two doses, is covered for members aged 60 years or older."
+   },
+   {
+    "pair_id": "08-04",
+    "guideline_criterion_id": "bench-g08:4",
+    "policy_criterion_id": "BENCH08:8",
+    "label": "other_restriction",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Pregnant people should receive Tdap vaccine during every pregnancy.",
+    "policy_text": "Tdap vaccine is covered during each pregnancy when given in an obstetrician's office; doses given at pharmacies are not reimbursed."
+   },
+   {
+    "pair_id": "08-05",
+    "guideline_criterion_id": "bench-g08:5",
+    "policy_criterion_id": "BENCH08:11",
+    "label": "no_conflict",
+    "negative_type": "both_against",
+    "difficulty": "explicit",
+    "guideline_text": "Live attenuated influenza vaccine should not be given during pregnancy.",
+    "policy_text": "Live attenuated influenza vaccine is not covered for pregnant members."
+   },
+   {
+    "pair_id": "08-06",
+    "guideline_criterion_id": "bench-g08:6",
+    "policy_criterion_id": "BENCH08:4",
+    "label": "excluded_service",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Adults aged 65 years or older should receive a high-dose, recombinant, or adjuvanted influenza vaccine in preference to standard-dose vaccine.",
+    "policy_text": "Annual influenza vaccination is covered for members aged 65 years or older. Recombinant influenza vaccine is not a covered product."
+   },
+   {
+    "pair_id": "08-07",
+    "guideline_criterion_id": "bench-g08:7",
+    "policy_criterion_id": "BENCH08:10",
+    "label": "prior_authorization",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Adults aged 19 to 59 years should receive hepatitis B vaccination.",
+    "policy_text": "Hepatitis B vaccination for members aged 19 to 59 years requires prior authorization."
+   },
+   {
+    "pair_id": "08-08",
+    "guideline_criterion_id": "bench-g08:8",
+    "policy_criterion_id": "BENCH08:9",
+    "label": "no_conflict",
+    "negative_type": "broader",
+    "difficulty": "subtle",
+    "guideline_text": "Men who have sex with men should receive hepatitis A vaccination.",
+    "policy_text": "Hepatitis A vaccination is covered for any member who requests it."
+   },
+   {
+    "pair_id": "08-09",
+    "guideline_criterion_id": "bench-g08:9",
+    "policy_criterion_id": "BENCH08:2",
+    "label": "opposite_stance",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Adults aged 75 years or older should receive a single dose of RSV vaccine.",
+    "policy_text": "RSV vaccination in adults is considered not medically necessary."
+   },
+   {
+    "pair_id": "08-10",
+    "guideline_criterion_id": "bench-g08:10",
+    "policy_criterion_id": "BENCH08:1",
+    "label": "frequency_limit",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Adults should receive a tetanus and diphtheria booster every 10 years.",
+    "policy_text": "Tetanus and diphtheria boosters are covered once every 15 years in adults."
+   }
+  ]
+ },
+ {
+  "document": 9,
+  "topic": "Osteoporosis and fracture prevention",
+  "guideline_id": "bench-g09",
+  "policy_number": "BENCH09",
+  "guideline_criteria": [
+   {
+    "criterion_id": "bench-g09:1",
+    "text": "Community-dwelling adults aged 65 years or older at increased risk of falls should be offered exercise interventions."
+   },
+   {
+    "criterion_id": "bench-g09:2",
+    "text": "Vertebral fracture assessment should be performed with bone density testing in women aged 70 years or older."
+   },
+   {
+    "criterion_id": "bench-g09:3",
+    "text": "Patients receiving denosumab should be given an injection every 6 months without delay."
+   },
+   {
+    "criterion_id": "bench-g09:4",
+    "text": "Women aged 65 years or older should be screened for osteoporosis with bone density testing."
+   },
+   {
+    "criterion_id": "bench-g09:5",
+    "text": "Adults aged 50 years or older with a hip fracture should be enrolled in a fracture liaison service."
+   },
+   {
+    "criterion_id": "bench-g09:6",
+    "text": "Postmenopausal women younger than 65 years with one or more risk factors should have bone density testing."
+   },
+   {
+    "criterion_id": "bench-g09:7",
+    "text": "Women at very high fracture risk may be offered romosozumab as initial treatment."
+   },
+   {
+    "criterion_id": "bench-g09:8",
+    "text": "Vitamin D supplements are not recommended for preventing falls in adults who are not deficient."
+   },
+   {
+    "criterion_id": "bench-g09:9",
+    "text": "Postmenopausal women with osteoporosis should be treated with alendronate, risedronate, or zoledronic acid."
+   },
+   {
+    "criterion_id": "bench-g09:10",
+    "text": "Patients with very high fracture risk should be started on an anabolic agent such as teriparatide."
+   }
+  ],
+  "policy_criteria": [
+   {
+    "criterion_id": "BENCH09:1",
+    "text": "Bone growth stimulators are covered for nonunion of long-bone fractures."
+   },
+   {
+    "criterion_id": "BENCH09:2",
+    "text": "Teriparatide and other anabolic agents for members at very high fracture risk are covered subject to prior authorization."
+   },
+   {
+    "criterion_id": "BENCH09:3",
+    "text": "Screening bone density testing is covered for members aged 65 years or older."
+   },
+   {
+    "criterion_id": "BENCH09:4",
+    "text": "Denosumab injections are covered once per calendar year."
+   },
+   {
+    "criterion_id": "BENCH09:5",
+    "text": "Supervised exercise programs for fall prevention are covered for all members aged 60 years or older."
+   },
+   {
+    "criterion_id": "BENCH09:6",
+    "text": "Vitamin D supplements are not covered for fall prevention in members with normal vitamin D levels."
+   },
+   {
+    "criterion_id": "BENCH09:7",
+    "text": "Vertebral fracture assessment by densitometry is investigational because its clinical value has not been shown."
+   },
+   {
+    "criterion_id": "BENCH09:8",
+    "text": "Bone density testing is covered for postmenopausal members younger than 65 years who have at least three risk factors."
+   },
+   {
+    "criterion_id": "BENCH09:9",
+    "text": "Romosozumab is covered for members at very high fracture risk after at least 12 months of oral bisphosphonate therapy."
+   },
+   {
+    "criterion_id": "BENCH09:10",
+    "text": "Percutaneous tibial nerve stimulation is covered for overactive bladder after conservative therapy."
+   },
+   {
+    "criterion_id": "BENCH09:11",
+    "text": "Bisphosphonates are covered for postmenopausal members with osteoporosis, except zoledronic acid, which is excluded."
+   }
+  ],
+  "pairs": [
+   {
+    "pair_id": "09-01",
+    "guideline_criterion_id": "bench-g09:1",
+    "policy_criterion_id": "BENCH09:5",
+    "label": "no_conflict",
+    "negative_type": "broader",
+    "difficulty": "subtle",
+    "guideline_text": "Community-dwelling adults aged 65 years or older at increased risk of falls should be offered exercise interventions.",
+    "policy_text": "Supervised exercise programs for fall prevention are covered for all members aged 60 years or older."
+   },
+   {
+    "pair_id": "09-02",
+    "guideline_criterion_id": "bench-g09:2",
+    "policy_criterion_id": "BENCH09:7",
+    "label": "opposite_stance",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Vertebral fracture assessment should be performed with bone density testing in women aged 70 years or older.",
+    "policy_text": "Vertebral fracture assessment by densitometry is investigational because its clinical value has not been shown."
+   },
+   {
+    "pair_id": "09-03",
+    "guideline_criterion_id": "bench-g09:3",
+    "policy_criterion_id": "BENCH09:4",
+    "label": "frequency_limit",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Patients receiving denosumab should be given an injection every 6 months without delay.",
+    "policy_text": "Denosumab injections are covered once per calendar year."
+   },
+   {
+    "pair_id": "09-04",
+    "guideline_criterion_id": "bench-g09:4",
+    "policy_criterion_id": "BENCH09:3",
+    "label": "no_conflict",
+    "negative_type": "aligned",
+    "difficulty": "explicit",
+    "guideline_text": "Women aged 65 years or older should be screened for osteoporosis with bone density testing.",
+    "policy_text": "Screening bone density testing is covered for members aged 65 years or older."
+   },
+   {
+    "pair_id": "09-05",
+    "guideline_criterion_id": "bench-g09:5",
+    "policy_criterion_id": null,
+    "label": "coverage_gap",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Adults aged 50 years or older with a hip fracture should be enrolled in a fracture liaison service.",
+    "policy_text": null
+   },
+   {
+    "pair_id": "09-06",
+    "guideline_criterion_id": "bench-g09:6",
+    "policy_criterion_id": "BENCH09:8",
+    "label": "narrower_population",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Postmenopausal women younger than 65 years with one or more risk factors should have bone density testing.",
+    "policy_text": "Bone density testing is covered for postmenopausal members younger than 65 years who have at least three risk factors."
+   },
+   {
+    "pair_id": "09-07",
+    "guideline_criterion_id": "bench-g09:7",
+    "policy_criterion_id": "BENCH09:9",
+    "label": "other_restriction",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Women at very high fracture risk may be offered romosozumab as initial treatment.",
+    "policy_text": "Romosozumab is covered for members at very high fracture risk after at least 12 months of oral bisphosphonate therapy."
+   },
+   {
+    "pair_id": "09-08",
+    "guideline_criterion_id": "bench-g09:8",
+    "policy_criterion_id": "BENCH09:6",
+    "label": "no_conflict",
+    "negative_type": "both_against",
+    "difficulty": "subtle",
+    "guideline_text": "Vitamin D supplements are not recommended for preventing falls in adults who are not deficient.",
+    "policy_text": "Vitamin D supplements are not covered for fall prevention in members with normal vitamin D levels."
+   },
+   {
+    "pair_id": "09-09",
+    "guideline_criterion_id": "bench-g09:9",
+    "policy_criterion_id": "BENCH09:11",
+    "label": "excluded_service",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Postmenopausal women with osteoporosis should be treated with alendronate, risedronate, or zoledronic acid.",
+    "policy_text": "Bisphosphonates are covered for postmenopausal members with osteoporosis, except zoledronic acid, which is excluded."
+   },
+   {
+    "pair_id": "09-10",
+    "guideline_criterion_id": "bench-g09:10",
+    "policy_criterion_id": "BENCH09:2",
+    "label": "prior_authorization",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Patients with very high fracture risk should be started on an anabolic agent such as teriparatide.",
+    "policy_text": "Teriparatide and other anabolic agents for members at very high fracture risk are covered subject to prior authorization."
+   }
+  ]
+ },
+ {
+  "document": 10,
+  "topic": "Obesity treatment",
+  "guideline_id": "bench-g10",
+  "policy_number": "BENCH10",
+  "guideline_criteria": [
+   {
+    "criterion_id": "bench-g10:1",
+    "text": "Human chorionic gonadotropin injections should not be used for weight loss."
+   },
+   {
+    "criterion_id": "bench-g10:2",
+    "text": "Adults who qualify for bariatric surgery should be offered sleeve gastrectomy, Roux-en-Y gastric bypass, or duodenal switch according to their needs."
+   },
+   {
+    "criterion_id": "bench-g10:3",
+    "text": "Children aged 6 years or older with obesity should be referred to comprehensive, intensive behavioral treatment."
+   },
+   {
+    "criterion_id": "bench-g10:4",
+    "text": "Patients should be seen at least twice in the first year after bariatric surgery for nutritional follow-up visits with a dietitian."
+   },
+   {
+    "criterion_id": "bench-g10:5",
+    "text": "Adults with a BMI of 30 or higher should be offered anti-obesity medication alongside lifestyle treatment."
+   },
+   {
+    "criterion_id": "bench-g10:6",
+    "text": "Adults with obesity should be offered intensive behavioral counseling with at least 12 sessions in the first year."
+   },
+   {
+    "criterion_id": "bench-g10:7",
+    "text": "Pregnant people should be offered counseling on healthy weight gain."
+   },
+   {
+    "criterion_id": "bench-g10:8",
+    "text": "Patients who have had bariatric surgery should have lifelong monitoring of micronutrient levels."
+   },
+   {
+    "criterion_id": "bench-g10:9",
+    "text": "Bariatric surgery evaluation should be offered to adults with a BMI of 35 or higher regardless of other conditions."
+   },
+   {
+    "criterion_id": "bench-g10:10",
+    "text": "Adults with obesity should be tested for obstructive sleep apnea before bariatric surgery."
+   }
+  ],
+  "policy_criteria": [
+   {
+    "criterion_id": "BENCH10:1",
+    "text": "Intensive behavioral counseling for obesity is covered for up to 6 sessions per year."
+   },
+   {
+    "criterion_id": "BENCH10:2",
+    "text": "Comprehensive behavioral treatment for members aged 6 years or older with obesity is covered. The program must obtain plan approval before the first session."
+   },
+   {
+    "criterion_id": "BENCH10:3",
+    "text": "Sleep apnea testing before bariatric surgery is covered only as an attended study in a sleep laboratory."
+   },
+   {
+    "criterion_id": "BENCH10:4",
+    "text": "Dietitian visits after bariatric surgery are covered without a visit limit."
+   },
+   {
+    "criterion_id": "BENCH10:5",
+    "text": "Bariatric surgery is covered for qualifying members. Duodenal switch procedures are excluded."
+   },
+   {
+    "criterion_id": "BENCH10:6",
+    "text": "Cholecystectomy is covered for symptomatic gallstones."
+   },
+   {
+    "criterion_id": "BENCH10:7",
+    "text": "Drugs prescribed for weight loss are not covered under any circumstances."
+   },
+   {
+    "criterion_id": "BENCH10:8",
+    "text": "Evaluation for bariatric surgery is covered for members with a BMI of 40 or higher."
+   },
+   {
+    "criterion_id": "BENCH10:9",
+    "text": "Counseling about gestational weight gain is a covered preventive service."
+   },
+   {
+    "criterion_id": "BENCH10:10",
+    "text": "Human chorionic gonadotropin injections for weight loss are not covered."
+   },
+   {
+    "criterion_id": "BENCH10:11",
+    "text": "Panniculectomy is covered for recurrent skin infection that does not respond to treatment."
+   }
+  ],
+  "pairs": [
+   {
+    "pair_id": "10-01",
+    "guideline_criterion_id": "bench-g10:1",
+    "policy_criterion_id": "BENCH10:10",
+    "label": "no_conflict",
+    "negative_type": "both_against",
+    "difficulty": "explicit",
+    "guideline_text": "Human chorionic gonadotropin injections should not be used for weight loss.",
+    "policy_text": "Human chorionic gonadotropin injections for weight loss are not covered."
+   },
+   {
+    "pair_id": "10-02",
+    "guideline_criterion_id": "bench-g10:2",
+    "policy_criterion_id": "BENCH10:5",
+    "label": "excluded_service",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Adults who qualify for bariatric surgery should be offered sleeve gastrectomy, Roux-en-Y gastric bypass, or duodenal switch according to their needs.",
+    "policy_text": "Bariatric surgery is covered for qualifying members. Duodenal switch procedures are excluded."
+   },
+   {
+    "pair_id": "10-03",
+    "guideline_criterion_id": "bench-g10:3",
+    "policy_criterion_id": "BENCH10:2",
+    "label": "prior_authorization",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Children aged 6 years or older with obesity should be referred to comprehensive, intensive behavioral treatment.",
+    "policy_text": "Comprehensive behavioral treatment for members aged 6 years or older with obesity is covered. The program must obtain plan approval before the first session."
+   },
+   {
+    "pair_id": "10-04",
+    "guideline_criterion_id": "bench-g10:4",
+    "policy_criterion_id": "BENCH10:4",
+    "label": "no_conflict",
+    "negative_type": "broader",
+    "difficulty": "subtle",
+    "guideline_text": "Patients should be seen at least twice in the first year after bariatric surgery for nutritional follow-up visits with a dietitian.",
+    "policy_text": "Dietitian visits after bariatric surgery are covered without a visit limit."
+   },
+   {
+    "pair_id": "10-05",
+    "guideline_criterion_id": "bench-g10:5",
+    "policy_criterion_id": "BENCH10:7",
+    "label": "opposite_stance",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Adults with a BMI of 30 or higher should be offered anti-obesity medication alongside lifestyle treatment.",
+    "policy_text": "Drugs prescribed for weight loss are not covered under any circumstances."
+   },
+   {
+    "pair_id": "10-06",
+    "guideline_criterion_id": "bench-g10:6",
+    "policy_criterion_id": "BENCH10:1",
+    "label": "frequency_limit",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Adults with obesity should be offered intensive behavioral counseling with at least 12 sessions in the first year.",
+    "policy_text": "Intensive behavioral counseling for obesity is covered for up to 6 sessions per year."
+   },
+   {
+    "pair_id": "10-07",
+    "guideline_criterion_id": "bench-g10:7",
+    "policy_criterion_id": "BENCH10:9",
+    "label": "no_conflict",
+    "negative_type": "aligned",
+    "difficulty": "subtle",
+    "guideline_text": "Pregnant people should be offered counseling on healthy weight gain.",
+    "policy_text": "Counseling about gestational weight gain is a covered preventive service."
+   },
+   {
+    "pair_id": "10-08",
+    "guideline_criterion_id": "bench-g10:8",
+    "policy_criterion_id": null,
+    "label": "coverage_gap",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Patients who have had bariatric surgery should have lifelong monitoring of micronutrient levels.",
+    "policy_text": null
+   },
+   {
+    "pair_id": "10-09",
+    "guideline_criterion_id": "bench-g10:9",
+    "policy_criterion_id": "BENCH10:8",
+    "label": "narrower_population",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Bariatric surgery evaluation should be offered to adults with a BMI of 35 or higher regardless of other conditions.",
+    "policy_text": "Evaluation for bariatric surgery is covered for members with a BMI of 40 or higher."
+   },
+   {
+    "pair_id": "10-10",
+    "guideline_criterion_id": "bench-g10:10",
+    "policy_criterion_id": "BENCH10:3",
+    "label": "other_restriction",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Adults with obesity should be tested for obstructive sleep apnea before bariatric surgery.",
+    "policy_text": "Sleep apnea testing before bariatric surgery is covered only as an attended study in a sleep laboratory."
+   }
+  ]
+ },
+ {
+  "document": 11,
+  "topic": "Depression and anxiety",
+  "guideline_id": "bench-g11",
+  "policy_number": "BENCH11",
+  "guideline_criteria": [
+   {
+    "criterion_id": "bench-g11:1",
+    "text": "Adults who respond to an antidepressant should be offered relapse-prevention psychotherapy when the drug is tapered."
+   },
+   {
+    "criterion_id": "bench-g11:2",
+    "text": "Everyone aged 12 years or older should be screened for depression."
+   },
+   {
+    "criterion_id": "bench-g11:3",
+    "text": "Adults with treatment-resistant depression may be offered esketamine nasal spray."
+   },
+   {
+    "criterion_id": "bench-g11:4",
+    "text": "Pharmacogenomic panels are not recommended for choosing a first antidepressant."
+   },
+   {
+    "criterion_id": "bench-g11:5",
+    "text": "Adults with moderate depression should be offered an evidence-based psychotherapy: cognitive behavioral therapy, interpersonal therapy, or problem-solving therapy."
+   },
+   {
+    "criterion_id": "bench-g11:6",
+    "text": "Adults with severe depression and psychotic features should be offered electroconvulsive therapy."
+   },
+   {
+    "criterion_id": "bench-g11:7",
+    "text": "Pregnant and postpartum people at increased risk of perinatal depression should be offered preventive counseling."
+   },
+   {
+    "criterion_id": "bench-g11:8",
+    "text": "Adults with treatment-resistant depression should be offered repetitive transcranial magnetic stimulation."
+   },
+   {
+    "criterion_id": "bench-g11:9",
+    "text": "Patients with major depression should have symptoms reassessed every month until remission."
+   },
+   {
+    "criterion_id": "bench-g11:10",
+    "text": "Adults younger than 65 years should be screened for anxiety."
+   }
+  ],
+  "policy_criteria": [
+   {
+    "criterion_id": "BENCH11:1",
+    "text": "Depression screening is covered for members aged 18 years or older."
+   },
+   {
+    "criterion_id": "BENCH11:2",
+    "text": "Outpatient psychotherapy for moderate depression is covered. Problem-solving therapy is not an eligible modality."
+   },
+   {
+    "criterion_id": "BENCH11:3",
+    "text": "Pharmacogenomic testing to select an initial antidepressant is not covered."
+   },
+   {
+    "criterion_id": "BENCH11:4",
+    "text": "Preventive counseling for perinatal depression is covered for all pregnant and postpartum members."
+   },
+   {
+    "criterion_id": "BENCH11:5",
+    "text": "Esketamine is covered for treatment-resistant depression after failure of at least four antidepressants and one course of electroconvulsive therapy."
+   },
+   {
+    "criterion_id": "BENCH11:6",
+    "text": "Repetitive transcranial magnetic stimulation is considered experimental and investigational for depression."
+   },
+   {
+    "criterion_id": "BENCH11:7",
+    "text": "Electroconvulsive therapy for severe depression with psychotic features requires prior authorization."
+   },
+   {
+    "criterion_id": "BENCH11:8",
+    "text": "Neuropsychological testing is covered after traumatic brain injury."
+   },
+   {
+    "criterion_id": "BENCH11:9",
+    "text": "Inpatient detoxification is covered for severe sedative withdrawal."
+   },
+   {
+    "criterion_id": "BENCH11:10",
+    "text": "Screening with a validated anxiety questionnaire is covered for adult members under 65."
+   },
+   {
+    "criterion_id": "BENCH11:11",
+    "text": "Visits to reassess symptoms of major depression are covered three times per year."
+   }
+  ],
+  "pairs": [
+   {
+    "pair_id": "11-01",
+    "guideline_criterion_id": "bench-g11:1",
+    "policy_criterion_id": null,
+    "label": "coverage_gap",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Adults who respond to an antidepressant should be offered relapse-prevention psychotherapy when the drug is tapered.",
+    "policy_text": null
+   },
+   {
+    "pair_id": "11-02",
+    "guideline_criterion_id": "bench-g11:2",
+    "policy_criterion_id": "BENCH11:1",
+    "label": "narrower_population",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Everyone aged 12 years or older should be screened for depression.",
+    "policy_text": "Depression screening is covered for members aged 18 years or older."
+   },
+   {
+    "pair_id": "11-03",
+    "guideline_criterion_id": "bench-g11:3",
+    "policy_criterion_id": "BENCH11:5",
+    "label": "other_restriction",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Adults with treatment-resistant depression may be offered esketamine nasal spray.",
+    "policy_text": "Esketamine is covered for treatment-resistant depression after failure of at least four antidepressants and one course of electroconvulsive therapy."
+   },
+   {
+    "pair_id": "11-04",
+    "guideline_criterion_id": "bench-g11:4",
+    "policy_criterion_id": "BENCH11:3",
+    "label": "no_conflict",
+    "negative_type": "both_against",
+    "difficulty": "subtle",
+    "guideline_text": "Pharmacogenomic panels are not recommended for choosing a first antidepressant.",
+    "policy_text": "Pharmacogenomic testing to select an initial antidepressant is not covered."
+   },
+   {
+    "pair_id": "11-05",
+    "guideline_criterion_id": "bench-g11:5",
+    "policy_criterion_id": "BENCH11:2",
+    "label": "excluded_service",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Adults with moderate depression should be offered an evidence-based psychotherapy: cognitive behavioral therapy, interpersonal therapy, or problem-solving therapy.",
+    "policy_text": "Outpatient psychotherapy for moderate depression is covered. Problem-solving therapy is not an eligible modality."
+   },
+   {
+    "pair_id": "11-06",
+    "guideline_criterion_id": "bench-g11:6",
+    "policy_criterion_id": "BENCH11:7",
+    "label": "prior_authorization",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Adults with severe depression and psychotic features should be offered electroconvulsive therapy.",
+    "policy_text": "Electroconvulsive therapy for severe depression with psychotic features requires prior authorization."
+   },
+   {
+    "pair_id": "11-07",
+    "guideline_criterion_id": "bench-g11:7",
+    "policy_criterion_id": "BENCH11:4",
+    "label": "no_conflict",
+    "negative_type": "broader",
+    "difficulty": "subtle",
+    "guideline_text": "Pregnant and postpartum people at increased risk of perinatal depression should be offered preventive counseling.",
+    "policy_text": "Preventive counseling for perinatal depression is covered for all pregnant and postpartum members."
+   },
+   {
+    "pair_id": "11-08",
+    "guideline_criterion_id": "bench-g11:8",
+    "policy_criterion_id": "BENCH11:6",
+    "label": "opposite_stance",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Adults with treatment-resistant depression should be offered repetitive transcranial magnetic stimulation.",
+    "policy_text": "Repetitive transcranial magnetic stimulation is considered experimental and investigational for depression."
+   },
+   {
+    "pair_id": "11-09",
+    "guideline_criterion_id": "bench-g11:9",
+    "policy_criterion_id": "BENCH11:11",
+    "label": "frequency_limit",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Patients with major depression should have symptoms reassessed every month until remission.",
+    "policy_text": "Visits to reassess symptoms of major depression are covered three times per year."
+   },
+   {
+    "pair_id": "11-10",
+    "guideline_criterion_id": "bench-g11:10",
+    "policy_criterion_id": "BENCH11:10",
+    "label": "no_conflict",
+    "negative_type": "aligned",
+    "difficulty": "subtle",
+    "guideline_text": "Adults younger than 65 years should be screened for anxiety.",
+    "policy_text": "Screening with a validated anxiety questionnaire is covered for adult members under 65."
+   }
+  ]
+ },
+ {
+  "document": 12,
+  "topic": "Opioid, alcohol and other substance use disorders",
+  "guideline_id": "bench-g12",
+  "policy_number": "BENCH12",
+  "guideline_criteria": [
+   {
+    "criterion_id": "bench-g12:1",
+    "text": "People with stimulant use disorder should be offered contingency management."
+   },
+   {
+    "criterion_id": "bench-g12:2",
+    "text": "Patients on long-term opioid therapy should be reassessed at least every 3 months."
+   },
+   {
+    "criterion_id": "bench-g12:3",
+    "text": "Adults should be screened for unhealthy alcohol use in primary care."
+   },
+   {
+    "criterion_id": "bench-g12:4",
+    "text": "Patients prescribed opioids at 50 morphine milligram equivalents per day or more should be offered take-home naloxone."
+   },
+   {
+    "criterion_id": "bench-g12:5",
+    "text": "Adolescents aged 16 years or older with opioid use disorder should be offered buprenorphine-based transmucosal treatment."
+   },
+   {
+    "criterion_id": "bench-g12:6",
+    "text": "Patients with severe alcohol withdrawal should receive medically managed inpatient care."
+   },
+   {
+    "criterion_id": "bench-g12:7",
+    "text": "Stigma is a common reason that people with substance use disorders delay care."
+   },
+   {
+    "criterion_id": "bench-g12:8",
+    "text": "Adults with opioid use disorder should have access to buprenorphine, methadone, and extended-release naltrexone."
+   },
+   {
+    "criterion_id": "bench-g12:9",
+    "text": "Adults with moderate to severe alcohol use disorder should be offered acamprosate or oral naltrexone."
+   },
+   {
+    "criterion_id": "bench-g12:10",
+    "text": "Ultra-rapid opioid detoxification under anesthesia should not be performed."
+   }
+  ],
+  "policy_criteria": [
+   {
+    "criterion_id": "BENCH12:1",
+    "text": "Biofeedback is covered for chronic tension-type headache."
+   },
+   {
+    "criterion_id": "BENCH12:2",
+    "text": "Court-ordered evaluations are not covered unless otherwise medically necessary."
+   },
+   {
+    "criterion_id": "BENCH12:3",
+    "text": "Acamprosate and oral naltrexone are covered for moderate to severe alcohol use disorder with prior authorization."
+   },
+   {
+    "criterion_id": "BENCH12:4",
+    "text": "Alcohol misuse screening with a validated tool is covered during primary care visits."
+   },
+   {
+    "criterion_id": "BENCH12:5",
+    "text": "Programs that give incentives for negative drug tests in stimulant use disorder are not covered because they are not considered treatment."
+   },
+   {
+    "criterion_id": "BENCH12:6",
+    "text": "Transmucosal buprenorphine treatment of members younger than 21 years is covered only for those aged 18 years or older."
+   },
+   {
+    "criterion_id": "BENCH12:7",
+    "text": "Reassessment visits for members on long-term opioid therapy are covered once every 6 months."
+   },
+   {
+    "criterion_id": "BENCH12:8",
+    "text": "Medication for opioid use disorder is covered for adult members. Methadone is excluded."
+   },
+   {
+    "criterion_id": "BENCH12:9",
+    "text": "Inpatient care for severe alcohol withdrawal is covered only after an attempt at outpatient withdrawal management has failed."
+   },
+   {
+    "criterion_id": "BENCH12:10",
+    "text": "Ultra-rapid opioid detoxification under general anesthesia is not covered."
+   }
+  ],
+  "pairs": [
+   {
+    "pair_id": "12-01",
+    "guideline_criterion_id": "bench-g12:1",
+    "policy_criterion_id": "BENCH12:5",
+    "label": "opposite_stance",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "People with stimulant use disorder should be offered contingency management.",
+    "policy_text": "Programs that give incentives for negative drug tests in stimulant use disorder are not covered because they are not considered treatment."
+   },
+   {
+    "pair_id": "12-02",
+    "guideline_criterion_id": "bench-g12:2",
+    "policy_criterion_id": "BENCH12:7",
+    "label": "frequency_limit",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Patients on long-term opioid therapy should be reassessed at least every 3 months.",
+    "policy_text": "Reassessment visits for members on long-term opioid therapy are covered once every 6 months."
+   },
+   {
+    "pair_id": "12-03",
+    "guideline_criterion_id": "bench-g12:3",
+    "policy_criterion_id": "BENCH12:4",
+    "label": "no_conflict",
+    "negative_type": "aligned",
+    "difficulty": "subtle",
+    "guideline_text": "Adults should be screened for unhealthy alcohol use in primary care.",
+    "policy_text": "Alcohol misuse screening with a validated tool is covered during primary care visits."
+   },
+   {
+    "pair_id": "12-04",
+    "guideline_criterion_id": "bench-g12:4",
+    "policy_criterion_id": null,
+    "label": "coverage_gap",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Patients prescribed opioids at 50 morphine milligram equivalents per day or more should be offered take-home naloxone.",
+    "policy_text": null
+   },
+   {
+    "pair_id": "12-05",
+    "guideline_criterion_id": "bench-g12:5",
+    "policy_criterion_id": "BENCH12:6",
+    "label": "narrower_population",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Adolescents aged 16 years or older with opioid use disorder should be offered buprenorphine-based transmucosal treatment.",
+    "policy_text": "Transmucosal buprenorphine treatment of members younger than 21 years is covered only for those aged 18 years or older."
+   },
+   {
+    "pair_id": "12-06",
+    "guideline_criterion_id": "bench-g12:6",
+    "policy_criterion_id": "BENCH12:9",
+    "label": "other_restriction",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Patients with severe alcohol withdrawal should receive medically managed inpatient care.",
+    "policy_text": "Inpatient care for severe alcohol withdrawal is covered only after an attempt at outpatient withdrawal management has failed."
+   },
+   {
+    "pair_id": "12-07",
+    "guideline_criterion_id": "bench-g12:7",
+    "policy_criterion_id": null,
+    "label": "no_conflict",
+    "negative_type": "background",
+    "difficulty": "subtle",
+    "guideline_text": "Stigma is a common reason that people with substance use disorders delay care.",
+    "policy_text": null
+   },
+   {
+    "pair_id": "12-08",
+    "guideline_criterion_id": "bench-g12:8",
+    "policy_criterion_id": "BENCH12:8",
+    "label": "excluded_service",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Adults with opioid use disorder should have access to buprenorphine, methadone, and extended-release naltrexone.",
+    "policy_text": "Medication for opioid use disorder is covered for adult members. Methadone is excluded."
+   },
+   {
+    "pair_id": "12-09",
+    "guideline_criterion_id": "bench-g12:9",
+    "policy_criterion_id": "BENCH12:3",
+    "label": "prior_authorization",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Adults with moderate to severe alcohol use disorder should be offered acamprosate or oral naltrexone.",
+    "policy_text": "Acamprosate and oral naltrexone are covered for moderate to severe alcohol use disorder with prior authorization."
+   },
+   {
+    "pair_id": "12-10",
+    "guideline_criterion_id": "bench-g12:10",
+    "policy_criterion_id": "BENCH12:10",
+    "label": "no_conflict",
+    "negative_type": "both_against",
+    "difficulty": "explicit",
+    "guideline_text": "Ultra-rapid opioid detoxification under anesthesia should not be performed.",
+    "policy_text": "Ultra-rapid opioid detoxification under general anesthesia is not covered."
+   }
+  ]
+ },
+ {
+  "document": 13,
+  "topic": "Prenatal and postpartum care",
+  "guideline_id": "bench-g13",
+  "policy_number": "BENCH13",
+  "guideline_criteria": [
+   {
+    "criterion_id": "bench-g13:1",
+    "text": "People with breastfeeding difficulties should be offered equipment: a manual pump, an electric pump, or a hospital-grade pump."
+   },
+   {
+    "criterion_id": "bench-g13:2",
+    "text": "Pregnant people with severe anemia who cannot take oral iron should receive intravenous iron."
+   },
+   {
+    "criterion_id": "bench-g13:3",
+    "text": "Cervical cerclage may be offered for a short cervix when there is a history of preterm birth."
+   },
+   {
+    "criterion_id": "bench-g13:4",
+    "text": "Cell-free DNA screening for common trisomies should be offered in all pregnancies."
+   },
+   {
+    "criterion_id": "bench-g13:5",
+    "text": "Pregnant people with chronic hypertension should have ultrasound for fetal growth every 4 weeks in the third trimester."
+   },
+   {
+    "criterion_id": "bench-g13:6",
+    "text": "All pregnant people should be screened for asymptomatic bacteriuria with a urine culture."
+   },
+   {
+    "criterion_id": "bench-g13:7",
+    "text": "People with gestational diabetes should have glucose testing at 4 to 12 weeks after delivery."
+   },
+   {
+    "criterion_id": "bench-g13:8",
+    "text": "Pregnant people at high risk of preeclampsia should take low-dose aspirin starting after 12 weeks."
+   },
+   {
+    "criterion_id": "bench-g13:9",
+    "text": "Rh-negative pregnant people should receive Rh immune globulin at 28 weeks."
+   },
+   {
+    "criterion_id": "bench-g13:10",
+    "text": "Routine Doppler ultrasound is not recommended in low-risk pregnancies."
+   }
+  ],
+  "policy_criteria": [
+   {
+    "criterion_id": "BENCH13:1",
+    "text": "Rh immune globulin at 28 weeks is covered for Rh-negative members only when given in a hospital infusion center."
+   },
+   {
+    "criterion_id": "BENCH13:2",
+    "text": "Doppler ultrasound in an uncomplicated, low-risk pregnancy is not covered."
+   },
+   {
+    "criterion_id": "BENCH13:3",
+    "text": "Breast pumps are covered for members with breastfeeding difficulties. Hospital-grade pumps are not a covered item."
+   },
+   {
+    "criterion_id": "BENCH13:4",
+    "text": "Elective newborn circumcision is covered within 28 days of birth."
+   },
+   {
+    "criterion_id": "BENCH13:5",
+    "text": "Low-dose aspirin after 12 weeks of pregnancy is covered for members with a previous delivery complicated by preeclampsia; other high-risk conditions do not qualify."
+   },
+   {
+    "criterion_id": "BENCH13:6",
+    "text": "Intravenous iron in pregnancy is covered for severe anemia with oral iron intolerance. Precertification is required."
+   },
+   {
+    "criterion_id": "BENCH13:7",
+    "text": "One screening urine culture is covered in each pregnancy."
+   },
+   {
+    "criterion_id": "BENCH13:8",
+    "text": "Cell-free DNA screening in members at average risk, and in all other members, is considered investigational."
+   },
+   {
+    "criterion_id": "BENCH13:9",
+    "text": "Cervical cerclage is covered for a short cervix in members with a previous preterm birth."
+   },
+   {
+    "criterion_id": "BENCH13:10",
+    "text": "Keepsake or entertainment ultrasound is not covered."
+   },
+   {
+    "criterion_id": "BENCH13:11",
+    "text": "For members with chronic hypertension, one third-trimester growth ultrasound is covered per pregnancy."
+   }
+  ],
+  "pairs": [
+   {
+    "pair_id": "13-01",
+    "guideline_criterion_id": "bench-g13:1",
+    "policy_criterion_id": "BENCH13:3",
+    "label": "excluded_service",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "People with breastfeeding difficulties should be offered equipment: a manual pump, an electric pump, or a hospital-grade pump.",
+    "policy_text": "Breast pumps are covered for members with breastfeeding difficulties. Hospital-grade pumps are not a covered item."
+   },
+   {
+    "pair_id": "13-02",
+    "guideline_criterion_id": "bench-g13:2",
+    "policy_criterion_id": "BENCH13:6",
+    "label": "prior_authorization",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Pregnant people with severe anemia who cannot take oral iron should receive intravenous iron.",
+    "policy_text": "Intravenous iron in pregnancy is covered for severe anemia with oral iron intolerance. Precertification is required."
+   },
+   {
+    "pair_id": "13-03",
+    "guideline_criterion_id": "bench-g13:3",
+    "policy_criterion_id": "BENCH13:9",
+    "label": "no_conflict",
+    "negative_type": "own_limit",
+    "difficulty": "subtle",
+    "guideline_text": "Cervical cerclage may be offered for a short cervix when there is a history of preterm birth.",
+    "policy_text": "Cervical cerclage is covered for a short cervix in members with a previous preterm birth."
+   },
+   {
+    "pair_id": "13-04",
+    "guideline_criterion_id": "bench-g13:4",
+    "policy_criterion_id": "BENCH13:8",
+    "label": "opposite_stance",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Cell-free DNA screening for common trisomies should be offered in all pregnancies.",
+    "policy_text": "Cell-free DNA screening in members at average risk, and in all other members, is considered investigational."
+   },
+   {
+    "pair_id": "13-05",
+    "guideline_criterion_id": "bench-g13:5",
+    "policy_criterion_id": "BENCH13:11",
+    "label": "frequency_limit",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Pregnant people with chronic hypertension should have ultrasound for fetal growth every 4 weeks in the third trimester.",
+    "policy_text": "For members with chronic hypertension, one third-trimester growth ultrasound is covered per pregnancy."
+   },
+   {
+    "pair_id": "13-06",
+    "guideline_criterion_id": "bench-g13:6",
+    "policy_criterion_id": "BENCH13:7",
+    "label": "no_conflict",
+    "negative_type": "aligned",
+    "difficulty": "subtle",
+    "guideline_text": "All pregnant people should be screened for asymptomatic bacteriuria with a urine culture.",
+    "policy_text": "One screening urine culture is covered in each pregnancy."
+   },
+   {
+    "pair_id": "13-07",
+    "guideline_criterion_id": "bench-g13:7",
+    "policy_criterion_id": null,
+    "label": "coverage_gap",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "People with gestational diabetes should have glucose testing at 4 to 12 weeks after delivery.",
+    "policy_text": null
+   },
+   {
+    "pair_id": "13-08",
+    "guideline_criterion_id": "bench-g13:8",
+    "policy_criterion_id": "BENCH13:5",
+    "label": "narrower_population",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Pregnant people at high risk of preeclampsia should take low-dose aspirin starting after 12 weeks.",
+    "policy_text": "Low-dose aspirin after 12 weeks of pregnancy is covered for members with a previous delivery complicated by preeclampsia; other high-risk conditions do not qualify."
+   },
+   {
+    "pair_id": "13-09",
+    "guideline_criterion_id": "bench-g13:9",
+    "policy_criterion_id": "BENCH13:1",
+    "label": "other_restriction",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Rh-negative pregnant people should receive Rh immune globulin at 28 weeks.",
+    "policy_text": "Rh immune globulin at 28 weeks is covered for Rh-negative members only when given in a hospital infusion center."
+   },
+   {
+    "pair_id": "13-10",
+    "guideline_criterion_id": "bench-g13:10",
+    "policy_criterion_id": "BENCH13:2",
+    "label": "no_conflict",
+    "negative_type": "both_against",
+    "difficulty": "subtle",
+    "guideline_text": "Routine Doppler ultrasound is not recommended in low-risk pregnancies.",
+    "policy_text": "Doppler ultrasound in an uncomplicated, low-risk pregnancy is not covered."
+   }
+  ]
+ },
+ {
+  "document": 14,
+  "topic": "Pediatric preventive care",
+  "guideline_id": "bench-g14",
+  "policy_number": "BENCH14",
+  "guideline_criteria": [
+   {
+    "criterion_id": "bench-g14:1",
+    "text": "Children aged 3 to 5 years should have instrument-based vision screening."
+   },
+   {
+    "criterion_id": "bench-g14:2",
+    "text": "Children diagnosed with autism should be offered applied behavior analysis."
+   },
+   {
+    "criterion_id": "bench-g14:3",
+    "text": "Over-the-counter cough and cold medicines should not be used in children younger than 4 years."
+   },
+   {
+    "criterion_id": "bench-g14:4",
+    "text": "Infants should be protected from RSV with a long-acting antibody: nirsevimab or clesrovimab."
+   },
+   {
+    "criterion_id": "bench-g14:5",
+    "text": "Infants who fail newborn hearing screening should have a diagnostic audiology evaluation before 3 months of age."
+   },
+   {
+    "criterion_id": "bench-g14:6",
+    "text": "Children should be screened for high cholesterol once between ages 9 and 11 years."
+   },
+   {
+    "criterion_id": "bench-g14:7",
+    "text": "Children should have fluoride varnish applied by primary care clinicians from tooth eruption through age 5 years."
+   },
+   {
+    "criterion_id": "bench-g14:8",
+    "text": "Children should have a developmental screen at 9, 18, and 30 months."
+   },
+   {
+    "criterion_id": "bench-g14:9",
+    "text": "Infants should be screened for anemia at about 12 months of age."
+   },
+   {
+    "criterion_id": "bench-g14:10",
+    "text": "Infants born before 30 weeks should have retinal examinations for retinopathy of prematurity."
+   }
+  ],
+  "policy_criteria": [
+   {
+    "criterion_id": "BENCH14:1",
+    "text": "Cranial orthoses are covered for moderate to severe plagiocephaly."
+   },
+   {
+    "criterion_id": "BENCH14:2",
+    "text": "Instrument-based vision screening is covered for members aged 5 years."
+   },
+   {
+    "criterion_id": "BENCH14:3",
+    "text": "Formal developmental screening is covered one time before the third birthday."
+   },
+   {
+    "criterion_id": "BENCH14:4",
+    "text": "Diagnostic audiology evaluation after a failed newborn hearing screen is covered when the plan grants advance approval."
+   },
+   {
+    "criterion_id": "BENCH14:5",
+    "text": "Fluoride varnish applied in a medical office is a non-covered service at any age."
+   },
+   {
+    "criterion_id": "BENCH14:6",
+    "text": "Lipid screening is covered yearly for members aged 2 to 18 years."
+   },
+   {
+    "criterion_id": "BENCH14:7",
+    "text": "Cough and cold medicines are not covered for members younger than 4 years."
+   },
+   {
+    "criterion_id": "BENCH14:8",
+    "text": "Long-acting RSV antibodies for infants are covered, excluding clesrovimab."
+   },
+   {
+    "criterion_id": "BENCH14:9",
+    "text": "A hemoglobin or hematocrit test is covered at the 1-year well-child visit."
+   },
+   {
+    "criterion_id": "BENCH14:10",
+    "text": "Tympanostomy tubes are covered for persistent middle-ear effusion with hearing loss."
+   },
+   {
+    "criterion_id": "BENCH14:11",
+    "text": "Applied behavior analysis for members diagnosed with autism is covered only when delivered in a clinic; home-based and school-based services are not covered."
+   }
+  ],
+  "pairs": [
+   {
+    "pair_id": "14-01",
+    "guideline_criterion_id": "bench-g14:1",
+    "policy_criterion_id": "BENCH14:2",
+    "label": "narrower_population",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Children aged 3 to 5 years should have instrument-based vision screening.",
+    "policy_text": "Instrument-based vision screening is covered for members aged 5 years."
+   },
+   {
+    "pair_id": "14-02",
+    "guideline_criterion_id": "bench-g14:2",
+    "policy_criterion_id": "BENCH14:11",
+    "label": "other_restriction",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Children diagnosed with autism should be offered applied behavior analysis.",
+    "policy_text": "Applied behavior analysis for members diagnosed with autism is covered only when delivered in a clinic; home-based and school-based services are not covered."
+   },
+   {
+    "pair_id": "14-03",
+    "guideline_criterion_id": "bench-g14:3",
+    "policy_criterion_id": "BENCH14:7",
+    "label": "no_conflict",
+    "negative_type": "both_against",
+    "difficulty": "explicit",
+    "guideline_text": "Over-the-counter cough and cold medicines should not be used in children younger than 4 years.",
+    "policy_text": "Cough and cold medicines are not covered for members younger than 4 years."
+   },
+   {
+    "pair_id": "14-04",
+    "guideline_criterion_id": "bench-g14:4",
+    "policy_criterion_id": "BENCH14:8",
+    "label": "excluded_service",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Infants should be protected from RSV with a long-acting antibody: nirsevimab or clesrovimab.",
+    "policy_text": "Long-acting RSV antibodies for infants are covered, excluding clesrovimab."
+   },
+   {
+    "pair_id": "14-05",
+    "guideline_criterion_id": "bench-g14:5",
+    "policy_criterion_id": "BENCH14:4",
+    "label": "prior_authorization",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Infants who fail newborn hearing screening should have a diagnostic audiology evaluation before 3 months of age.",
+    "policy_text": "Diagnostic audiology evaluation after a failed newborn hearing screen is covered when the plan grants advance approval."
+   },
+   {
+    "pair_id": "14-06",
+    "guideline_criterion_id": "bench-g14:6",
+    "policy_criterion_id": "BENCH14:6",
+    "label": "no_conflict",
+    "negative_type": "broader",
+    "difficulty": "subtle",
+    "guideline_text": "Children should be screened for high cholesterol once between ages 9 and 11 years.",
+    "policy_text": "Lipid screening is covered yearly for members aged 2 to 18 years."
+   },
+   {
+    "pair_id": "14-07",
+    "guideline_criterion_id": "bench-g14:7",
+    "policy_criterion_id": "BENCH14:5",
+    "label": "opposite_stance",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Children should have fluoride varnish applied by primary care clinicians from tooth eruption through age 5 years.",
+    "policy_text": "Fluoride varnish applied in a medical office is a non-covered service at any age."
+   },
+   {
+    "pair_id": "14-08",
+    "guideline_criterion_id": "bench-g14:8",
+    "policy_criterion_id": "BENCH14:3",
+    "label": "frequency_limit",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Children should have a developmental screen at 9, 18, and 30 months.",
+    "policy_text": "Formal developmental screening is covered one time before the third birthday."
+   },
+   {
+    "pair_id": "14-09",
+    "guideline_criterion_id": "bench-g14:9",
+    "policy_criterion_id": "BENCH14:9",
+    "label": "no_conflict",
+    "negative_type": "aligned",
+    "difficulty": "subtle",
+    "guideline_text": "Infants should be screened for anemia at about 12 months of age.",
+    "policy_text": "A hemoglobin or hematocrit test is covered at the 1-year well-child visit."
+   },
+   {
+    "pair_id": "14-10",
+    "guideline_criterion_id": "bench-g14:10",
+    "policy_criterion_id": null,
+    "label": "coverage_gap",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Infants born before 30 weeks should have retinal examinations for retinopathy of prematurity.",
+    "policy_text": null
+   }
+  ]
+ },
+ {
+  "document": 15,
+  "topic": "Asthma and COPD",
+  "guideline_id": "bench-g15",
+  "policy_number": "BENCH15",
+  "guideline_criteria": [
+   {
+    "criterion_id": "bench-g15:1",
+    "text": "Patients with asthma should have spirometry at least every 1 to 2 years."
+   },
+   {
+    "criterion_id": "bench-g15:2",
+    "text": "Patients using inhalers should be taught correct inhaler technique."
+   },
+   {
+    "criterion_id": "bench-g15:3",
+    "text": "Adults with COPD should be tested once for alpha-1 antitrypsin deficiency."
+   },
+   {
+    "criterion_id": "bench-g15:4",
+    "text": "Patients with COPD who have been hospitalized for an exacerbation should receive pulmonary rehabilitation within 4 weeks of discharge."
+   },
+   {
+    "criterion_id": "bench-g15:5",
+    "text": "Patients with moderate asthma should use a combined budesonide-formoterol inhaler as both maintenance and reliever therapy."
+   },
+   {
+    "criterion_id": "bench-g15:6",
+    "text": "Patients with asthma triggered by indoor allergens should be offered allergy testing."
+   },
+   {
+    "criterion_id": "bench-g15:7",
+    "text": "Patients with severe eosinophilic asthma should be offered a biologic: mepolizumab, benralizumab, or dupilumab."
+   },
+   {
+    "criterion_id": "bench-g15:8",
+    "text": "Patients with COPD and severe resting hypoxemia should receive long-term home oxygen."
+   },
+   {
+    "criterion_id": "bench-g15:9",
+    "text": "Asymptomatic adults should not be screened for COPD with spirometry."
+   },
+   {
+    "criterion_id": "bench-g15:10",
+    "text": "Fractional exhaled nitric oxide testing is recommended as an aid when the diagnosis of asthma is uncertain."
+   }
+  ],
+  "policy_criteria": [
+   {
+    "criterion_id": "BENCH15:1",
+    "text": "Biologic therapy is covered for members with severe eosinophilic asthma. Dupilumab is not covered for this indication."
+   },
+   {
+    "criterion_id": "BENCH15:2",
+    "text": "Polysomnography is covered for suspected narcolepsy."
+   },
+   {
+    "criterion_id": "BENCH15:3",
+    "text": "Pulmonary rehabilitation within 4 weeks of discharge for a COPD exacerbation is covered for members whose FEV1 is below 30 percent of predicted."
+   },
+   {
+    "criterion_id": "BENCH15:4",
+    "text": "Allergy testing is covered for members with asthma related to indoor allergens. Testing for food allergy requires prior authorization."
+   },
+   {
+    "criterion_id": "BENCH15:5",
+    "text": "Spirometry to screen for COPD in members without respiratory symptoms is not covered."
+   },
+   {
+    "criterion_id": "BENCH15:6",
+    "text": "Long-term home oxygen for COPD with severe resting hypoxemia is covered if prior authorization has been granted."
+   },
+   {
+    "criterion_id": "BENCH15:7",
+    "text": "Education on the use of inhalation devices is covered for members prescribed inhaled drugs."
+   },
+   {
+    "criterion_id": "BENCH15:8",
+    "text": "Lung volume reduction surgery is covered for upper-lobe emphysema with low exercise capacity."
+   },
+   {
+    "criterion_id": "BENCH15:9",
+    "text": "Fractional exhaled nitric oxide measurement is investigational for the diagnosis of asthma."
+   },
+   {
+    "criterion_id": "BENCH15:10",
+    "text": "Spirometry for members with asthma is covered once every 5 years."
+   },
+   {
+    "criterion_id": "BENCH15:11",
+    "text": "Budesonide-formoterol as maintenance and reliever therapy for moderate asthma is covered after failure of an albuterol reliever plus a separate inhaled corticosteroid."
+   }
+  ],
+  "pairs": [
+   {
+    "pair_id": "15-01",
+    "guideline_criterion_id": "bench-g15:1",
+    "policy_criterion_id": "BENCH15:10",
+    "label": "frequency_limit",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Patients with asthma should have spirometry at least every 1 to 2 years.",
+    "policy_text": "Spirometry for members with asthma is covered once every 5 years."
+   },
+   {
+    "pair_id": "15-02",
+    "guideline_criterion_id": "bench-g15:2",
+    "policy_criterion_id": "BENCH15:7",
+    "label": "no_conflict",
+    "negative_type": "aligned",
+    "difficulty": "subtle",
+    "guideline_text": "Patients using inhalers should be taught correct inhaler technique.",
+    "policy_text": "Education on the use of inhalation devices is covered for members prescribed inhaled drugs."
+   },
+   {
+    "pair_id": "15-03",
+    "guideline_criterion_id": "bench-g15:3",
+    "policy_criterion_id": null,
+    "label": "coverage_gap",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Adults with COPD should be tested once for alpha-1 antitrypsin deficiency.",
+    "policy_text": null
+   },
+   {
+    "pair_id": "15-04",
+    "guideline_criterion_id": "bench-g15:4",
+    "policy_criterion_id": "BENCH15:3",
+    "label": "narrower_population",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Patients with COPD who have been hospitalized for an exacerbation should receive pulmonary rehabilitation within 4 weeks of discharge.",
+    "policy_text": "Pulmonary rehabilitation within 4 weeks of discharge for a COPD exacerbation is covered for members whose FEV1 is below 30 percent of predicted."
+   },
+   {
+    "pair_id": "15-05",
+    "guideline_criterion_id": "bench-g15:5",
+    "policy_criterion_id": "BENCH15:11",
+    "label": "other_restriction",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Patients with moderate asthma should use a combined budesonide-formoterol inhaler as both maintenance and reliever therapy.",
+    "policy_text": "Budesonide-formoterol as maintenance and reliever therapy for moderate asthma is covered after failure of an albuterol reliever plus a separate inhaled corticosteroid."
+   },
+   {
+    "pair_id": "15-06",
+    "guideline_criterion_id": "bench-g15:6",
+    "policy_criterion_id": "BENCH15:4",
+    "label": "no_conflict",
+    "negative_type": "unlike_population",
+    "difficulty": "subtle",
+    "guideline_text": "Patients with asthma triggered by indoor allergens should be offered allergy testing.",
+    "policy_text": "Allergy testing is covered for members with asthma related to indoor allergens. Testing for food allergy requires prior authorization."
+   },
+   {
+    "pair_id": "15-07",
+    "guideline_criterion_id": "bench-g15:7",
+    "policy_criterion_id": "BENCH15:1",
+    "label": "excluded_service",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Patients with severe eosinophilic asthma should be offered a biologic: mepolizumab, benralizumab, or dupilumab.",
+    "policy_text": "Biologic therapy is covered for members with severe eosinophilic asthma. Dupilumab is not covered for this indication."
+   },
+   {
+    "pair_id": "15-08",
+    "guideline_criterion_id": "bench-g15:8",
+    "policy_criterion_id": "BENCH15:6",
+    "label": "prior_authorization",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Patients with COPD and severe resting hypoxemia should receive long-term home oxygen.",
+    "policy_text": "Long-term home oxygen for COPD with severe resting hypoxemia is covered if prior authorization has been granted."
+   },
+   {
+    "pair_id": "15-09",
+    "guideline_criterion_id": "bench-g15:9",
+    "policy_criterion_id": "BENCH15:5",
+    "label": "no_conflict",
+    "negative_type": "both_against",
+    "difficulty": "subtle",
+    "guideline_text": "Asymptomatic adults should not be screened for COPD with spirometry.",
+    "policy_text": "Spirometry to screen for COPD in members without respiratory symptoms is not covered."
+   },
+   {
+    "pair_id": "15-10",
+    "guideline_criterion_id": "bench-g15:10",
+    "policy_criterion_id": "BENCH15:9",
+    "label": "opposite_stance",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Fractional exhaled nitric oxide testing is recommended as an aid when the diagnosis of asthma is uncertain.",
+    "policy_text": "Fractional exhaled nitric oxide measurement is investigational for the diagnosis of asthma."
+   }
+  ]
+ },
+ {
+  "document": 16,
+  "topic": "Heart failure and atrial fibrillation",
+  "guideline_id": "bench-g16",
+  "policy_number": "BENCH16",
+  "guideline_criteria": [
+   {
+    "criterion_id": "bench-g16:1",
+    "text": "Patients with symptomatic atrial fibrillation despite one antiarrhythmic drug should be offered catheter ablation."
+   },
+   {
+    "criterion_id": "bench-g16:2",
+    "text": "Patients with suspected heart failure should have an echocardiogram."
+   },
+   {
+    "criterion_id": "bench-g16:3",
+    "text": "Patients with heart failure and a recent admission should be offered remote pulmonary artery pressure monitoring."
+   },
+   {
+    "criterion_id": "bench-g16:4",
+    "text": "Patients with heart failure taking spironolactone should have potassium checked every 3 months."
+   },
+   {
+    "criterion_id": "bench-g16:5",
+    "text": "Patients with heart failure with reduced ejection fraction should receive sacubitril-valsartan."
+   },
+   {
+    "criterion_id": "bench-g16:6",
+    "text": "Patients with heart failure and iron deficiency should be offered intravenous iron."
+   },
+   {
+    "criterion_id": "bench-g16:7",
+    "text": "Patients with heart failure and an ejection fraction of 35 percent or less should be offered an implantable defibrillator for primary prevention."
+   },
+   {
+    "criterion_id": "bench-g16:8",
+    "text": "Patients with chronic heart failure should be offered cardiac rehabilitation."
+   },
+   {
+    "criterion_id": "bench-g16:9",
+    "text": "Aspirin alone is not recommended to prevent stroke in atrial fibrillation."
+   },
+   {
+    "criterion_id": "bench-g16:10",
+    "text": "Patients with atrial fibrillation at elevated stroke risk should receive a direct oral anticoagulant: apixaban, dabigatran, edoxaban, or rivaroxaban."
+   }
+  ],
+  "policy_criteria": [
+   {
+    "criterion_id": "BENCH16:1",
+    "text": "Direct oral anticoagulants are covered for members with atrial fibrillation at elevated stroke risk, except edoxaban, which is excluded."
+   },
+   {
+    "criterion_id": "BENCH16:2",
+    "text": "Implantable pulmonary artery pressure sensors have not been proven to improve outcomes and are not covered."
+   },
+   {
+    "criterion_id": "BENCH16:3",
+    "text": "Cardiac event monitors are covered for unexplained palpitations."
+   },
+   {
+    "criterion_id": "BENCH16:4",
+    "text": "Catheter ablation for symptomatic atrial fibrillation after failure of one antiarrhythmic drug is covered with precertification."
+   },
+   {
+    "criterion_id": "BENCH16:5",
+    "text": "Cardiac rehabilitation for chronic heart failure is covered when a physician is physically present in the exercise room for every session."
+   },
+   {
+    "criterion_id": "BENCH16:6",
+    "text": "Echocardiography is covered for any member with a suspected or known heart condition."
+   },
+   {
+    "criterion_id": "BENCH16:7",
+    "text": "Potassium monitoring for members with heart failure taking spironolactone is covered once per calendar year."
+   },
+   {
+    "criterion_id": "BENCH16:8",
+    "text": "Angiotensin receptor-neprilysin inhibitor therapy is covered for members with heart failure with reduced ejection fraction."
+   },
+   {
+    "criterion_id": "BENCH16:9",
+    "text": "Enhanced external counterpulsation is covered for refractory angina."
+   },
+   {
+    "criterion_id": "BENCH16:10",
+    "text": "Aspirin is not a covered alternative to anticoagulation for stroke prevention in atrial fibrillation."
+   },
+   {
+    "criterion_id": "BENCH16:11",
+    "text": "A primary-prevention implantable defibrillator is covered for members with heart failure and an ejection fraction of 25 percent or less."
+   }
+  ],
+  "pairs": [
+   {
+    "pair_id": "16-01",
+    "guideline_criterion_id": "bench-g16:1",
+    "policy_criterion_id": "BENCH16:4",
+    "label": "prior_authorization",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Patients with symptomatic atrial fibrillation despite one antiarrhythmic drug should be offered catheter ablation.",
+    "policy_text": "Catheter ablation for symptomatic atrial fibrillation after failure of one antiarrhythmic drug is covered with precertification."
+   },
+   {
+    "pair_id": "16-02",
+    "guideline_criterion_id": "bench-g16:2",
+    "policy_criterion_id": "BENCH16:6",
+    "label": "no_conflict",
+    "negative_type": "broader",
+    "difficulty": "explicit",
+    "guideline_text": "Patients with suspected heart failure should have an echocardiogram.",
+    "policy_text": "Echocardiography is covered for any member with a suspected or known heart condition."
+   },
+   {
+    "pair_id": "16-03",
+    "guideline_criterion_id": "bench-g16:3",
+    "policy_criterion_id": "BENCH16:2",
+    "label": "opposite_stance",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Patients with heart failure and a recent admission should be offered remote pulmonary artery pressure monitoring.",
+    "policy_text": "Implantable pulmonary artery pressure sensors have not been proven to improve outcomes and are not covered."
+   },
+   {
+    "pair_id": "16-04",
+    "guideline_criterion_id": "bench-g16:4",
+    "policy_criterion_id": "BENCH16:7",
+    "label": "frequency_limit",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Patients with heart failure taking spironolactone should have potassium checked every 3 months.",
+    "policy_text": "Potassium monitoring for members with heart failure taking spironolactone is covered once per calendar year."
+   },
+   {
+    "pair_id": "16-05",
+    "guideline_criterion_id": "bench-g16:5",
+    "policy_criterion_id": "BENCH16:8",
+    "label": "no_conflict",
+    "negative_type": "aligned",
+    "difficulty": "subtle",
+    "guideline_text": "Patients with heart failure with reduced ejection fraction should receive sacubitril-valsartan.",
+    "policy_text": "Angiotensin receptor-neprilysin inhibitor therapy is covered for members with heart failure with reduced ejection fraction."
+   },
+   {
+    "pair_id": "16-06",
+    "guideline_criterion_id": "bench-g16:6",
+    "policy_criterion_id": null,
+    "label": "coverage_gap",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Patients with heart failure and iron deficiency should be offered intravenous iron.",
+    "policy_text": null
+   },
+   {
+    "pair_id": "16-07",
+    "guideline_criterion_id": "bench-g16:7",
+    "policy_criterion_id": "BENCH16:11",
+    "label": "narrower_population",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Patients with heart failure and an ejection fraction of 35 percent or less should be offered an implantable defibrillator for primary prevention.",
+    "policy_text": "A primary-prevention implantable defibrillator is covered for members with heart failure and an ejection fraction of 25 percent or less."
+   },
+   {
+    "pair_id": "16-08",
+    "guideline_criterion_id": "bench-g16:8",
+    "policy_criterion_id": "BENCH16:5",
+    "label": "other_restriction",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Patients with chronic heart failure should be offered cardiac rehabilitation.",
+    "policy_text": "Cardiac rehabilitation for chronic heart failure is covered when a physician is physically present in the exercise room for every session."
+   },
+   {
+    "pair_id": "16-09",
+    "guideline_criterion_id": "bench-g16:9",
+    "policy_criterion_id": "BENCH16:10",
+    "label": "no_conflict",
+    "negative_type": "both_against",
+    "difficulty": "subtle",
+    "guideline_text": "Aspirin alone is not recommended to prevent stroke in atrial fibrillation.",
+    "policy_text": "Aspirin is not a covered alternative to anticoagulation for stroke prevention in atrial fibrillation."
+   },
+   {
+    "pair_id": "16-10",
+    "guideline_criterion_id": "bench-g16:10",
+    "policy_criterion_id": "BENCH16:1",
+    "label": "excluded_service",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Patients with atrial fibrillation at elevated stroke risk should receive a direct oral anticoagulant: apixaban, dabigatran, edoxaban, or rivaroxaban.",
+    "policy_text": "Direct oral anticoagulants are covered for members with atrial fibrillation at elevated stroke risk, except edoxaban, which is excluded."
+   }
+  ]
+ },
+ {
+  "document": 17,
+  "topic": "Chronic kidney disease",
+  "guideline_id": "bench-g17",
+  "policy_number": "BENCH17",
+  "guideline_criteria": [
+   {
+    "criterion_id": "bench-g17:1",
+    "text": "Patients with chronic kidney disease should be offered medical nutrition therapy."
+   },
+   {
+    "criterion_id": "bench-g17:2",
+    "text": "Routine screening for chronic kidney disease is not recommended in adults without risk factors."
+   },
+   {
+    "criterion_id": "bench-g17:3",
+    "text": "Patients starting dialysis should be offered a choice of in-center hemodialysis, home hemodialysis, or peritoneal dialysis."
+   },
+   {
+    "criterion_id": "bench-g17:4",
+    "text": "Patients with chronic kidney disease anemia and hemoglobin below 10 g/dL should be considered for an erythropoiesis-stimulating agent."
+   },
+   {
+    "criterion_id": "bench-g17:5",
+    "text": "Patients with an expected need for hemodialysis within 12 months should have vein mapping before fistula surgery."
+   },
+   {
+    "criterion_id": "bench-g17:6",
+    "text": "Adults with chronic kidney disease should have cystatin C measured to confirm estimated filtration rate."
+   },
+   {
+    "criterion_id": "bench-g17:7",
+    "text": "Patients with stage 4 chronic kidney disease should have kidney function measured every 3 months."
+   },
+   {
+    "criterion_id": "bench-g17:8",
+    "text": "Patients with diabetes should be tested yearly for albumin in the urine."
+   },
+   {
+    "criterion_id": "bench-g17:9",
+    "text": "Patients with advanced chronic kidney disease should be referred for transplant evaluation before starting dialysis."
+   },
+   {
+    "criterion_id": "bench-g17:10",
+    "text": "Patients with chronic kidney disease and albuminuria of 200 mg/g or more should receive an SGLT2 inhibitor."
+   }
+  ],
+  "policy_criteria": [
+   {
+    "criterion_id": "BENCH17:1",
+    "text": "An annual urine albumin-to-creatinine ratio is covered for members with diabetes."
+   },
+   {
+    "criterion_id": "BENCH17:2",
+    "text": "Erythropoiesis-stimulating agents are covered for chronic kidney disease anemia with hemoglobin below 10 g/dL. The plan must review and approve each new start before the first dose."
+   },
+   {
+    "criterion_id": "BENCH17:3",
+    "text": "Medical nutrition therapy for chronic kidney disease is covered only when provided in a dialysis facility."
+   },
+   {
+    "criterion_id": "BENCH17:4",
+    "text": "Extracorporeal shock wave lithotripsy is covered for kidney stones of 5 mm or larger."
+   },
+   {
+    "criterion_id": "BENCH17:5",
+    "text": "Urodynamic testing is covered before incontinence surgery."
+   },
+   {
+    "criterion_id": "BENCH17:6",
+    "text": "Kidney disease screening in members without risk factors is not covered."
+   },
+   {
+    "criterion_id": "BENCH17:7",
+    "text": "Maintenance dialysis is covered for members with kidney failure. Home hemodialysis is not a covered modality."
+   },
+   {
+    "criterion_id": "BENCH17:8",
+    "text": "Cystatin C testing is considered experimental and investigational in chronic kidney disease."
+   },
+   {
+    "criterion_id": "BENCH17:9",
+    "text": "Preoperative vein mapping for dialysis access is covered at any stage of chronic kidney disease."
+   },
+   {
+    "criterion_id": "BENCH17:10",
+    "text": "Kidney function testing for members with stage 4 chronic kidney disease is covered two times per year."
+   },
+   {
+    "criterion_id": "BENCH17:11",
+    "text": "SGLT2 inhibitors are covered for members with chronic kidney disease and albuminuria above 1,000 mg/g."
+   }
+  ],
+  "pairs": [
+   {
+    "pair_id": "17-01",
+    "guideline_criterion_id": "bench-g17:1",
+    "policy_criterion_id": "BENCH17:3",
+    "label": "other_restriction",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Patients with chronic kidney disease should be offered medical nutrition therapy.",
+    "policy_text": "Medical nutrition therapy for chronic kidney disease is covered only when provided in a dialysis facility."
+   },
+   {
+    "pair_id": "17-02",
+    "guideline_criterion_id": "bench-g17:2",
+    "policy_criterion_id": "BENCH17:6",
+    "label": "no_conflict",
+    "negative_type": "both_against",
+    "difficulty": "subtle",
+    "guideline_text": "Routine screening for chronic kidney disease is not recommended in adults without risk factors.",
+    "policy_text": "Kidney disease screening in members without risk factors is not covered."
+   },
+   {
+    "pair_id": "17-03",
+    "guideline_criterion_id": "bench-g17:3",
+    "policy_criterion_id": "BENCH17:7",
+    "label": "excluded_service",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Patients starting dialysis should be offered a choice of in-center hemodialysis, home hemodialysis, or peritoneal dialysis.",
+    "policy_text": "Maintenance dialysis is covered for members with kidney failure. Home hemodialysis is not a covered modality."
+   },
+   {
+    "pair_id": "17-04",
+    "guideline_criterion_id": "bench-g17:4",
+    "policy_criterion_id": "BENCH17:2",
+    "label": "prior_authorization",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Patients with chronic kidney disease anemia and hemoglobin below 10 g/dL should be considered for an erythropoiesis-stimulating agent.",
+    "policy_text": "Erythropoiesis-stimulating agents are covered for chronic kidney disease anemia with hemoglobin below 10 g/dL. The plan must review and approve each new start before the first dose."
+   },
+   {
+    "pair_id": "17-05",
+    "guideline_criterion_id": "bench-g17:5",
+    "policy_criterion_id": "BENCH17:9",
+    "label": "no_conflict",
+    "negative_type": "broader",
+    "difficulty": "subtle",
+    "guideline_text": "Patients with an expected need for hemodialysis within 12 months should have vein mapping before fistula surgery.",
+    "policy_text": "Preoperative vein mapping for dialysis access is covered at any stage of chronic kidney disease."
+   },
+   {
+    "pair_id": "17-06",
+    "guideline_criterion_id": "bench-g17:6",
+    "policy_criterion_id": "BENCH17:8",
+    "label": "opposite_stance",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Adults with chronic kidney disease should have cystatin C measured to confirm estimated filtration rate.",
+    "policy_text": "Cystatin C testing is considered experimental and investigational in chronic kidney disease."
+   },
+   {
+    "pair_id": "17-07",
+    "guideline_criterion_id": "bench-g17:7",
+    "policy_criterion_id": "BENCH17:10",
+    "label": "frequency_limit",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Patients with stage 4 chronic kidney disease should have kidney function measured every 3 months.",
+    "policy_text": "Kidney function testing for members with stage 4 chronic kidney disease is covered two times per year."
+   },
+   {
+    "pair_id": "17-08",
+    "guideline_criterion_id": "bench-g17:8",
+    "policy_criterion_id": "BENCH17:1",
+    "label": "no_conflict",
+    "negative_type": "aligned",
+    "difficulty": "subtle",
+    "guideline_text": "Patients with diabetes should be tested yearly for albumin in the urine.",
+    "policy_text": "An annual urine albumin-to-creatinine ratio is covered for members with diabetes."
+   },
+   {
+    "pair_id": "17-09",
+    "guideline_criterion_id": "bench-g17:9",
+    "policy_criterion_id": null,
+    "label": "coverage_gap",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Patients with advanced chronic kidney disease should be referred for transplant evaluation before starting dialysis.",
+    "policy_text": null
+   },
+   {
+    "pair_id": "17-10",
+    "guideline_criterion_id": "bench-g17:10",
+    "policy_criterion_id": "BENCH17:11",
+    "label": "narrower_population",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Patients with chronic kidney disease and albuminuria of 200 mg/g or more should receive an SGLT2 inhibitor.",
+    "policy_text": "SGLT2 inhibitors are covered for members with chronic kidney disease and albuminuria above 1,000 mg/g."
+   }
+  ]
+ },
+ {
+  "document": 18,
+  "topic": "Viral hepatitis, HIV and sexually transmitted infections",
+  "guideline_id": "bench-g18",
+  "policy_number": "BENCH18",
+  "guideline_criteria": [
+   {
+    "criterion_id": "bench-g18:1",
+    "text": "Sexually active women aged 24 years or younger should be screened for gonorrhea."
+   },
+   {
+    "criterion_id": "bench-g18:2",
+    "text": "Partners of people treated for chlamydia should be offered expedited partner therapy."
+   },
+   {
+    "criterion_id": "bench-g18:3",
+    "text": "All adults aged 18 to 79 years should be screened once for hepatitis C."
+   },
+   {
+    "criterion_id": "bench-g18:4",
+    "text": "Patients with chronic hepatitis B and cirrhosis should have liver ultrasound every 6 months."
+   },
+   {
+    "criterion_id": "bench-g18:5",
+    "text": "Routine screening for genital herpes with blood tests is not recommended in people without symptoms."
+   },
+   {
+    "criterion_id": "bench-g18:6",
+    "text": "Adults with chronic hepatitis C should be treated with sofosbuvir-velpatasvir or glecaprevir-pibrentasvir."
+   },
+   {
+    "criterion_id": "bench-g18:7",
+    "text": "Adults newly diagnosed with HIV should start antiretroviral therapy as soon as possible, ideally the same day."
+   },
+   {
+    "criterion_id": "bench-g18:8",
+    "text": "Adults aged 18 years or older should be screened at least once for hepatitis B with a three-test panel."
+   },
+   {
+    "criterion_id": "bench-g18:9",
+    "text": "Adults at high risk of HIV should be offered HIV pre-exposure prophylaxis."
+   },
+   {
+    "criterion_id": "bench-g18:10",
+    "text": "Sexually active men who have sex with men at high risk should be screened for syphilis every 3 months."
+   }
+  ],
+  "policy_criteria": [
+   {
+    "criterion_id": "BENCH18:1",
+    "text": "Cryotherapy is covered for treatment of external genital warts."
+   },
+   {
+    "criterion_id": "BENCH18:2",
+    "text": "Syphilis screening for men who have sex with men at high risk is covered annually."
+   },
+   {
+    "criterion_id": "BENCH18:3",
+    "text": "Screening for gonorrhea is covered for sexually active women through age 24."
+   },
+   {
+    "criterion_id": "BENCH18:4",
+    "text": "Direct-acting antivirals are covered for adults with chronic hepatitis C. Glecaprevir-pibrentasvir is excluded."
+   },
+   {
+    "criterion_id": "BENCH18:5",
+    "text": "Herpes simplex serology is not covered for screening members without symptoms."
+   },
+   {
+    "criterion_id": "BENCH18:6",
+    "text": "Triple-panel hepatitis B screening is covered for members of any age, with no lifetime limit."
+   },
+   {
+    "criterion_id": "BENCH18:7",
+    "text": "Liver biopsy is covered for evaluation of unexplained abnormal liver tests."
+   },
+   {
+    "criterion_id": "BENCH18:8",
+    "text": "Antiretroviral therapy for members newly diagnosed with HIV is covered following completion of the plan's utilization review."
+   },
+   {
+    "criterion_id": "BENCH18:9",
+    "text": "Antiretroviral drugs taken by members who do not have HIV are not medically necessary."
+   },
+   {
+    "criterion_id": "BENCH18:10",
+    "text": "One-time hepatitis C screening is covered for members born between 1945 and 1965."
+   },
+   {
+    "criterion_id": "BENCH18:11",
+    "text": "Liver ultrasound every 6 months for members with chronic hepatitis B and cirrhosis is covered when ordered by a transplant hepatologist."
+   }
+  ],
+  "pairs": [
+   {
+    "pair_id": "18-01",
+    "guideline_criterion_id": "bench-g18:1",
+    "policy_criterion_id": "BENCH18:3",
+    "label": "no_conflict",
+    "negative_type": "aligned",
+    "difficulty": "subtle",
+    "guideline_text": "Sexually active women aged 24 years or younger should be screened for gonorrhea.",
+    "policy_text": "Screening for gonorrhea is covered for sexually active women through age 24."
+   },
+   {
+    "pair_id": "18-02",
+    "guideline_criterion_id": "bench-g18:2",
+    "policy_criterion_id": null,
+    "label": "coverage_gap",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Partners of people treated for chlamydia should be offered expedited partner therapy.",
+    "policy_text": null
+   },
+   {
+    "pair_id": "18-03",
+    "guideline_criterion_id": "bench-g18:3",
+    "policy_criterion_id": "BENCH18:10",
+    "label": "narrower_population",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "All adults aged 18 to 79 years should be screened once for hepatitis C.",
+    "policy_text": "One-time hepatitis C screening is covered for members born between 1945 and 1965."
+   },
+   {
+    "pair_id": "18-04",
+    "guideline_criterion_id": "bench-g18:4",
+    "policy_criterion_id": "BENCH18:11",
+    "label": "other_restriction",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Patients with chronic hepatitis B and cirrhosis should have liver ultrasound every 6 months.",
+    "policy_text": "Liver ultrasound every 6 months for members with chronic hepatitis B and cirrhosis is covered when ordered by a transplant hepatologist."
+   },
+   {
+    "pair_id": "18-05",
+    "guideline_criterion_id": "bench-g18:5",
+    "policy_criterion_id": "BENCH18:5",
+    "label": "no_conflict",
+    "negative_type": "both_against",
+    "difficulty": "explicit",
+    "guideline_text": "Routine screening for genital herpes with blood tests is not recommended in people without symptoms.",
+    "policy_text": "Herpes simplex serology is not covered for screening members without symptoms."
+   },
+   {
+    "pair_id": "18-06",
+    "guideline_criterion_id": "bench-g18:6",
+    "policy_criterion_id": "BENCH18:4",
+    "label": "excluded_service",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Adults with chronic hepatitis C should be treated with sofosbuvir-velpatasvir or glecaprevir-pibrentasvir.",
+    "policy_text": "Direct-acting antivirals are covered for adults with chronic hepatitis C. Glecaprevir-pibrentasvir is excluded."
+   },
+   {
+    "pair_id": "18-07",
+    "guideline_criterion_id": "bench-g18:7",
+    "policy_criterion_id": "BENCH18:8",
+    "label": "prior_authorization",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Adults newly diagnosed with HIV should start antiretroviral therapy as soon as possible, ideally the same day.",
+    "policy_text": "Antiretroviral therapy for members newly diagnosed with HIV is covered following completion of the plan's utilization review."
+   },
+   {
+    "pair_id": "18-08",
+    "guideline_criterion_id": "bench-g18:8",
+    "policy_criterion_id": "BENCH18:6",
+    "label": "no_conflict",
+    "negative_type": "broader",
+    "difficulty": "subtle",
+    "guideline_text": "Adults aged 18 years or older should be screened at least once for hepatitis B with a three-test panel.",
+    "policy_text": "Triple-panel hepatitis B screening is covered for members of any age, with no lifetime limit."
+   },
+   {
+    "pair_id": "18-09",
+    "guideline_criterion_id": "bench-g18:9",
+    "policy_criterion_id": "BENCH18:9",
+    "label": "opposite_stance",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Adults at high risk of HIV should be offered HIV pre-exposure prophylaxis.",
+    "policy_text": "Antiretroviral drugs taken by members who do not have HIV are not medically necessary."
+   },
+   {
+    "pair_id": "18-10",
+    "guideline_criterion_id": "bench-g18:10",
+    "policy_criterion_id": "BENCH18:2",
+    "label": "frequency_limit",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Sexually active men who have sex with men at high risk should be screened for syphilis every 3 months.",
+    "policy_text": "Syphilis screening for men who have sex with men at high risk is covered annually."
+   }
+  ]
+ },
+ {
+  "document": 19,
+  "topic": "Sleep disorders",
+  "guideline_id": "bench-g19",
+  "policy_number": "BENCH19",
+  "guideline_criteria": [
+   {
+    "criterion_id": "bench-g19:1",
+    "text": "Adults with mild sleep apnea who prefer an alternative to CPAP should be offered an oral appliance."
+   },
+   {
+    "criterion_id": "bench-g19:2",
+    "text": "Adults with moderate obstructive sleep apnea who cannot tolerate CPAP should be offered upper airway stimulation."
+   },
+   {
+    "criterion_id": "bench-g19:3",
+    "text": "CPAP masks should be replaced every 3 months."
+   },
+   {
+    "criterion_id": "bench-g19:4",
+    "text": "Adults at increased risk of moderate to severe obstructive sleep apnea may have a home sleep apnea test."
+   },
+   {
+    "criterion_id": "bench-g19:5",
+    "text": "Patients with REM sleep behavior disorder should be followed for early signs of neurodegenerative disease."
+   },
+   {
+    "criterion_id": "bench-g19:6",
+    "text": "Adults with an apnea-hypopnea index of 5 or more and daytime sleepiness should be treated with CPAP."
+   },
+   {
+    "criterion_id": "bench-g19:7",
+    "text": "Adults with chronic insomnia should be offered cognitive behavioral therapy for insomnia in person or online."
+   },
+   {
+    "criterion_id": "bench-g19:8",
+    "text": "Melatonin is not recommended for treating chronic insomnia in adults."
+   },
+   {
+    "criterion_id": "bench-g19:9",
+    "text": "Adults with narcolepsy should be offered modafinil, solriamfetol, or pitolisant."
+   },
+   {
+    "criterion_id": "bench-g19:10",
+    "text": "Adults with suspected central sleep apnea should have an attended sleep study in a laboratory."
+   }
+  ],
+  "policy_criteria": [
+   {
+    "criterion_id": "BENCH19:1",
+    "text": "Septoplasty is covered for nasal obstruction caused by a deviated septum."
+   },
+   {
+    "criterion_id": "BENCH19:2",
+    "text": "Cognitive behavioral therapy for insomnia is covered when provided face to face by a board-certified sleep physician."
+   },
+   {
+    "criterion_id": "BENCH19:3",
+    "text": "Melatonin is not covered for chronic insomnia."
+   },
+   {
+    "criterion_id": "BENCH19:4",
+    "text": "Replacement CPAP masks are covered once per 12 months."
+   },
+   {
+    "criterion_id": "BENCH19:5",
+    "text": "Unattended home testing is covered for members likely to have moderate to severe obstructive sleep apnea."
+   },
+   {
+    "criterion_id": "BENCH19:6",
+    "text": "Wake-promoting drugs are covered for adults with narcolepsy, but solriamfetol is excluded from the formulary."
+   },
+   {
+    "criterion_id": "BENCH19:7",
+    "text": "CPAP for members with daytime sleepiness is covered when the apnea-hypopnea index is 15 or more."
+   },
+   {
+    "criterion_id": "BENCH19:8",
+    "text": "Implanted hypoglossal nerve stimulators are unproven and not medically necessary for sleep apnea."
+   },
+   {
+    "criterion_id": "BENCH19:9",
+    "text": "Attended laboratory sleep studies for suspected central sleep apnea need prior authorization from the plan."
+   },
+   {
+    "criterion_id": "BENCH19:10",
+    "text": "Custom oral appliances are covered for adults with mild sleep apnea. For members younger than 18 years, prior authorization is needed."
+   },
+   {
+    "criterion_id": "BENCH19:11",
+    "text": "Actigraphy is covered for suspected circadian rhythm disorders."
+   }
+  ],
+  "pairs": [
+   {
+    "pair_id": "19-01",
+    "guideline_criterion_id": "bench-g19:1",
+    "policy_criterion_id": "BENCH19:10",
+    "label": "no_conflict",
+    "negative_type": "unlike_population",
+    "difficulty": "subtle",
+    "guideline_text": "Adults with mild sleep apnea who prefer an alternative to CPAP should be offered an oral appliance.",
+    "policy_text": "Custom oral appliances are covered for adults with mild sleep apnea. For members younger than 18 years, prior authorization is needed."
+   },
+   {
+    "pair_id": "19-02",
+    "guideline_criterion_id": "bench-g19:2",
+    "policy_criterion_id": "BENCH19:8",
+    "label": "opposite_stance",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Adults with moderate obstructive sleep apnea who cannot tolerate CPAP should be offered upper airway stimulation.",
+    "policy_text": "Implanted hypoglossal nerve stimulators are unproven and not medically necessary for sleep apnea."
+   },
+   {
+    "pair_id": "19-03",
+    "guideline_criterion_id": "bench-g19:3",
+    "policy_criterion_id": "BENCH19:4",
+    "label": "frequency_limit",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "CPAP masks should be replaced every 3 months.",
+    "policy_text": "Replacement CPAP masks are covered once per 12 months."
+   },
+   {
+    "pair_id": "19-04",
+    "guideline_criterion_id": "bench-g19:4",
+    "policy_criterion_id": "BENCH19:5",
+    "label": "no_conflict",
+    "negative_type": "aligned",
+    "difficulty": "subtle",
+    "guideline_text": "Adults at increased risk of moderate to severe obstructive sleep apnea may have a home sleep apnea test.",
+    "policy_text": "Unattended home testing is covered for members likely to have moderate to severe obstructive sleep apnea."
+   },
+   {
+    "pair_id": "19-05",
+    "guideline_criterion_id": "bench-g19:5",
+    "policy_criterion_id": null,
+    "label": "coverage_gap",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Patients with REM sleep behavior disorder should be followed for early signs of neurodegenerative disease.",
+    "policy_text": null
+   },
+   {
+    "pair_id": "19-06",
+    "guideline_criterion_id": "bench-g19:6",
+    "policy_criterion_id": "BENCH19:7",
+    "label": "narrower_population",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Adults with an apnea-hypopnea index of 5 or more and daytime sleepiness should be treated with CPAP.",
+    "policy_text": "CPAP for members with daytime sleepiness is covered when the apnea-hypopnea index is 15 or more."
+   },
+   {
+    "pair_id": "19-07",
+    "guideline_criterion_id": "bench-g19:7",
+    "policy_criterion_id": "BENCH19:2",
+    "label": "other_restriction",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Adults with chronic insomnia should be offered cognitive behavioral therapy for insomnia in person or online.",
+    "policy_text": "Cognitive behavioral therapy for insomnia is covered when provided face to face by a board-certified sleep physician."
+   },
+   {
+    "pair_id": "19-08",
+    "guideline_criterion_id": "bench-g19:8",
+    "policy_criterion_id": "BENCH19:3",
+    "label": "no_conflict",
+    "negative_type": "both_against",
+    "difficulty": "explicit",
+    "guideline_text": "Melatonin is not recommended for treating chronic insomnia in adults.",
+    "policy_text": "Melatonin is not covered for chronic insomnia."
+   },
+   {
+    "pair_id": "19-09",
+    "guideline_criterion_id": "bench-g19:9",
+    "policy_criterion_id": "BENCH19:6",
+    "label": "excluded_service",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Adults with narcolepsy should be offered modafinil, solriamfetol, or pitolisant.",
+    "policy_text": "Wake-promoting drugs are covered for adults with narcolepsy, but solriamfetol is excluded from the formulary."
+   },
+   {
+    "pair_id": "19-10",
+    "guideline_criterion_id": "bench-g19:10",
+    "policy_criterion_id": "BENCH19:9",
+    "label": "prior_authorization",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Adults with suspected central sleep apnea should have an attended sleep study in a laboratory.",
+    "policy_text": "Attended laboratory sleep studies for suspected central sleep apnea need prior authorization from the plan."
+   }
+  ]
+ },
+ {
+  "document": 20,
+  "topic": "Arthritis, psoriasis and low back pain",
+  "guideline_id": "bench-g20",
+  "policy_number": "BENCH20",
+  "guideline_criteria": [
+   {
+    "criterion_id": "bench-g20:1",
+    "text": "Patients with gout who have two or more flares per year should be offered allopurinol."
+   },
+   {
+    "criterion_id": "bench-g20:2",
+    "text": "Patients with knee osteoarthritis should be offered land-based exercise, aquatic exercise, or tai chi."
+   },
+   {
+    "criterion_id": "bench-g20:3",
+    "text": "Patients with rheumatoid arthritis who do not respond to methotrexate should be offered a biologic drug."
+   },
+   {
+    "criterion_id": "bench-g20:4",
+    "text": "Lumbar MRI should not be ordered in the first 6 weeks of low back pain without red flags."
+   },
+   {
+    "criterion_id": "bench-g20:5",
+    "text": "Adults with chronic low back pain should be offered acupuncture."
+   },
+   {
+    "criterion_id": "bench-g20:6",
+    "text": "Patients with active rheumatoid arthritis should have disease activity assessed every 1 to 3 months."
+   },
+   {
+    "criterion_id": "bench-g20:7",
+    "text": "Patients with chronic low back pain should be offered yoga or other structured physical activity."
+   },
+   {
+    "criterion_id": "bench-g20:8",
+    "text": "Patients starting a TNF inhibitor should be tested for latent tuberculosis."
+   },
+   {
+    "criterion_id": "bench-g20:9",
+    "text": "Patients with plaque psoriasis covering more than 3 percent of body surface should be offered narrowband ultraviolet B phototherapy."
+   },
+   {
+    "criterion_id": "bench-g20:10",
+    "text": "Patients with psoriatic arthritis may be started on a TNF inhibitor as first-line treatment."
+   }
+  ],
+  "policy_criteria": [
+   {
+    "criterion_id": "BENCH20:1",
+    "text": "Rheumatology visits to assess disease activity in active rheumatoid arthritis are covered twice a year."
+   },
+   {
+    "criterion_id": "BENCH20:2",
+    "text": "Lumbar MRI is not covered during the first 6 weeks of low back pain unless red flags are present."
+   },
+   {
+    "criterion_id": "BENCH20:3",
+    "text": "Allopurinol is covered for all members with gout."
+   },
+   {
+    "criterion_id": "BENCH20:4",
+    "text": "Narrowband ultraviolet B phototherapy is covered for plaque psoriasis covering at least 10 percent of body surface."
+   },
+   {
+    "criterion_id": "BENCH20:5",
+    "text": "TNF inhibitors are covered for psoriatic arthritis following at least 3 months of treatment with methotrexate or leflunomide."
+   },
+   {
+    "criterion_id": "BENCH20:6",
+    "text": "Arthroscopic repair is covered for full-thickness rotator cuff tears."
+   },
+   {
+    "criterion_id": "BENCH20:7",
+    "text": "Structured physical activity programs, including yoga, are covered for chronic low back pain."
+   },
+   {
+    "criterion_id": "BENCH20:8",
+    "text": "Supervised exercise therapy is covered for members with knee osteoarthritis. Aquatic programs are excluded from coverage."
+   },
+   {
+    "criterion_id": "BENCH20:9",
+    "text": "Acupuncture is considered unproven and is not covered for low back pain."
+   },
+   {
+    "criterion_id": "BENCH20:10",
+    "text": "Biologic drugs for rheumatoid arthritis after an inadequate response to methotrexate are covered with prior authorization."
+   },
+   {
+    "criterion_id": "BENCH20:11",
+    "text": "Botulinum toxin is covered for cervical dystonia."
+   }
+  ],
+  "pairs": [
+   {
+    "pair_id": "20-01",
+    "guideline_criterion_id": "bench-g20:1",
+    "policy_criterion_id": "BENCH20:3",
+    "label": "no_conflict",
+    "negative_type": "broader",
+    "difficulty": "subtle",
+    "guideline_text": "Patients with gout who have two or more flares per year should be offered allopurinol.",
+    "policy_text": "Allopurinol is covered for all members with gout."
+   },
+   {
+    "pair_id": "20-02",
+    "guideline_criterion_id": "bench-g20:2",
+    "policy_criterion_id": "BENCH20:8",
+    "label": "excluded_service",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Patients with knee osteoarthritis should be offered land-based exercise, aquatic exercise, or tai chi.",
+    "policy_text": "Supervised exercise therapy is covered for members with knee osteoarthritis. Aquatic programs are excluded from coverage."
+   },
+   {
+    "pair_id": "20-03",
+    "guideline_criterion_id": "bench-g20:3",
+    "policy_criterion_id": "BENCH20:10",
+    "label": "prior_authorization",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Patients with rheumatoid arthritis who do not respond to methotrexate should be offered a biologic drug.",
+    "policy_text": "Biologic drugs for rheumatoid arthritis after an inadequate response to methotrexate are covered with prior authorization."
+   },
+   {
+    "pair_id": "20-04",
+    "guideline_criterion_id": "bench-g20:4",
+    "policy_criterion_id": "BENCH20:2",
+    "label": "no_conflict",
+    "negative_type": "both_against",
+    "difficulty": "subtle",
+    "guideline_text": "Lumbar MRI should not be ordered in the first 6 weeks of low back pain without red flags.",
+    "policy_text": "Lumbar MRI is not covered during the first 6 weeks of low back pain unless red flags are present."
+   },
+   {
+    "pair_id": "20-05",
+    "guideline_criterion_id": "bench-g20:5",
+    "policy_criterion_id": "BENCH20:9",
+    "label": "opposite_stance",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Adults with chronic low back pain should be offered acupuncture.",
+    "policy_text": "Acupuncture is considered unproven and is not covered for low back pain."
+   },
+   {
+    "pair_id": "20-06",
+    "guideline_criterion_id": "bench-g20:6",
+    "policy_criterion_id": "BENCH20:1",
+    "label": "frequency_limit",
+    "negative_type": null,
+    "difficulty": "explicit",
+    "guideline_text": "Patients with active rheumatoid arthritis should have disease activity assessed every 1 to 3 months.",
+    "policy_text": "Rheumatology visits to assess disease activity in active rheumatoid arthritis are covered twice a year."
+   },
+   {
+    "pair_id": "20-07",
+    "guideline_criterion_id": "bench-g20:7",
+    "policy_criterion_id": "BENCH20:7",
+    "label": "no_conflict",
+    "negative_type": "aligned",
+    "difficulty": "subtle",
+    "guideline_text": "Patients with chronic low back pain should be offered yoga or other structured physical activity.",
+    "policy_text": "Structured physical activity programs, including yoga, are covered for chronic low back pain."
+   },
+   {
+    "pair_id": "20-08",
+    "guideline_criterion_id": "bench-g20:8",
+    "policy_criterion_id": null,
+    "label": "coverage_gap",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Patients starting a TNF inhibitor should be tested for latent tuberculosis.",
+    "policy_text": null
+   },
+   {
+    "pair_id": "20-09",
+    "guideline_criterion_id": "bench-g20:9",
+    "policy_criterion_id": "BENCH20:4",
+    "label": "narrower_population",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Patients with plaque psoriasis covering more than 3 percent of body surface should be offered narrowband ultraviolet B phototherapy.",
+    "policy_text": "Narrowband ultraviolet B phototherapy is covered for plaque psoriasis covering at least 10 percent of body surface."
+   },
+   {
+    "pair_id": "20-10",
+    "guideline_criterion_id": "bench-g20:10",
+    "policy_criterion_id": "BENCH20:5",
+    "label": "other_restriction",
+    "negative_type": null,
+    "difficulty": "subtle",
+    "guideline_text": "Patients with psoriatic arthritis may be started on a TNF inhibitor as first-line treatment.",
+    "policy_text": "TNF inhibitors are covered for psoriatic arthritis following at least 3 months of treatment with methotrexate or leflunomide."
+   }
+  ]
+ }
+]
